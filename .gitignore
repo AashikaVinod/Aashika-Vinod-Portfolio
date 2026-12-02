@@ -1,0 +1,9 @@
+# keep the site repo to site files only
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+*.bak
+*.tmp
+package.json
+package-lock.json

@@ -1,5 +1,5 @@
 /* ============================================================
-   apply-content.js  —  ENGINE. DO NOT EDIT.
+   apply-content.js - ENGINE. DO NOT EDIT.
    This reads the files in /content and fills them into the page.
    To change what the site says, edit the files in /content,
    NOT this file.
@@ -61,9 +61,10 @@
       var tab = f.querySelector(".folder-tab");
       if (tab && tab.lastChild) tab.lastChild.nodeValue = "PROJECT_0" + (i + 1) + " \u00b7 " + (p.tag || "");
       var nm = f.querySelector(".fi-name"); if (nm) nm.textContent = p.title;
-      var mt = f.querySelector(".fi-meta"); if (mt) mt.innerHTML = (p.discipline || "") + "<br>" + (p.year || "");
-      f.setAttribute("aria-label", "Open case study: " + p.title + ", PROJECT_0" + (i + 1) + " \u00b7 " + (p.tag || ""));
+      var mt = f.querySelector(".fi-meta"); if (mt) mt.innerHTML = p.folderMeta || ((p.discipline || "") + "<br>" + (p.year || ""));
+      /* accessible name comes from the folder's visible text */
       var pv = f.querySelector(".folder-preview"); if (pv) pv.className = "folder-preview " + (p.thumbnail || "");
+      var note = f.querySelector(".fi-note"); if (note) note.textContent = p.folderNote || p.descriptor || "";
     });
   }
 })();

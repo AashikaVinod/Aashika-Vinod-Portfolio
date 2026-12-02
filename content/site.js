@@ -1,5 +1,5 @@
 /* ============================================================
-   SITE  —  your name, email, and social links.
+   SITE - your name, email, and social links.
    Edit the values on the right of each colon. Keep the quotes.
    This is used on EVERY page, so you only change it once here.
    ============================================================ */
