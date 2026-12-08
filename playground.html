@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<<<<<<< HEAD
 <link rel="preload" href="fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/monaspace-krypton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,19 +20,12 @@
 <meta name="description" content="Design experiments, interaction studies, creative coding, and prototypes by Aashika Vinod.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Aashika Vinod","jobTitle":"Product Designer & Creative Technologist","url":"https://aashikavinod.github.io/Aashika-Vinod-Portfolio/","sameAs":["https://www.linkedin.com/in/aashika-vinod-391161302","https://www.behance.net/aashikav2","https://github.com/AashikaVinod"]}
-=======
-<title>Playground &middot; Design Experiments &middot; Aashika Vinod</title>
-<meta name="description" content="Design experiments, interaction studies, creative coding, and prototypes by Aashika Vinod.">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Aashika Vinod","jobTitle":"Designer, Engineer & Researcher","url":"https://aashikavinod.github.io/Aashika-Vinod-Portfolio/","sameAs":["https://www.linkedin.com/in/aashika-vinod-391161302","https://www.behance.net/aashikav2","https://github.com/AashikaVinod"]}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 </script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-<<<<<<< HEAD
 <link rel="stylesheet" href="vendor/lenis.css">
 <link rel="dns-prefetch" href="https://www.behance.net">
 <link rel="dns-prefetch" href="https://www.linkedin.com">
@@ -44,25 +36,6 @@
     --c-dev:#2F78CC;--c-visual:#F2540D;--c-art:#C9A0DC;--c-concept:#E0A458;--c-research:#8CC6A9;
     --bg:#E3EDF9;--ink:#0E2457;--ink-soft:#48597A;--hair:#C2D4EA;
     /* UNIFIED MOTION SYSTEM - three curves, used deliberately everywhere */
-=======
-<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.25/dist/lenis.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://fonts.googleapis.com">
-<link rel="dns-prefetch" href="https://fonts.gstatic.com">
-<link rel="preconnect" href="https://unpkg.com">
-<link rel="dns-prefetch" href="https://unpkg.com">
-<link rel="dns-prefetch" href="https://www.behance.net">
-<link rel="dns-prefetch" href="https://www.linkedin.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Roboto:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
-<script src="content/media.js"></script>
-<style>
-    :root{--green:#8CC6A9;--purple:#C9A0DC;--red-rgb:232,93,93;--cream-rgb:245,242,237;--navy-rgb:30,42,58;--red:#E85D5D;--navy:#1E2A3A;--cream:#F5F2ED;
-    --cream:#F5F2ED;--white:#FFF;--navy:#1E2A3A;--gray:#5A6470;--blue:#B4D0DC;--blue-line:#7FA5B5;--red:#E85D5D;--line:#D9D5CE;
-    --c-dev:#7FA5B5;--c-visual:#E85D5D;--c-art:#C9A0DC;--c-concept:#E0A458;--c-research:#8CC6A9;
-    --bg:#F5F2ED;--ink:#1E2A3A;--ink-soft:#5A6470;--hair:#D9D5CE;
-    /* UNIFIED MOTION SYSTEM — three curves, used deliberately everywhere */
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     --ease-out:cubic-bezier(.22,1,.32,1);      /* entrances, reveals (decelerate) */
     --ease-io:cubic-bezier(.65,0,.35,1);        /* reversible: hover, open/close (symmetric) */
     --ease-spring:cubic-bezier(.34,1.4,.5,1);   /* playful accents, per-category character */
@@ -84,21 +57,12 @@
   .env{position:fixed;inset:0;background:var(--bg);z-index:-4;transition:background .9s var(--ease-io);}
   /* a large ambient room light that slowly drifts on its own (alive on arrival) */
   .env-light{position:fixed;inset:-20% -10%;z-index:-3;pointer-events:none;
-<<<<<<< HEAD
     background:radial-gradient(60% 55% at 30% 22%, var(--amb1,rgba(141,195,242,.20)), transparent 60%),
                radial-gradient(50% 50% at 78% 70%, var(--amb2,rgba(var(--red-rgb),.10)), transparent 62%);
     filter:blur(30px);opacity:.9;transition:background 1.1s ease, opacity .9s ease;will-change:transform;}
   body.deep .env-light{--amb1:rgba(47,120,204,.22);--amb2:rgba(141,195,242,.10);opacity:1;}
   /* per-category environment tint - targets the light element so it wins over .deep default */
   body[data-cat="development"] .env-light{--amb1:rgba(47,120,204,.34);--amb2:rgba(47,120,204,.12);}
-=======
-    background:radial-gradient(60% 55% at 30% 22%, var(--amb1,rgba(180,208,220,.20)), transparent 60%),
-               radial-gradient(50% 50% at 78% 70%, var(--amb2,rgba(var(--red-rgb),.10)), transparent 62%);
-    filter:blur(30px);opacity:.9;transition:background 1.1s ease, opacity .9s ease;will-change:transform;}
-  body.deep .env-light{--amb1:rgba(127,165,181,.22);--amb2:rgba(180,208,220,.10);opacity:1;}
-  /* per-category environment tint — targets the light element so it wins over .deep default */
-  body[data-cat="development"] .env-light{--amb1:rgba(127,165,181,.34);--amb2:rgba(127,165,181,.12);}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   body[data-cat="visual"] .env-light{--amb1:rgba(var(--red-rgb),.26);--amb2:rgba(var(--red-rgb),.12);}
   body[data-cat="art"] .env-light{--amb1:rgba(201,160,220,.30);--amb2:rgba(201,160,220,.12);}
   body[data-cat="concepts"] .env-light{--amb1:rgba(224,164,88,.28);--amb2:rgba(224,164,88,.12);}
@@ -149,11 +113,7 @@
   .breadcrumb .here{color:var(--ink);}
 
   .p-head{margin-bottom:30px;}
-<<<<<<< HEAD
   .p-title{font-family:'Funnel Display',sans-serif;font-weight:500;font-size:clamp(36px,5.6vw,64px);letter-spacing:-.03em;line-height:1;}
-=======
-  .p-title{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(36px,5.6vw,64px);letter-spacing:-.03em;line-height:1;}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .p-title .mark{display:inline-block;width:.32em;height:.32em;position:relative;margin-left:.1em;vertical-align:.05em;transform-style:preserve-3d;}
   .p-title .mark i{position:absolute;inset:0;border-radius:50%;border:.05em solid var(--red);}
   .p-title .mark i:nth-child(1){animation:markSpinY 2.8s linear infinite;}
@@ -161,11 +121,7 @@
   @keyframes markSpinY{from{transform:rotateY(0);}to{transform:rotateY(360deg);}}
   @keyframes markSpinX{from{transform:rotateX(0);}to{transform:rotateX(360deg);}}
   @media (prefers-reduced-motion: reduce){.p-title .mark i{animation:none;}.p-title .mark i:nth-child(2){transform:rotate(90deg);}}
-<<<<<<< HEAD
   .p-sub{font-family:'Instrument Sans',sans-serif;font-size:15px;line-height:1.55;color:var(--ink-soft);max-width:440px;margin-top:12px;transition:color .3s ease;}
-=======
-  .p-sub{font-family:'Roboto',sans-serif;font-size:15px;line-height:1.55;color:var(--ink-soft);max-width:440px;margin-top:12px;transition:color .3s ease;}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 
   .drawer-cmd{font-family:'Monaspace Krypton',monospace;font-size:12.5px;letter-spacing:.02em;color:var(--ink-soft);margin-bottom:14px;min-height:18px;transition:color .3s ease;}
   .drawer-cmd .pr{color:var(--red);}
@@ -181,13 +137,8 @@
      scroll library (which uses native scroll) and can never be outrun. When a case study is open the
      pin is released so the expanded layout can flow and scroll freely. */
   .drawer{position:sticky;top:var(--pin-top,90px);z-index:2;border-radius:18px;padding:24px 24px 28px;
-<<<<<<< HEAD
     background:linear-gradient(177deg,#EEF3FA,#DCE6F3 55%,#CCD9EA);
     border:1px solid #C3D2E6;border-top-color:#D5E3F4;
-=======
-    background:linear-gradient(177deg,#f4eee4,#e7e0d3 55%,#ddd3c2);
-    border:1px solid #d6cdbd;border-top-color:#efe9dd;
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     box-shadow:
       inset 0 2px 0 rgba(255,255,255,.85),          /* top rim highlight */
       inset 0 -1px 0 rgba(var(--navy-rgb),.10),             /* bottom inner edge */
@@ -241,11 +192,7 @@
   body.deep .rail-back{max-width:160px;opacity:1;padding-left:13px;padding-right:13px;margin-right:12px;}
   .rail-back:hover{background:color-mix(in srgb,var(--cat,var(--red)) 40%,transparent);}
   .rail-path{transition:opacity .3s ease;}
-<<<<<<< HEAD
   /* CATEGORY INDEX - the four folders shown together as one family; the lit pip marks
-=======
-  /* CATEGORY INDEX — the four folders shown together as one family; the lit pip marks
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
      where you are. Always present, so opening or switching reads as moving within one
      indexed drawer rather than entering a separate gallery. */
   .rail-cats{display:flex;align-items:center;gap:8px;position:relative;z-index:1;margin-left:2px;}
@@ -272,21 +219,13 @@
       linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 14%),
       linear-gradient(180deg, rgba(var(--navy-rgb),.12), transparent 8%) bottom,
       repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0 2px, rgba(var(--navy-rgb),.03) 2px 4px),
-<<<<<<< HEAD
       linear-gradient(177deg,#E2EAF5,#C9D7EA);
-=======
-      linear-gradient(177deg,#e9e2d6,#d8cfbe);
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     box-shadow:inset 0 2px 0 rgba(255,255,255,.7), inset 0 -30px 60px rgba(var(--navy-rgb),.10);
     transition:opacity .6s var(--ease-out), transform .95s var(--ease-io);}
   .drawer.booting .drawer-closed{opacity:1;}
   /* machined pull handle - a real recessed grip */
   .drawer-closed .dc-handle{position:relative;width:132px;height:34px;border-radius:8px;
-<<<<<<< HEAD
     background:linear-gradient(180deg,#B8C9E0,#9FB4D2);
-=======
-    background:linear-gradient(180deg,#c9c0ae,#b3aa97);
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     box-shadow:inset 0 2px 5px rgba(var(--navy-rgb),.35), inset 0 -1px 0 rgba(255,255,255,.5), 0 1px 0 rgba(255,255,255,.6);}
   .drawer-closed .dc-handle::after{content:'';position:absolute;left:14px;right:14px;top:50%;height:9px;transform:translateY(-50%);
     border-radius:5px;background:linear-gradient(180deg,#6A7A9A,#8EA3C4);
@@ -296,7 +235,6 @@
     display:flex;align-items:center;gap:10px;padding:7px 16px;border-radius:4px;
     background:rgba(255,255,255,.6);border:1px solid rgba(var(--navy-rgb),.14);
     box-shadow:inset 0 1px 2px rgba(var(--navy-rgb),.12), 0 1px 0 rgba(255,255,255,.7);
-<<<<<<< HEAD
     font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(var(--navy-rgb),.74);}
   .drawer-closed .dc-slot .dc-swatches{display:flex;gap:4px;}
   .drawer-closed .dc-slot .dc-sw{width:7px;height:7px;border-radius:2px;}
@@ -305,26 +243,12 @@
   /* pre-interaction category index: each domain names itself (colour + label) before you open anything */
   .drawer-closed .dc-cats{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);display:flex;gap:9px;flex-wrap:wrap;justify-content:center;max-width:min(600px,88%);pointer-events:auto;z-index:3;}
   .drawer-closed .dc-cat{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,.55);border:1px solid rgba(var(--navy-rgb),.12);font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:rgba(var(--navy-rgb),.62);cursor:none;transition:border-color .25s ease,color .25s ease,background .25s ease,transform .3s var(--ease-out);}
-=======
-    font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(var(--navy-rgb),.74);}
-  .drawer-closed .dc-slot .dc-swatches{display:flex;gap:4px;}
-  .drawer-closed .dc-slot .dc-sw{width:7px;height:7px;border-radius:2px;}
-  .drawer-closed .dc-label{position:absolute;bottom:22px;left:24px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:rgba(var(--navy-rgb),.74);}
-  .drawer-closed .dc-meta{position:absolute;bottom:22px;right:24px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--navy-rgb),.74);}
-  /* pre-interaction category index: each domain names itself (colour + label) before you open anything */
-  .drawer-closed .dc-cats{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);display:flex;gap:9px;flex-wrap:wrap;justify-content:center;max-width:min(600px,88%);pointer-events:auto;z-index:3;}
-  .drawer-closed .dc-cat{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,.55);border:1px solid rgba(var(--navy-rgb),.12);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:rgba(var(--navy-rgb),.62);cursor:none;transition:border-color .25s ease,color .25s ease,background .25s ease,transform .3s var(--ease-out);}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .drawer-closed .dc-cat:hover{color:var(--navy);border-color:var(--cc);background:#fff;transform:translateY(-3px);}
   .drawer-closed .dc-cat .cc-dot{width:8px;height:8px;border-radius:50%;background:var(--cc);flex:0 0 auto;box-shadow:0 0 0 3px color-mix(in srgb,var(--cc) 20%,transparent);}
   .drawer-closed .dc-cat .cc-c{opacity:.45;}
   /* corner screws for realism */
   .drawer-closed .dc-screw{position:absolute;width:8px;height:8px;border-radius:50%;
-<<<<<<< HEAD
     background:radial-gradient(circle at 40% 35%, #BCCBE0, #6A7A9A);
-=======
-    background:radial-gradient(circle at 40% 35%, #cfc6b4, #8f8674);
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     box-shadow:inset 0 0 0 1px rgba(var(--navy-rgb),.15), 0 1px 1px rgba(255,255,255,.5);}
   .drawer-closed .dc-screw::after{content:'';position:absolute;inset:2px;border-top:1px solid rgba(var(--navy-rgb),.35);top:50%;}
   .drawer-closed .dc-screw.tl{top:16px;left:16px;} .drawer-closed .dc-screw.tr{top:16px;right:16px;}
@@ -368,15 +292,9 @@
     display:flex;align-items:center;justify-content:center;}
   .folder-face .ff-strip svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
   .folder-face .ff-main{flex:1;}
-<<<<<<< HEAD
   .folder-face .ff-name{font-family:'Funnel Display',sans-serif;font-weight:500;font-size:21px;letter-spacing:-.01em;color:var(--navy);display:block;}
   .folder-face .ff-desc{font-family:'Instrument Sans',sans-serif;font-size:12.5px;line-height:1.45;color:var(--gray);margin-top:5px;display:block;max-width:340px;}
   .folder-face .ff-meta{font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--gray);text-align:right;flex:0 0 auto;}
-=======
-  .folder-face .ff-name{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-.01em;color:var(--navy);display:block;}
-  .folder-face .ff-desc{font-family:'Roboto',sans-serif;font-size:12.5px;line-height:1.45;color:var(--gray);margin-top:5px;display:block;max-width:340px;}
-  .folder-face .ff-meta{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--gray);text-align:right;flex:0 0 auto;}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .folder-face .ff-open{display:inline-flex;align-items:center;gap:5px;color:var(--cat);opacity:.5;transform:none;margin-top:8px;padding:3px 10px;border-radius:20px;border:1px solid transparent;background:transparent;transition:opacity .25s ease,transform .25s ease,background .25s ease,border-color .25s ease;}
   .folder.hot .ff-open{opacity:1;transform:translateX(3px);}
   /* Clear per-folder "clickable" state. The shelf under the cursor (:hover) OR under the light-table
@@ -398,15 +316,9 @@
   .fd-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap;
     opacity:0;transform:translateY(10px);transition:opacity .5s ease .12s,transform .6s var(--ease-out) .12s;}
   .folder.active .fd-head{opacity:1;transform:translateY(0);}
-<<<<<<< HEAD
   .fd-title{font-family:'Funnel Display',sans-serif;font-weight:500;font-size:25px;letter-spacing:-.02em;color:var(--cream);}
   .fd-blurb{font-family:'Instrument Sans',sans-serif;font-size:13px;color:rgba(var(--cream-rgb),.6);max-width:420px;margin-top:3px;}
   .fd-count{font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--cat);}
-=======
-  .fd-title{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:25px;letter-spacing:-.02em;color:var(--cream);}
-  .fd-blurb{font-family:'Roboto',sans-serif;font-size:13px;color:rgba(var(--cream-rgb),.6);max-width:420px;margin-top:3px;}
-  .fd-count{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--cat);}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 
   /* ---------- FILMSTRIP: numbered frames, spec metadata, stacked & riffle ---------- */
   .fd-browse{transition:opacity .4s ease,transform .5s var(--ease-out);}
@@ -447,11 +359,7 @@
     display:flex;align-items:center;justify-content:center;}
   .photo .ph-img-inner{position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(var(--navy-rgb),.05) 0 8px,transparent 8px 16px);}
   .photo .ph-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:0;}
-<<<<<<< HEAD
   .photo .ph-glyph{font-family:'Monaspace Krypton',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--navy-rgb),.74);position:relative;}
-=======
-  .photo .ph-glyph{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--navy-rgb),.74);position:relative;}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .photo .ph-cap{margin-top:11px;display:flex;align-items:baseline;justify-content:space-between;gap:8px;}
   .photo .ph-name{font-family:'Funnel Display',sans-serif;font-weight:500;font-size:14px;color:var(--navy);line-height:1.15;}
   .photo .ph-num{font-family:'Monaspace Krypton',monospace;font-size:9px;letter-spacing:.06em;color:var(--gray);flex:0 0 auto;}
@@ -465,49 +373,28 @@
   .folder.viewing .fd-viewer{max-height:none;overflow:visible;opacity:1;pointer-events:auto;transform:scale(1);}
   .fd-inner{position:relative;}
   .vw-top{display:flex;align-items:center;gap:16px;margin-bottom:20px;}
-<<<<<<< HEAD
   .vw-back{font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);
     background:rgba(var(--cream-rgb),.04);border:1px solid rgba(var(--cream-rgb),.14);border-radius:20px;padding:8px 15px;cursor:none;transition:color .25s var(--ease-io),border-color .25s var(--ease-io),background .25s var(--ease-io);}
   .vw-back:hover{color:var(--cream);border-color:var(--cat);background:color-mix(in srgb,var(--cat) 16%,transparent);}
   .vw-crumb{font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);}
   .vw-crumb b{color:var(--cat);font-weight:500;}
   .vw-index{margin-left:auto;font-family:'Monaspace Krypton',monospace;font-size:11px;letter-spacing:.08em;color:rgba(var(--cream-rgb),.62);}
-=======
-  .vw-back{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);
-    background:rgba(var(--cream-rgb),.04);border:1px solid rgba(var(--cream-rgb),.14);border-radius:20px;padding:8px 15px;cursor:none;transition:color .25s var(--ease-io),border-color .25s var(--ease-io),background .25s var(--ease-io);}
-  .vw-back:hover{color:var(--cream);border-color:var(--cat);background:color-mix(in srgb,var(--cat) 16%,transparent);}
-  .vw-crumb{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);}
-  .vw-crumb b{color:var(--cat);font-weight:500;}
-  .vw-index{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:rgba(var(--cream-rgb),.62);}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .vw-index b{color:var(--cream);font-weight:500;}
   .vw-body{display:grid;grid-template-columns:1.7fr .95fr;gap:26px;align-items:start;}
   /* BIG STAGE - full and dramatic, ghost index number for editorial texture */
   .vw-stage{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;
-<<<<<<< HEAD
     background:linear-gradient(150deg,color-mix(in srgb,var(--cat) 32%,#163070),color-mix(in srgb,var(--cat) 8%,#151f2b));
-=======
-    background:linear-gradient(150deg,color-mix(in srgb,var(--cat) 32%,#243449),color-mix(in srgb,var(--cat) 8%,#151f2b));
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     box-shadow:0 30px 70px -20px rgba(0,0,0,.6), inset 0 0 0 1px rgba(var(--cream-rgb),.06);
     display:flex;align-items:center;justify-content:center;}
   .vw-stage::after{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .5s var(--ease-out);
     background:radial-gradient(400px circle at var(--lx,50%) var(--ly,40%), rgba(255,240,214,.18), transparent 60%);mix-blend-mode:soft-light;}
   .vw-stage.lit::after{opacity:1;}
-<<<<<<< HEAD
   .vw-stage .vw-bignum{position:absolute;left:24px;bottom:10px;z-index:1;font-family:'Funnel Display',sans-serif;font-weight:500;
-=======
-  .vw-stage .vw-bignum{position:absolute;left:24px;bottom:10px;z-index:1;font-family:'Space Grotesk',sans-serif;font-weight:500;
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     font-size:120px;line-height:.8;letter-spacing:-.04em;color:rgba(var(--cream-rgb),.06);pointer-events:none;}
   .vw-slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(1.05);
     transition:opacity .6s var(--ease-out),transform .8s var(--ease-out);}
   .vw-slide.on{opacity:1;transform:scale(1);}
-<<<<<<< HEAD
   .vw-slide .vs-cap{font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);
-=======
-  .vw-slide .vs-cap{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     border:1px dashed rgba(var(--cream-rgb),.22);border-radius:8px;padding:10px 16px;background:rgba(21,31,43,.5);position:relative;z-index:2;}
   .vw-slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:22px;z-index:1;}
   .vw-slide.has-img .vs-cap{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);border-color:transparent;background:rgba(21,31,43,.72);color:rgba(var(--cream-rgb),.72);}
@@ -517,7 +404,6 @@
   .vw-nav:hover{background:var(--cat);border-color:var(--cat);}
   .vw-nav.prev{left:14px;}.vw-nav.prev:hover{transform:translateY(-50%) translateX(-2px);}
   .vw-nav.next{right:14px;}.vw-nav.next:hover{transform:translateY(-50%) translateX(2px);}
-<<<<<<< HEAD
   .vw-counter{position:absolute;top:14px;right:14px;font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.1em;color:rgba(var(--cream-rgb),.7);background:rgba(21,31,43,.9);padding:5px 11px;border-radius:12px;z-index:4;}
   /* SPEC SIDEBAR - strong hierarchy, editorial spacing */
   .vw-panel{display:flex;flex-direction:column;}
@@ -540,30 +426,6 @@
     background:linear-gradient(140deg,color-mix(in srgb,var(--cat) 34%,#163070),color-mix(in srgb,var(--cat) 8%,#0B1E4A));
     border:1px solid rgba(var(--cream-rgb),.08);opacity:.45;transition:opacity .3s var(--ease-io),border-color .3s var(--ease-io),transform .3s var(--ease-io);}
   .vw-thumb .vt-n{position:absolute;left:7px;bottom:5px;font-family:'Monaspace Krypton',monospace;font-size:8px;letter-spacing:.06em;color:rgba(var(--cream-rgb),.6);}
-=======
-  .vw-counter{position:absolute;top:14px;right:14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;color:rgba(var(--cream-rgb),.7);background:rgba(21,31,43,.9);padding:5px 11px;border-radius:12px;z-index:4;}
-  /* SPEC SIDEBAR — strong hierarchy, editorial spacing */
-  .vw-panel{display:flex;flex-direction:column;}
-  .vw-eyebrow{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--cat);margin-bottom:10px;}
-  .vw-pname{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:30px;line-height:1.05;letter-spacing:-.025em;color:var(--cream);margin-bottom:16px;}
-  .vw-specs{border-top:1px solid rgba(var(--cream-rgb),.12);margin-bottom:18px;}
-  .vw-spec{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid rgba(var(--cream-rgb),.09);}
-  .vw-spec .sk{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);flex:0 0 auto;padding-top:2px;}
-  .vw-spec .sv{font-family:'Roboto',sans-serif;font-size:13px;color:var(--cream);text-align:right;display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end;}
-  .vw-spec .m-tag{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--cat) 78%,var(--cream));border:1px solid color-mix(in srgb,var(--cat) 32%,transparent);border-radius:4px;padding:3px 7px;}
-  .vw-pblurb{font-family:'Roboto',sans-serif;font-size:14px;line-height:1.65;color:rgba(var(--cream-rgb),.68);margin-bottom:22px;}
-  .vw-plink{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--cat);border-radius:22px;padding:11px 20px;text-decoration:none;cursor:none;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;
-    transition:transform .3s var(--ease-io),box-shadow .3s var(--ease-io);box-shadow:0 8px 20px -6px color-mix(in srgb,var(--cat) 60%,transparent);}
-  .vw-plink:hover{transform:translateY(-2px);box-shadow:0 14px 28px -6px color-mix(in srgb,var(--cat) 70%,transparent);}
-  .vw-plink.disabled{color:rgba(var(--cream-rgb),.62);background:rgba(var(--cream-rgb),.06);box-shadow:none;pointer-events:none;}
-  /* FILMSTRIP along the bottom — clean, full-width */
-  .vw-strip{grid-column:1 / -1;display:flex;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(var(--cream-rgb),.1);overflow-x:auto;scrollbar-width:none;}
-  .vw-strip::-webkit-scrollbar{display:none;}
-  .vw-thumb{flex:0 0 auto;width:96px;height:60px;border-radius:8px;cursor:none;position:relative;overflow:hidden;
-    background:linear-gradient(140deg,color-mix(in srgb,var(--cat) 34%,#243449),color-mix(in srgb,var(--cat) 8%,#1a2634));
-    border:1px solid rgba(var(--cream-rgb),.08);opacity:.45;transition:opacity .3s var(--ease-io),border-color .3s var(--ease-io),transform .3s var(--ease-io);}
-  .vw-thumb .vt-n{position:absolute;left:7px;bottom:5px;font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.06em;color:rgba(var(--cream-rgb),.6);}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .vw-thumb:hover{opacity:.8;transform:translateY(-3px);}
   .vw-thumb.on{opacity:1;border-color:var(--cat);box-shadow:0 6px 16px -4px color-mix(in srgb,var(--cat) 60%,transparent);}
 
@@ -584,21 +446,12 @@
   .footer-cta-block{margin-bottom:36px;}
   .footer-cta{font-family:'Funnel Display',sans-serif;font-weight:500;font-size:clamp(36px,6vw,84px);letter-spacing:-.03em;line-height:1.05;color:var(--cream);margin-bottom:28px;}
   .footer-cta em{font-style:normal;color:var(--red);}
-<<<<<<< HEAD
   .footer-mail{display:inline-block;font-family:'Monaspace Krypton',monospace;font-size:14px;letter-spacing:.04em;color:var(--cream);border:1px solid rgba(var(--cream-rgb),.3);border-radius:8px;padding:16px 28px;cursor:none;transition:border-color .3s ease,color .3s ease;}
   .footer-mail:hover{border-color:var(--red);color:var(--red);}
   .footer-social{margin-top:8px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;}
   .footer-social a{font-family:'Monaspace Krypton',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(var(--cream-rgb),.6);text-decoration:none;cursor:none;transition:color .3s ease;}
   .footer-social a:hover{color:var(--red);}
   .footer-meta{width:100%;margin-top:48px;display:flex;justify-content:space-between;font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);flex-wrap:wrap;gap:8px;}
-=======
-  .footer-mail{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.04em;color:var(--cream);border:1px solid rgba(var(--cream-rgb),.3);border-radius:8px;padding:16px 28px;cursor:none;transition:border-color .3s ease,color .3s ease;}
-  .footer-mail:hover{border-color:var(--red);color:var(--red);}
-  .footer-social{margin-top:8px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;}
-  .footer-social a{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(var(--cream-rgb),.6);text-decoration:none;cursor:none;transition:color .3s ease;}
-  .footer-social a:hover{color:var(--red);}
-  .footer-meta{width:100%;margin-top:48px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);flex-wrap:wrap;gap:8px;}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   .sound-toggle{position:fixed;bottom:26px;right:26px;z-index:120;display:flex;align-items:center;gap:8px;cursor:none;
     font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);
     background:var(--bg);border:1px solid var(--hair);border-radius:20px;padding:8px 13px;transition:color .3s ease,border-color .3s ease;}
@@ -630,11 +483,7 @@
     .section-tag{display:none;}
     /* give the drawer interior more room on narrow screens */
     .drawer{padding:18px 16px 22px;}
-<<<<<<< HEAD
     /* the header row was clipping the "4 folders" count off the right edge - let it wrap and
-=======
-    /* the header row was clipping the "4 folders" count off the right edge — let it wrap and
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
        keep the folder count on its own line so nothing is cut off */
     .drawer-rail{flex-wrap:wrap;gap:8px;margin-bottom:20px;font-size:9px;letter-spacing:.08em;}
     .drawer-rail .rail-path{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
@@ -668,15 +517,9 @@
   .footer-nav a:hover{border-color:rgba(var(--red-rgb),.55);background:rgba(var(--cream-rgb),.05);transform:translateY(-3px);}
   .footer-nav a.active{border-color:var(--red);background:rgba(var(--red-rgb),.1);cursor:default;}
   .footer-nav a.active .fn-id{color:var(--red);}
-<<<<<<< HEAD
   .footer-nav .fn-id{font-family:'Monaspace Krypton',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);}
   .footer-nav .fn-name{font-family:'Funnel Display',sans-serif;font-size:15px;font-weight:500;letter-spacing:-.01em;color:var(--cream);}
   .footer-nav .fn-desc{font-family:'Instrument Sans',sans-serif;font-size:11px;line-height:1.35;color:rgba(var(--cream-rgb),.62);}
-=======
-  .footer-nav .fn-id{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--cream-rgb),.62);}
-  .footer-nav .fn-name{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:500;letter-spacing:-.01em;color:var(--cream);}
-  .footer-nav .fn-desc{font-family:'Roboto',sans-serif;font-size:11px;line-height:1.35;color:rgba(var(--cream-rgb),.62);}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   @media(max-width:820px){.footer-nav{flex-wrap:wrap;gap:10px;}.footer-nav a{flex:1 1 40%;}}
   /* keyboard focus: consistent on-brand ring. The site uses a custom cursor (cursor:none),
      so keyboard / assistive-tech users depend entirely on a clear, visible focus state. */
@@ -706,7 +549,6 @@
   /* A11y: 44px min tap target (invisible hit area, no layout shift) */
   .footer-social a{position:relative;}
   .footer-social a::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;height:44px;min-width:44px;}
-<<<<<<< HEAD
   /* footer grid (blueprint) - matches the homepage grid behind the footer */
   .p-footer::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(var(--blue-line) 1px,transparent 1px),linear-gradient(90deg,var(--blue-line) 1px,transparent 1px);background-size:40px 40px;opacity:.08;}
   .p-footer>*{position:relative;z-index:1;}
@@ -751,11 +593,6 @@
 
   .folder-shell{box-shadow:var(--rim),var(--e2);}
   body.deep .folder .folder-shell{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 1px 2px rgba(0,0,0,.3),6px 16px 30px -10px rgba(0,0,0,.45),14px 36px 60px -24px rgba(0,0,0,.5);}
-=======
-  /* footer grid (blueprint) — matches the homepage grid behind the footer */
-  .p-footer::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(var(--blue-line) 1px,transparent 1px),linear-gradient(90deg,var(--blue-line) 1px,transparent 1px);background-size:40px 40px;opacity:.08;}
-  .p-footer>*{position:relative;z-index:1;}
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 </style>
   <script src="content/site.js"></script>
   <script src="content/navigation.js"></script>
@@ -841,11 +678,7 @@
 <div aria-hidden="true" class="section-tag">DIRECTORY / PLAYGROUND</div>
 <div aria-hidden="true" class="hud"><span class="render-dot"></span><span id="hudText">MOUNTED</span></div>
 
-<<<<<<< HEAD
 <main id="main" tabindex="-1">
-=======
-<main>
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 <div class="wrap">
   <div class="breadcrumb"><a href="index.html">/root</a><span class="sep">/</span><span class="here">playground</span></div>
 
@@ -875,13 +708,8 @@
       <span class="dc-meta">19 entries</span>
     </div>
     <div class="drawer-rail">
-<<<<<<< HEAD
       <button type="button" class="rail-back" id="railBack" aria-label="Back to all folders">← all folders</button>
       <span class="rail-path">drawer · /root/playground</span><span class="rail-line"></span><div class="rail-cats" id="railCats" role="group" aria-label="Category index"></div><span id="railState">4 folders</span></div>
-=======
-      <button class="rail-back" id="railBack" aria-label="Back to all folders">← all folders</button>
-      <span class="rail-path">drawer · /root/playground</span><span class="rail-line"></span><div class="rail-cats" id="railCats" aria-label="Category index"></div><span id="railState">4 folders</span></div>
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     <div class="stack" id="stack"><!-- folders injected --></div>
     <div class="drawer-foot">
       <span id="footText">CLOSED · MOVE OVER THE STACK · CLICK TO OPEN</span>
@@ -893,12 +721,8 @@
   <!-- FOOTER -->
   </div><!-- /.wrap -->
 
-<<<<<<< HEAD
   <noscript><section class="ns-list" aria-label="Playground projects"><h2>Playground</h2><h3>01 / Development</h3><ul><li><a href="https://aashikavinod.github.io/URBANSYNC/">UrbanSync</a> (2026). A civic-services web app for Bangalore: report water, road, electricity and waste issues, get a tracking ID, and follow real-time alerts. Built bilingual in English and Kannada.</li><li><a href="https://aashikavinod.github.io/Axis---Business-Consulting-Website/">Axis Consulting</a> (2026). A multi-page marketing site for a business-consulting firm: services, case studies, performance stats and contact, designed and built end to end.</li><li><a href="https://aashikavinod.github.io/Trace-Research-Repository/">TRACE</a> (2026). A UX research repository built on a relational database, so every design decision can be traced back to the observations, findings and sessions behind it. A DBMS and SQL project with a live front-end.</li><li><a href="https://aashikavinod.github.io/PLAYLENS-PROTOTYPE/">PlayLens</a> (2026). An XR playground companion for children with different abilities. Scan a playground in AR and it reads each structure for reach, entry and visibility, flagging a clear approach or where a child needs a hand. An early prototype MVP.</li></ul><h3>02 / Visual Design</h3><ul><li><a href="https://www.behance.net/gallery/241382255/The-Dualities-of-Me">The Dualities of Me</a> (2025). A visual exploration of identity and contrast, the polished public self against the private one, told through type and imagery.</li><li><a href="https://www.behance.net/gallery/241720923/ChessArena-Social-Media-Management">ChessArena Social</a> (2025). Social-media design and content management for ChessArena: a consistent visual system across posts, announcements and event promos.</li><li><a href="https://www.behance.net/gallery/241730217/Hextarr-Learning-Educational-Carousel-Designs">Hextarr Carousels</a> (2025). Educational carousels for Hextarr Learning, turning dense lesson content into slides people can swipe through and follow.</li></ul><h3>03 / Art</h3><ul><li><b>Mixed Media</b> (2025). A mixed-media piece, layering materials and mark-making by hand.</li><li><b>Sketchbook</b> (2025). Pages from my sketchbook, where ideas get worked out by hand.</li><li><b>Through My Lens</b> (2025). A few photographs from my camera roll that made the cut.</li></ul><h3>04 / Research</h3><ul><li><a href="https://www.researchgate.net/publication/403021984_Versions_of_the_Self_How_Students_Shift_Identities_across_Digital_Platforms">Versions of the Self</a> (2025). A research paper on how students shift and adapt their identities across different digital platforms, from social media to games and beyond.</li></ul></section></noscript>
 </main>
-=======
-  </main>
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 
 <footer class="p-footer">
   <div class="footer-inner">
@@ -906,19 +730,11 @@
       <div class="fe-eyebrow">EXPLORE THE SYSTEM</div>
     </div>
             <nav class="footer-nav" aria-label="Explore">
-<<<<<<< HEAD
       <a href="index.html"><span class="fn-id">INDEX_00</span><span class="fn-name">Home</span><span class="fn-desc">Back to the start</span></a>
       <a href="index.html#work" data-work><span class="fn-id">INDEX_01</span><span class="fn-name">Work</span><span class="fn-desc">Selected case studies</span></a>
       <a href="playground.html"><span class="fn-id">INDEX_02</span><span class="fn-name">Playground</span><span class="fn-desc">Experiments &amp; builds</span></a>
       <a href="building-aashika.html"><span class="fn-id">INDEX_03</span><span class="fn-name">Building Aashika</span><span class="fn-desc">Research, practice &amp; recognition</span></a>
       <a href="after-hours.html"><span class="fn-id">INDEX_04</span><span class="fn-name">After Hours</span><span class="fn-desc">Off the clock</span></a>
-=======
-      <a href="index.html"><span class="fn-id">NODE_00</span><span class="fn-name">Home</span><span class="fn-desc">Back to the start</span></a>
-      <a href="index.html#work" data-work><span class="fn-id">NODE_01</span><span class="fn-name">Work</span><span class="fn-desc">Selected case studies</span></a>
-      <a href="playground.html"><span class="fn-id">NODE_02</span><span class="fn-name">Playground</span><span class="fn-desc">Experiments &amp; builds</span></a>
-      <a href="building-aashika.html"><span class="fn-id">NODE_03</span><span class="fn-name">Building Aashika</span><span class="fn-desc">Research, practice &amp; recognition</span></a>
-      <a href="after-hours.html"><span class="fn-id">NODE_04</span><span class="fn-name">After Hours</span><span class="fn-desc">Off the clock</span></a>
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     </nav>
     <div class="footer-cta-block">
       <h2 class="footer-cta">Let's build something<br><em>worth rendering.</em></h2>
@@ -974,11 +790,7 @@
          cover:'images/playground/axis-cover.jpg',
          slides:[{img:'images/playground/axis-1.jpg'},{img:'images/playground/axis-2.jpg'},{img:'images/playground/axis-3.jpg'}]},
         {name:'TRACE', year:'2026', status:'Live', tags:['DBMS','SQL','UX research'], link:'https://aashikavinod.github.io/Trace-Research-Repository/', linkLabel:'open live site',
-<<<<<<< HEAD
          blurb:"A UX research repository built on a relational database, so every design decision can be traced back to the observations, findings and sessions behind it. A DBMS and SQL project with a live front-end.",
-=======
-         blurb:"A UX research repository built on a relational database. TRACE traces every design decision back to the observations, findings and sessions behind it, built as a DBMS and SQL project with a live front-end.",
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
          cover:'images/playground/trace-1.jpg',
          slides:[{img:'images/playground/trace-1.jpg'},{img:'images/playground/trace-2.jpg'},{img:'images/playground/trace-3.jpg'},{img:'images/playground/trace-4.jpg'}]},
         {name:'PlayLens', year:'2026', status:'Live', tags:['XR','Prototype','Accessibility'], link:'https://aashikavinod.github.io/PLAYLENS-PROTOTYPE/', linkLabel:'open live site',
@@ -1035,11 +847,7 @@
   /* ---------- build ---------- */
   const stack=document.getElementById('stack');
   const FACE_H=150;   // taller folder panels (tab + tall face)
-<<<<<<< HEAD
   let STACK_STEP=52; // filing-cabinet overlap - same stacked look on every screen, just scaled
-=======
-  let STACK_STEP=52; // filing-cabinet overlap — same stacked look on every screen, just scaled
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   function pgStep(){ return window.innerWidth < 620 ? 44 : 52; }
   function deckReserve(){ return window.innerWidth < 620 ? 118 : (FACE_H + 44); }
   STACK_STEP=pgStep();
@@ -1049,13 +857,8 @@
   function photoHTML(p,k){
     const pending=p.status==='indexing';
     const cover=p.cover||(p.slides&&p.slides[0]&&p.slides[0].img)||'';
-<<<<<<< HEAD
     return `<button type="button" class="photo${pending?' pending':''}" data-k="${k}" tabindex="-1">
       <span class="ph-img">${cover?window.picHTML(cover,{cls:'ph-photo',alt:((p.name?p.name+' ':'')+'project cover'),sizes:'(max-width: 820px) 75vw, 160px'}):'<span class="ph-img-inner"></span><span class="ph-glyph">'+(pending?'no preview':'')+'</span>'}<span class="ph-open">open<span class="oa-arrow">→</span></span></span>
-=======
-    return `<button class="photo${pending?' pending':''}" data-k="${k}" tabindex="-1">
-      <span class="ph-img">${cover?window.picHTML(cover,{cls:'ph-photo',alt:(p.name||'project cover')}):'<span class="ph-img-inner"></span><span class="ph-glyph">'+(pending?'no preview':'')+'</span>'}<span class="ph-open">open<span class="oa-arrow">→</span></span></span>
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
       <span class="ph-cap"><span class="ph-name">${p.name}</span><span class="ph-num">${num(k+1)}</span></span>
       <span class="ph-meta"><span class="ph-dot"></span>${pending?'indexing':p.year}</span>
     </button>`;
@@ -1300,13 +1103,8 @@
     const viewer=folderEl.querySelector('.fd-viewer');
     viewState={folder:folderEl,cat,catIdx,projK,slide:0};
     const slides=proj.slides||[{cap:'no preview'}];
-<<<<<<< HEAD
     const slidesHTML=slides.map((s,si)=>`<div class="vw-slide${si===0?' on':''}${s.img?' has-img':''}" data-si="${si}">${s.img?window.picHTML(s.img,{alt:proj.name+', slide '+(si+1),sizes:'(max-width: 900px) 92vw, 900px'}):''}${s.cap?'<span class="vs-cap">'+s.cap+'</span>':''}</div>`).join('');
     const thumbsHTML=slides.map((s,si)=>`<button type="button" class="vw-thumb${si===0?' on':''}" data-si="${si}" aria-label="Slide ${si+1}"><span class="vt-n">${num(si+1)}</span></button>`).join('');
-=======
-    const slidesHTML=slides.map((s,si)=>`<div class="vw-slide${si===0?' on':''}${s.img?' has-img':''}" data-si="${si}">${s.img?window.picHTML(s.img,{alt:proj.name+' \u2014 slide '+(si+1),sizes:'(max-width: 900px) 92vw, 900px'}):''}${s.cap?'<span class="vs-cap">'+s.cap+'</span>':''}</div>`).join('');
-    const thumbsHTML=slides.map((s,si)=>`<button class="vw-thumb${si===0?' on':''}" data-si="${si}" aria-label="Slide ${si+1}"><span class="vt-n">${num(si+1)}</span></button>`).join('');
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     const tags=(proj.tags||[]).map(t=>`<span class="m-tag">${t}</span>`).join('');
     const linkHTML=proj.link
       ? `<a class="vw-plink" href="${proj.link}" target="_blank" rel="noopener">${proj.linkLabel||'visit project'} <span>↗</span></a>`
@@ -1620,11 +1418,7 @@
   // ---- scroll-pinned folder reveal ---------------------------------------
   // The drawer is pinned and the folders deal in one-by-one AS YOU SCROLL.
   // This is driven every animation frame (not by scroll events), and the pin is
-<<<<<<< HEAD
   // applied by JS (position:fixed) rather than CSS sticky - so a fast flick can
-=======
-  // applied by JS (position:fixed) rather than CSS sticky — so a fast flick can
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   // never outrun it: the drawer's on-screen position and the reveal count are both
   // pure functions of the scroll position, recomputed on every single frame.
   const drawerStage=document.getElementById('drawerStage');
@@ -1675,11 +1469,7 @@
 
   var revealStarted=false;
   function startScrollReveal(){
-<<<<<<< HEAD
     if(revealStarted) return;      // idempotent - only run once
-=======
-    if(revealStarted) return;      // idempotent — only run once
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     revealStarted=true;
     drawer.classList.remove('booting');
     // Snap any leftover boot transform to none instantly so the shelves reveal from a clean base.
@@ -1690,14 +1480,9 @@
     drawer.style.transition=prevT;
     // reserve the deck height so nothing below jumps as the shelves settle
     stack.style.height=((folders.length-1)*STACK_STEP + deckReserve())+'px';
-<<<<<<< HEAD
     if(reduceMotion || window.matchMedia('(max-width: 820px), (hover: none)').matches){
       // no scrub: show every shelf at rest immediately (also on phones and tablets, where a
       // scroll-scrubbed reveal inside a pinned drawer reads as an empty, broken drawer)
-=======
-    if(reduceMotion){
-      // no scrub: show every shelf at rest immediately
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
       folders.forEach(function(f,i){ f.classList.remove('predeal','dealing'); f.style.opacity='1'; f.style.filter='none'; f.style.transform='translateY('+(i*STACK_STEP)+'px)'; });
       revealDone=true; layout(); return;
     }
@@ -1753,10 +1538,6 @@
 
   var css=document.createElement('style');
   css.textContent=[
-<<<<<<< HEAD
-=======
-   ".cursor,.cursor-cross,.cursor-label{display:none !important;}",
->>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
    "#acqCur{position:fixed;left:0;top:0;width:40px;height:40px;z-index:9999;pointer-events:none;opacity:0;transition:opacity .3s ease;will-change:transform;}",
    "#acqCur svg{display:block;overflow:visible;}",
    ".ac-reticle{transform-origin:20px 20px;transition:opacity .25s ease,transform .3s cubic-bezier(.65,0,.35,1);}",
