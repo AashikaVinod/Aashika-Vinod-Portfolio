@@ -11,7 +11,7 @@
   var D='images/3bhuvan/pn/';
   var P={};
   function nav(on){var items=[['CONTEXT',117],['UNDERSTAND',283],['FIGURE OUT',434],['DESIGN',588],['HANDOFF',699],['BEYOND',825]];
-    return '<nav class="bnav bm" aria-label="Case study stages" style="'+at(0,0,1,1)+'">'+items.map(function(it,i){return '<span class="'+(i===on?'on':'')+'" style="'+at(it[1]-15,63)+'"><i></i>'+it[0]+'</span>';}).join('')+
+    return '<nav class="bnav bm" aria-hidden="true" style="'+at(0,0,1,1)+'">'+items.map(function(it,i){return '<span class="'+(i===on?'on':'')+'" style="'+at(it[1]-15,63)+'"><i></i>'+it[0]+'</span>';}).join('')+
       (on===0?'<span class="bline" aria-hidden="true" style="'+at(196,69,58,1.5)+'background:var(--org)"></span>':'')+'</nav>';}
   P['images/3bhuvan/3b-01.jpg']=
   '<section class="pn pn-b" style="aspect-ratio:1600/1138;background:#FCF8ED" aria-labelledby="b01h">'+
@@ -48,14 +48,14 @@
     '</div>'+
   '</section>';
 
-  function navX(items,y,on,lineFirst){return '<nav class="bnav bm" aria-label="Case study stages" style="'+at(0,0,1,1)+'">'+items.map(function(it,i){return '<span class="'+(i===on?'on':'')+'" style="'+at(it[0],y)+'"><i></i>'+(i===on&&lineFirst?'<b class="bdash" aria-hidden="true"></b>':'')+it[1]+'</span>';}).join('')+'</nav>';}
+  function navX(items,y,on,lineFirst){return '<nav class="bnav bm" aria-hidden="true" style="'+at(0,0,1,1)+'">'+items.map(function(it,i){return '<span class="'+(i===on?'on':'')+'" style="'+at(it[0],y)+'"><i></i>'+(i===on&&lineFirst?'<b class="bdash" aria-hidden="true"></b>':'')+it[1]+'</span>';}).join('')+'</nav>';}
   var CALL=[[651,165,'01',['TEMPLE','OPERATIONS']],[845,208,'02',['DEVOTEE &amp;','MEMBER SERVICES']],[1204,230,'04',['SMART MANAGEMENT','&amp; SECURITY']],[749,480,'03',['FINANCE &amp;','DONATIONS']],[1217,493,'05',['BRANDED','MOBILE APP']]];
   var ALSO=[['REAL-TIME','DASHBOARDS'],['REGIONAL','LANGUAGES'],['80G RECEIPTS +','COMPLIANCE'],['TALLY','INTEGRATION'],['ROLE-BASED','ACCESS'],['VOICE +','SENIOR-FRIENDLY UI']];
   P['images/3bhuvan/3b-03.jpg']=
   '<section class="pn pn-b" style="aspect-ratio:1600/599;background:#FBF5E9" aria-labelledby="b03h">'+
     '<div class="pn-art b03a" style="'+at(395,0,967)+'">'+pic(D+'b03-art','Isometric pencil drawing of a temple complex with its tower, halls, courtyards and water tank, with orange highlights marking where each part of the platform applies.')+
       CALL.map(function(c){return '<p class="pn-tag bcall" style="'+at(c[0]-395,c[1],200)+'"><b class="bh">'+c[2]+'</b><span class="bm">'+HB(c[3])+'</span></p>';}).join('')+'</div>'+
-    '<div class="pn-art" data-m-hide style="'+at(1362,100,84)+'"><img src="'+D+'b03-icons.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" data-m-hide style="'+at(1362,100,84)+'"><img loading="lazy" decoding="async" src="'+D+'b03-icons.png" alt="" style="width:100%"></div>'+
     '<div class="bline" aria-hidden="true" data-m-hide style="'+at(1363,60,1.5,40)+'"></div>'+
     navX([[57,'CONTEXT'],[187,'UNDERSTAND'],[318,'FIGURE OUT'],[449,'DESIGN'],[545,'HANDOFF'],[655,'BEYOND']],50,0,true)+
     '<h2 class="bh bt3" id="b03h" style="'+at(57,160,560)+'font-size:'+u(85)+';line-height:'+u(84)+';font-weight:700;letter-spacing:-.045em;color:var(--brown)"><span class="hb">So what is</span> <span class="hb"><span class="b3">3</span>Bhuvan?</span></h2>'+
@@ -124,7 +124,7 @@
              ['QUESTIONS I TOOK IN','#A8D9FD',['What does a small temple|need on day one?','Who uses what, and how|often?','Where do staff lose the most|time today?']]];
   var GX=[64,312,560,807,1055,1304],OFF=[1,11,5],NY=[933,1006,1080];
   function pcard(x,i,num,title,body,from){return '<div class="bcard" style="'+at(x,1225,333,284)+'">'+
-    '<img src="'+D+'b05-ico'+i+'.png" alt="" style="'+at([32,42,28][i],[18,18,33][i],[114,90,116][i])+'">'+
+    '<img loading="lazy" decoding="async" src="'+D+'b05-ico'+i+'.png" alt="" style="'+at([32,42,28][i],[18,18,33][i],[114,90,116][i])+'">'+
     '<p class="bh bnum" aria-hidden="true" style="'+at(200,24,110)+'">'+num+'</p>'+
     '<h4 class="bh" style="'+at(22,118,290)+'">'+HB(title)+'</h4>'+
     '<p style="'+at(22,178,305)+'">'+HB(body)+'</p>'+
@@ -132,7 +132,7 @@
     '<p class="bm bfrom" style="'+at(22,256,300)+'">From '+from.map(function(t){return '<i style="background:'+t[1]+'"></i>'+t[0];}).join(' ')+'</p></div>';}
   P['images/3bhuvan/3b-05.jpg']=
   '<section class="pn pn-b" style="aspect-ratio:1600/1618" aria-labelledby="b05h">'+
-    '<div class="pn-art" data-m-hide style="'+at(1352,34,224)+'"><img src="'+D+'b05-orn.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" data-m-hide style="'+at(1352,34,224)+'"><img loading="lazy" decoding="async" src="'+D+'b05-orn.png" alt="" style="width:100%"></div>'+
     navX([[67,'CONTEXT'],[179,'UNDERSTAND'],[357,'FIGURE OUT'],[495,'DESIGN'],[601,'HANDOFF'],[712,'BEYOND']],47,1,true)+
     '<p class="bm bo" style="'+at(64,109)+'font-size:'+u(11.5)+';font-weight:700;letter-spacing:.1em">Research + discovery</p>'+
     '<h2 class="bh" id="b05h" style="'+at(63,140,760)+'font-size:'+u(53)+';line-height:'+u(57)+';font-weight:700;letter-spacing:-.04em;color:var(--brown)">'+HB(['First, I wanted to know what','temples were already using.'])+'</h2>'+
@@ -142,7 +142,7 @@
     '<p class="bsd" style="'+at(113,322,470)+'">'+HB(['Domestic travel had climbed back after the pandemic. For','temples, that meant busier days and more to keep track of.'])+'</p>'+
     '<p style="'+at(64,385)+'font-size:'+u(16)+';font-weight:600">Domestic tourist visits in India (million)</p>'+
     '<p class="bm" style="'+at(64,409)+'font-size:'+u(9.5)+';color:#9A938A;letter-spacing:.1em">All purposes, not only pilgrimage \u00b7 2023 provisional</p>'+
-    '<div class="pn-art pn-wide" style="'+at(62,432,494)+'"><img src="'+D+'b05-chart.png" alt="Line chart of domestic tourist visits in India: 2,321.98 million in 2019, 610.22 million in 2020, 677.63 million in 2021, 1,731.01 million in 2022 and 2,509.63 million in 2023." style="width:100%"></div>'+
+    '<div class="pn-art pn-wide" style="'+at(62,432,494)+'"><img loading="lazy" decoding="async" src="'+D+'b05-chart.png" alt="Line chart of domestic tourist visits in India: 2,321.98 million in 2019, 610.22 million in 2020, 677.63 million in 2021, 1,731.01 million in 2022 and 2,509.63 million in 2023." style="width:100%"></div>'+
     '<div class="bline" aria-hidden="true" style="'+at(64,659,499,1.5)+'"></div>'+
     '<p class="bh bo" style="'+at(63,655)+'font-size:'+u(46)+';font-weight:700;letter-spacing:-.04em;line-height:'+u(56)+'">+45%</p>'+
     '<p style="'+at(186,656,320)+'font-size:'+u(16.5)+';line-height:'+u(26)+';color:var(--muted)">'+HB(['in 2023 over 2022,','reaching 2,509.63 million visits.'])+'</p>'+
@@ -184,7 +184,7 @@
     '<p style="'+at(990,151,500)+'font-size:'+u(17.5)+';line-height:'+u(26.5)+';color:var(--muted)">'+HB(['Temples needed a lot from one product. The structure','had to hold all of it and still be easy to get around.'])+'</p>'+
     '<p class="bh bo bsn" style="'+at(64,294)+'">01</p><h3 class="bm bst" style="'+at(112,300)+'">A structure that grows</h3>'+
     '<p class="bsd" style="'+at(113,322,720)+'">'+HB(['Temples can start with donations and switch on more later. So the navigation couldn\u2019t assume','everything was on.'])+'</p>'+
-    '<div class="pn-art" data-m-hide style="'+at(58,385,170)+'"><img src="'+D+'b06-temples.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" data-m-hide style="'+at(58,385,170)+'"><img loading="lazy" decoding="async" src="'+D+'b06-temples.png" alt="" style="width:100%"></div>'+
     '<div class="bmods" style="'+at(0,0,1,1)+'">'+['STARTS WITH','ADDS LATER','WHEN IT\u2019S READY'].map(function(lbl,r){return '<p class="bm bstage" style="'+at(64,MY[r]+76)+'">'+lbl+'</p>'+
       '<ul class="bmodrow" aria-label="'+lbl+'">'+MODS.map(function(m,c){var on=MON[r][c];return '<li class="'+(on?'on':'off')+'" style="'+at(MX[c],MY[r],[98,100,101,98,97][c],[82,81,82,78,77][c])+(on?'background:'+MCOL[c]:'')+'"><span>'+HB(m.split('|'))+'</span><i aria-hidden="true"></i><b class="pn-sr">'+(on?' (on)':' (off)')+'</b></li>';}).join('')+'</ul>';}).join('')+'</div>'+
     '<div class="bline" aria-hidden="true" style="'+at(790,296,1.5,430)+'"></div>'+
@@ -206,7 +206,7 @@
       [[253, 38, 114, 22, "Daily numbers"], [380, 38, 115, 23, "Booking steps"], [219, 72, 137, 23, "Low-stock alerts"], [367, 72, 138, 23, "Who can see what"], [254, 179, 151, 21, "Secondary insights"], [416, 179, 86, 21, "Sync logs"], [220, 213, 179, 21, "Full inventory records"], [252, 318, 219, 23, "App, kiosk + web visibility"], [218, 352, 197, 23, "Accounting sync settings"]].map(function(c){return '<p class="pn-tag bchip3" style="'+at(c[0],c[1],c[2],c[3])+'">'+c[4]+'</p>';}).join('')+'</div>'+
     '<div class="blyr" style="'+at(0,0,1,1)+'">'+[[960,'UP FRONT','seen every visit',3,'#E8692A'],[1101,'ONE LAYER DOWN','behind the main view',2,'#D9A43C'],[1242,'ITS OWN PLACE','apart from daily work',1,'#5BA4E0']].map(function(l){return '<div style="'+at(489,l[0],200)+'"><p class="bm">'+l[1]+'</p><p>'+l[2]+'</p>'+(l[1]==='UP FRONT'?'<p class="bm bhow">How often <span>'+[0,1,2].map(function(k){return '<i style="background:'+(k<l[3]?l[4]:'transparent')+';border-color:'+l[4]+'"></i>';}).join('')+'</span></p>':'<p class="bm bhow"><span>'+[0,1,2].map(function(k){return '<i style="background:'+(k<l[3]?l[4]:'transparent')+';border-color:'+l[4]+'"></i>';}).join('')+'</span></p>')+'</div>';}).join('')+'</div>'+
     '<p class="bh bkeep" style="'+at(576,1345,520)+'">'+HB(['Keep the information.','Change the order, and how much shows at once.'])+'</p>'+
-    '<div class="pn-art" data-m-hide style="'+at(572,1402,418)+'"><img src="'+D+'b06-underline.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" data-m-hide style="'+at(572,1402,418)+'"><img loading="lazy" decoding="async" src="'+D+'b06-underline.png" alt="" style="width:100%"></div>'+
     '<div class="bline" aria-hidden="true" style="'+at(1150,879,1.5,601)+'"></div>'+
     '<div class="pn-art" style="'+at(1160,866,385)+'">'+pic(D+'b06-right','Three visibility cards merged into one page with web, mobile and kiosk toggles; an accounting sync card split by scissors into settings, sync status and logs; and a crossed-out request dropped into a bin.')+
       [[17,8,'MERGED','bm bsqt'],[27,56,'Web visibility'],[34,88,'Mobile visibility'],[38,120,'Kiosk visibility'],[236,56,'One page','b'],[239,80,'Web'],[239,104,'Mobile'],[239,127,'Kiosk'],[17,171,'One place to control every surface.','cap'],[17,224,'SPLIT','bm bsqt'],[27,269,'Accounting sync','b'],[214,268,'Settings'],[214,304,'Sync status'],[214,342,'Logs'],[17,378,'Each part easier to read on its own.','cap'],[17,431,'CUT','bm bsqt'],[17,556,'A few requests<br>were dropped along the way.','cap']].map(function(t){return '<p class="pn-tag bcl '+(t[3]||'')+'" style="'+at(t[0],t[1],t[3]==='cap'?320:200)+'">'+t[2]+'</p>';}).join('')+'</div>'+
@@ -246,7 +246,7 @@
   '</section>';
 
   function bubble(y,h,kind,lines){return '<div class="bbub" style="'+at(64,y,329,h)+'"><p class="bm">'+kind+'</p><p>'+HB(lines)+'</p></div>';}
-  function prin(icon,y,tag,name,desc){return '<div class="bprin" style="'+at(65,y,360)+'"><img src="'+D+'b08-ic'+icon+'.png" alt="" style="'+at(0,0,33)+'">'+(tag?'<p class="bm bo">'+tag+'</p>':'')+'<p class="bm bpn">'+name+'</p><p class="bpd">'+HB(desc)+'</p></div>';}
+  function prin(icon,y,tag,name,desc){return '<div class="bprin" style="'+at(65,y,360)+'"><img loading="lazy" decoding="async" src="'+D+'b08-ic'+icon+'.png" alt="" style="'+at(0,0,33)+'">'+(tag?'<p class="bm bo">'+tag+'</p>':'')+'<p class="bm bpn">'+name+'</p><p class="bpd">'+HB(desc)+'</p></div>';}
   function drow(R,o){return '<p class="bm bo" style="'+at(65,R-4)+'font-size:'+u(11.5)+';font-weight:700;letter-spacing:.1em">'+o.label+'</p>'+
     '<h3 class="bh" style="'+at(65,R+21,340)+'font-size:'+u(24)+';line-height:'+u(30)+';font-weight:700;letter-spacing:-.03em">'+HB(o.title)+'</h3>'+o.left+
     '<div class="pn-art" style="'+at(o.sk[0],o.sk[1],o.sk[2])+'">'+pic(D+'b08-sk'+o.i,o.alt)+'</div>'+
@@ -264,7 +264,7 @@
     drow(304,{i:0,label:'Booking form',title:['Booking was one long form.'],sk:[434,300,588],alt:'Hand-drawn wireframes: the booking form split into three screens, seva and slot, then details, then pay, with the note pay = last step.',
       left:bubble(371,63,'Mental model',['Pick a pooja, pick a time, then pay.'])+prin(0,456,'','Progressive disclosure',['Show what a step needs, hold the rest back.'])+prin(1,508,'Nielsen #2','Match with the real world',['Steps follow the order people book in.']),
       dec:['I split the form into sections that follow the task: seva and time','slot, then devotee details, then payment. Payment only shows','once the required details are in.'],
-      card:'<div class="pn-art" style="'+at(1075,413,460)+'"><img src="'+D+'b08-ba.png" alt="" style="width:100%">'+
+      card:'<div class="pn-art" style="'+at(1075,413,460)+'"><img loading="lazy" decoding="async" src="'+D+'b08-ba.png" alt="" style="width:100%">'+
         [[16,15,'BEFORE','bm bcl2'],[165,15,'AFTER','bm bcl2'],[16,145,'one long form','bsm'],[165,115,'1\u00b7seva + slot','bsm'],[259,115,'2\u00b7details','bsm'],[369,115,'3\u00b7pay','bsm'],[165,144,'same fields, split into steps','bsm bo bb']].map(function(t){return '<p class="pn-tag '+t[3]+'" style="'+at(t[0],t[1],220)+'">'+t[2]+'</p>';}).join('')+'</div>',
       to:311,trade:'More screens overall, with less on each one.'})+
     '<div class="bline" aria-hidden="true" style="'+at(64,672,1471,1.5)+'"></div>'+
@@ -440,7 +440,7 @@
     '<div class="bst14w" style="'+at(0,0,1,1)+'">'+
       st14(64,287,'10M','devotees managed','10,000,000')+st14(64,448,'20M','rituals and donations booked','Seva and donations')+st14(64,604,'100K','livestream views','100,000')+
       st14(1536,239,'360','temples digitised','',1)+st14(1536,397,'\u20b93.15B','in transactions a year','\u20b93,150,000,000',1)+st14(1536,595,'9,000','hours saved a year','',1)+'</div>'+
-    '<div class="bdisc14" style="'+at(64,783,1472,80)+'"><img src="'+D+'b14-lock.png" alt="" style="'+at(22,19,16)+'"><p class="bm">Disclosure</p><p>Reported by AgroZone Technology Pvt Ltd for the 3Bhuvan platform. Not independently verified, and not a measure of my design work. 1 crore is 10 million, so \u20b9315 crore is \u20b93.15 billion.</p></div>'+
+    '<div class="bdisc14" style="'+at(64,783,1472,80)+'"><img loading="lazy" decoding="async" src="'+D+'b14-lock.png" alt="" style="'+at(22,19,16)+'"><p class="bm">Disclosure</p><p>Reported by AgroZone Technology Pvt Ltd for the 3Bhuvan platform. Not independently verified, and not a measure of my design work. 1 crore is 10 million, so \u20b9315 crore is \u20b93.15 billion.</p></div>'+
   '</section>';
 
   P['images/3bhuvan/3b-15.jpg']=

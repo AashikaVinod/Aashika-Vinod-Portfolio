@@ -14,8 +14,8 @@ window.SITE = {
      - You can add or remove lines (keep the { } shape). */
   social: [
     { label: "LinkedIn",  url: "https://www.linkedin.com/in/aashika-vinod-391161302" },
-    { label: "Behance",   url: "https://www.behance.net/aashikav2" },
     { label: "GitHub",    url: "https://github.com/AashikaVinod" },
-    { label: "Resume \u2193",  url: "resume.html" }
+    { label: "Behance",   url: "https://www.behance.net/aashikav2" },
+    { label: "Resume",  url: "resume.html" }
   ]
 };

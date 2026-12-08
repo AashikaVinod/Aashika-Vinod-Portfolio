@@ -22,10 +22,10 @@
     '<div class="pn-vr" style="'+at(932,115,null,652)+'" aria-hidden="true"></div>'+
     '<dl class="pn-dl" style="'+at(981,140,600)+'">'+
       '<dt style="height:'+u(66)+'">Role</dt><dd style="height:'+u(122)+';padding-top:'+u(4)+'">Product Designer &amp;<br>UX Engineer</dd>'+
-      '<dt style="height:'+u(66)+'">Duration</dt><dd style="height:'+u(118)+'"><ul><li>Phase 1: Sep-Oct 2025</li><li>Phase 2: Jun-Aug 2026</li></ul></dd>'+
+      '<dt style="height:'+u(66)+'">Duration</dt><dd style="height:'+u(118)+'"><ul><li>Phase 1: Sep-Oct 2025</li><li>Phase 2: Jun-Dec 2026</li></ul></dd>'+
       '<dt style="height:'+u(66)+'">Team</dt><dd style="height:'+u(122)+';padding-top:'+u(18)+'">Solo Project</dd>'+
       '<dt style="height:'+u(66)+'">Skills</dt><dd style="height:'+u(130)+'">UX Research &bull; Interaction Design &bull; Visual Design &bull; Prototyping &bull; Illustration &bull; Product Engineering</dd>'+
-      '<dt style="height:'+u(66)+'">Tools</dt><dd>Figma &bull; FigJam &bull; Claude Code &bull; GitHub &bull; Procreate</dd>'+
+      '<dt style="height:'+u(66)+'">Tools</dt><dd>Figma &bull; FigJam &bull; Claude &bull; GitHub &bull; Procreate</dd>'+
     '</dl></section>';
   var tags03=[[780,20,172,'Takes the stairs instead<br>of waiting alone'],[106,66,156,'Stands near the doors<br>for a quicker exit'],[390,80,165,'Chooses seating near<br>other passengers'],
               [758,406,150,'Walks with friends or<br>other people around'],[592,652,102,'Gets judged<br>while driving'],[992,766,112,'Stays in visible<br>public areas'],[3,580,101,'Chooses<br>busier streets']];
@@ -38,10 +38,10 @@
       '<p style="margin-top:'+u(40)+'">And I wanted to understand<br><span class="t">what drives these choices.</span></p></div>'+
     '<div class="pn-art" style="'+at(420,60,1180)+'">'+pic(D+'p03-scene','Pencil and teal watercolour scenes of women moving through a city: on a train platform, climbing stairs, walking down busy streets, and sitting at a cafe.')+
       tags03.map(function(t){return '<p class="pn-tag" style="'+at(t[0],t[1],t[2])+'">'+t[3].split('<br>').map(function(x){return '<span class="hb">'+x+'</span>';}).join(' ')+'</p>';}).join('')+'</div>'+
-    '<aside class="pn-callout" style="'+at(52,815,795,127)+'"><img src="'+D+'p03-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p>Behind many of these choices is an unseen calculation:<br><span class="t">one that shapes how freely someone can move through the world.</span></p></aside>'+
+    '<aside class="pn-callout" style="'+at(52,815,795,127)+'"><img loading="lazy" decoding="async" src="'+D+'p03-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p>Behind many of these choices is an unseen calculation:<br><span class="t">one that shapes how freely someone can move through the world.</span></p></aside>'+
   '</section>';
 
-  function callout(l,t,w,h,icon,html){return '<aside class="pn-callout" style="'+at(l,t,w,h)+'"><img src="'+D+icon+'.png" alt=""><span class="bar" aria-hidden="true"></span><p>'+html+'</p></aside>';}
+  function callout(l,t,w,h,icon,html){return '<aside class="pn-callout" style="'+at(l,t,w,h)+'"><img loading="lazy" decoding="async" src="'+D+icon+'.png" alt=""><span class="bar" aria-hidden="true"></span><p>'+html+'</p></aside>';}
   P['images/respectly/01-cover-page.jpg']=
   '<section class="pn pn-r" style="aspect-ratio:1600/1155;background:#FEFDFA" aria-label="Respectly cover">'+
     '<div class="pn-art" style="'+at(262,195,1068)+'">'+pic(D+'p01-logo','Respectly logo')+'</div>'+
@@ -71,23 +71,23 @@
       '<p style="margin-top:'+u(26)+'">Since many existing solutions focus on responding to incidents, I believed <span class="t">technology could strengthen these systems</span> and improve safety issues.</p></div>'+
     callout(54,535,637,122,'p05-target','Rather than seeking confirmation, the research<br>was designed to <span class="t">challenge my assumptions.</span>')+
     '<div class="pn-box" style="'+at(800,147,328,447)+'background:#EAF4F5">'+
-      '<img src="'+D+'p05-ico-a.png" alt="" style="'+at(26,37,108)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+'p05-ico-a.png" alt="" style="'+at(26,37,108)+'">'+
       '<p class="pn-box-k t" style="'+at(35,175)+'">Assumption</p>'+
       '<p style="'+at(35,232,270)+'font-size:'+u(16)+';line-height:'+u(23)+'">Women feel unsafe because <span class="t">existing safety measures are often inadequate.</span></p>'+
       '<div class="pn-hr" style="'+at(35,338,258)+'" aria-hidden="true"></div>'+
-      '<p style="'+at(35,365,270)+'font-size:'+u(15)+';line-height:'+u(30)+';display:flex;align-items:center;gap:'+u(10)+'"><img src="'+D+'p05-gauge.png" alt="" style="position:static;width:'+u(40)+'">Confidence: Medium</p>'+
+      '<p style="'+at(35,365,270)+'font-size:'+u(15)+';line-height:'+u(30)+';display:flex;align-items:center;gap:'+u(10)+'"><img loading="lazy" decoding="async" src="'+D+'p05-gauge.png" alt="" style="position:static;width:'+u(40)+'">Confidence: Medium</p>'+
     '</div>'+
     '<p class="pn-arrow" aria-hidden="true" style="'+at(1150,362)+'font-size:'+u(30)+';color:#8a98a3">\u2192</p>'+
     '<div class="pn-box" style="'+at(1212,150,327,442)+'background:#FFF6E7">'+
-      '<img src="'+D+'p05-ico-q.png" alt="" style="'+at(24,34,108)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+'p05-ico-q.png" alt="" style="'+at(24,34,108)+'">'+
       '<p class="pn-box-k am" style="'+at(33,172)+'">Question</p>'+
       '<p style="'+at(33,229,275)+'font-size:'+u(16)+';line-height:'+u(23)+'">Are current safety solutions addressing the <span class="am">root causes</span> of perceived unsafety?</p>'+
       '<div class="pn-hr" style="'+at(33,335,258)+'" aria-hidden="true"></div>'+
-      '<p style="'+at(28,356,280)+'font-size:'+u(15)+';line-height:'+u(22)+';display:flex;align-items:center;gap:'+u(12)+'"><img src="'+D+'p05-brain.png" alt="" style="position:static;width:'+u(42)+'"><span>Needs validation through<br>research</span></p>'+
+      '<p style="'+at(28,356,280)+'font-size:'+u(15)+';line-height:'+u(22)+';display:flex;align-items:center;gap:'+u(12)+'"><img loading="lazy" decoding="async" src="'+D+'p05-brain.png" alt="" style="position:static;width:'+u(42)+'"><span>Needs validation through<br>research</span></p>'+
     '</div>'+
   '</section>';
 
-  function stat(cx,i,num,l1,l2){return '<div class="pn-stat" style="'+at(cx-80,447,160)+'"><img src="'+D+'p06-ico'+i+'.png" alt="" style="position:static;width:'+u(92)+';margin:0 auto '+u(17)+'"><b>'+num+'</b><span>'+l1+'</span><span>'+l2+'</span></div>';}
+  function stat(cx,i,num,l1,l2){return '<div class="pn-stat" style="'+at(cx-80,447,160)+'"><img loading="lazy" decoding="async" src="'+D+'p06-ico'+i+'.png" alt="" style="position:static;width:'+u(92)+';margin:0 auto '+u(17)+'"><b>'+num+'</b><span>'+l1+'</span><span>'+l2+'</span></div>';}
   P['images/respectly/06-secondary-research.jpg']=
   '<section class="pn pn-r" style="aspect-ratio:1600/2172" aria-labelledby="r06h">'+
     '<p class="pn-label" style="'+at(54,57)+'">Secondary research</p>'+
@@ -129,7 +129,7 @@
   '</section>';
 
   function tcard(x,i,num,l1,l2,small){return '<div class="pn-box" style="'+at(x,110,183,243)+'background:#EAF4F5">'+
-    '<img src="'+D+'p07-ico'+i+'.png" alt="" style="'+at(24,24,68)+'">'+
+    '<img loading="lazy" decoding="async" src="'+D+'p07-ico'+i+'.png" alt="" style="'+at(24,24,68)+'">'+
     '<p style="'+at(28,106,150)+'font-size:'+u(17.5)+';line-height:'+u(19)+';font-weight:600"><span class="t">'+num+'</span> '+l1+'<br>'+l2+'</p>'+
     '<p class="pn-small" style="'+at(28,158,122)+'font-size:'+u(11.5)+';line-height:'+u(16)+'">'+small+'</p></div>';}
   function glance(x,bg,accent,circle,label,body){return '<div class="pn-box" style="'+at(x,849,329,393)+'background:'+bg+';border-radius:'+u(26)+'">'+circle+
@@ -158,7 +158,7 @@
     glance(46,'#EAF4F5','var(--teal)',circ('88%','#248F95'),'Of women reported experiencing harassment.','<ul class="pn-ul" style="padding-left:'+u(10)+'"><li>staring (100%)</li><li>catcalling (80%)</li><li>physical contact (50%)</li><li>stalking (46%)</li></ul>')+
     glance(435,'#FFF6E7','#F29A0C',circ('90%','#FE9900'),'Of women regularly scan their surroundings.','<p>Many participants described continuously assessing people, routes, and environments while navigating public spaces.</p>')+
     glance(823,'#EAF4F5','var(--teal)',circ('67%','#248F95'),'Of men feel unsure how to intervene effectively.','<p>Mainly the fear of misjudgment, uncertainty, and lack of knowledge often prevented action in public.</p>')+
-    glance(1212,'#FFF6E7','#F29A0C','<img src="'+D+'p07-shield.png" alt="" style="'+at(28,39,104)+'">','<span style="display:block;padding-top:'+u(12)+'">Safety perception</span>','<p>Female participants generally felt safer during the day, but confidence dropped significantly after dark.</p>')+
+    glance(1212,'#FFF6E7','#F29A0C','<img loading="lazy" decoding="async" src="'+D+'p07-shield.png" alt="" style="'+at(28,39,104)+'">','<span style="display:block;padding-top:'+u(12)+'">Safety perception</span>','<p>Female participants generally felt safer during the day, but confidence dropped significantly after dark.</p>')+
     '<h3 class="pn-h3" style="'+at(47,1311)+'font-size:'+u(32)+';line-height:'+u(44)+'">Interviews: Voices from Real Experiences</h3>'+
     '<p style="'+at(46,1390)+'font-size:'+u(17)+';font-weight:600">WOMEN (8 PARTICIPANTS)</p>'+
     quote(46,1436,0,'A lot of harassment happens in \u2018grey areas\u2019 that people don\u2019t recognise as harassment.')+
@@ -172,7 +172,7 @@
     obs([775,231,'p07-obs1'],0,1385,'Sketch of a young woman on a metro seat, with a young man sitting pressed close beside her.','Metro',1392,1436,['Unwanted shoulder contact despite available space.','Men standing unnecessarily close during crowded periods.','Passive bystander responses to visible discomfort.'],425)+
     obs([775,218,'p07-obs2'],0,1588,'Sketch of two young men at a food court table watching a young woman who is looking at her phone.','Mall / Food Court',1584,1633,['Persistent indirect staring while pretending to be occupied.','Repeated attention directed toward women without interaction.','Limited intervention from surrounding individuals.'])+
     obs([780,214,'p07-obs3'],0,1776,'Sketch of a young woman at a bus stop, hemmed in by two young men.','Bus Stop',1786,1841,['Personal space repeatedly ignored despite visible discomfort.','Groups making suggestive remarks toward passing women.','Bystanders rarely respond or acknowledge the behavior.'])+
-    '<aside class="pn-callout" style="'+at(46,1975,843,128)+'"><img src="'+D+'p07-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17.5)+';line-height:'+u(34)+'">The research shifted my perspective from designing solutions for<br>incidents to designing for the behaviors and conditions that shape them.</p></aside>'+
+    '<aside class="pn-callout" style="'+at(46,1975,843,128)+'"><img loading="lazy" decoding="async" src="'+D+'p07-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17.5)+';line-height:'+u(34)+'">The research shifted my perspective from designing solutions for<br>incidents to designing for the behaviors and conditions that shape them.</p></aside>'+
   '</section>';
 
   P['images/respectly/08-research-wall.jpg']=
@@ -234,14 +234,14 @@
 
   function emap(men,rows){var cx=men?1100:54, col=men?'#F29A0C':'var(--teal)', w=men?245:335, k=men?'m':'w', ys=men?[596,812,1028,1245]:[592,809,1025,1242];
     return rows.map(function(r,i){var y=ys[i];
-      return '<img src="'+D+'p11-'+k+'-'+r[0].toLowerCase()+'.png" alt="" style="'+at(cx-2,y-2,101)+'">'+
+      return '<img loading="lazy" decoding="async" src="'+D+'p11-'+k+'-'+r[0].toLowerCase()+'.png" alt="" style="'+at(cx-2,y-2,101)+'">'+
         '<h4 style="'+at(cx+150,y+9)+'font-size:'+u(16.5)+';font-weight:600;color:'+col+'">'+r[0]+'</h4>'+
         '<ul class="pn-ul" style="'+at(cx+158,y+57,w+16)+'font-size:'+u(14.5)+';line-height:'+u(22.5)+'">'+r[1].map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul>';}).join('');}
   function spine(img,iw,iy,word,wy,col,a,ay,b,by,arrowY){return '<div class="pn-spine" style="'+at(560,iy,480)+'">'+
-      '<img src="'+D+img+'.png" alt="" style="'+at(240-iw/2,0,iw)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+img+'.png" alt="" style="'+at(240-iw/2,0,iw)+'">'+
       '<p class="pn-h" style="'+at(0,wy-iy,480)+'font-size:'+u(37)+';line-height:'+u(44)+';text-align:center;color:'+col+'">'+word+'</p>'+
       '<p style="'+at(0,ay-iy,480)+'font-size:'+u(16.5)+';font-weight:600;text-align:center">'+a+'</p>'+
-      '<img src="'+D+'p11-arrow.png" alt="" style="'+at(231,arrowY-iy,19)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+'p11-arrow.png" alt="" style="'+at(231,arrowY-iy,19)+'">'+
       '<p style="'+at(0,by-iy,480)+'font-size:'+u(16.5)+';font-weight:600;text-align:center">'+b+'</p></div>';}
   var Q=function(t){return '\u201C'+t+'\u201D';};
   P['images/respectly/11-empathy-maps.jpg']=
@@ -273,21 +273,21 @@
     '<h2 class="pn-h" id="r12h" style="'+at(54,122,800)+'font-size:'+u(62)+';line-height:'+u(78)+'"><em>Reframing</em> the <span class="hb">Problem</span></h2>'+
     '<p style="'+at(55,312,475)+'font-size:'+u(17.1)+';line-height:'+u(26)+'">Research revealed that the issue extended <span class="t">beyond isolated incidents</span>. <span class="t">Everyday behaviours</span>, <span class="t">social norms</span>, and <span class="t">awareness gaps</span> often shaped how safety was experienced long before harm occurred.</p>'+
     '<div class="pn-box pn-strikecard" style="'+at(53,453,505,424)+'background:#F4FAFA">'+
-      '<img src="'+D+'p12-grey.png" alt="" style="'+at(68,36,141)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+'p12-grey.png" alt="" style="'+at(68,36,141)+'">'+
       '<p style="'+at(68,233,420)+'font-size:'+u(32)+';line-height:'+u(40)+';font-weight:600;color:#BDC1C2">INITIAL FRAMING</p>'+
       '<p style="'+at(68,302,330)+'font-size:'+u(21)+';line-height:'+u(31)+';color:#A9AEB0"><span class="pn-sr">Rejected: </span>Women need <span style="color:#CFE0E1">better tools</span> to stay safe.</p>'+
       '<svg class="pn-strike" viewBox="0 0 505 424" preserveAspectRatio="none" aria-hidden="true" style="'+at(0,0,505,424)+'"><line x1="38" y1="382" x2="478" y2="37" stroke="#F82B28" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>'+
     '</div>'+
-    '<img class="pn-arrow" src="'+D+'p12-arrow.png" alt="" style="'+at(594,698,131)+'">'+
+    '<img loading="lazy" decoding="async" class="pn-arrow" src="'+D+'p12-arrow.png" alt="" style="'+at(594,698,131)+'">'+
     '<div class="pn-box" style="'+at(760,453,773,539)+'background:#FFF6E7">'+
-      '<img src="'+D+'p12-orange.png" alt="" style="'+at(60,50,142)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+'p12-orange.png" alt="" style="'+at(60,50,142)+'">'+
       '<h3 style="'+at(63,251,690)+'font-size:'+u(31)+';line-height:'+u(40)+';font-weight:600;color:#F29A0C">WHAT THE RESEARCH REVEALED</h3>'+
       '<p style="'+at(63,349,690)+'font-size:'+u(19)+';line-height:'+u(32)+'">The opportunity lies upstream.</p>'+
       '<p style="'+at(64,413,672)+'font-size:'+u(19)+';line-height:'+u(32)+'">Many of the factors that shape safety emerge before incidents occur through awareness, behaviour, and social norms.</p>'+
     '</div>'+
     '<h3 class="pn-h3" style="'+at(59,1088)+'font-size:'+u(30)+';line-height:'+u(40)+'">Reframed Problem Statement</h3>'+
     '<p class="pn-state" style="'+at(100,1167,1404)+'font-size:'+u(36)+';line-height:'+u(60)+';text-align:center">Women often experience <span class="t">discomfort in public spaces</span> because <span class="t">subtle boundary violations</span> and <span class="t">everyday behaviours go unnoticed</span>, creating a constant <span class="t">need for vigilance and adaptation</span>.</p>'+
-    '<aside class="pn-callout" style="'+at(58,1469,844,127)+'"><img src="'+D+'p12-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17.5)+';line-height:'+u(34)+'">This reframing moved the focus from responding to incidents to<br>addressing the behaviours and awareness gaps that contribute to them.</p></aside>'+
+    '<aside class="pn-callout" style="'+at(58,1469,844,127)+'"><img loading="lazy" decoding="async" src="'+D+'p12-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17.5)+';line-height:'+u(34)+'">This reframing moved the focus from responding to incidents to<br>addressing the behaviours and awareness gaps that contribute to them.</p></aside>'+
   '</section>';
   function hmw(x,num,lead,rest,body){return '<p class="pn-h" aria-hidden="true" style="'+at(x,130)+'font-size:'+u(46)+';line-height:'+u(56)+';color:var(--teal)">'+num+'</p>'+
     '<h3 class="pn-h3" style="'+at(x,214,250)+'font-size:'+u(21.5)+';line-height:'+u(29.5)+'">'+HB([lead[0]+' <em class="t">'+lead[1]+'</em>'].concat(rest.map(function(r){return '<em class="t">'+r+'</em>';})))+'</h3>'+
@@ -330,7 +330,7 @@
     '<p style="'+at(55,305)+'font-size:'+u(17)+'">Respect can be learned.</p>'+
     '<p style="'+at(55,356,490)+'font-size:'+u(17)+';line-height:'+u(26)+'">Respectly helps <span class="t">young men build awareness</span> of how everyday <span class="t">behaviours</span>, <span class="t">choices</span>, and <span class="t">social interactions</span> affect others.</p>'+
     '<p style="'+at(54,459,490)+'font-size:'+u(17)+';line-height:'+u(26)+'">Through <span class="t">reflection</span>, <span class="t">real-world scenarios</span>, and small moments of practice, users develop the awareness and confidence needed to maintain respect in everyday life.</p>'+
-    '<div class="pn-art" style="'+at(63,612,479)+'" data-m-hide><img src="'+D+'p15-steps.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(63,612,479)+'" data-m-hide><img loading="lazy" decoding="async" src="'+D+'p15-steps.png" alt="" style="width:100%"></div>'+
     '<div class="pn-steps" style="'+at(0,0,1,1)+'">'+step(108,'LEARN',HB(['Understand','what matters.']))+step(302,'REFLECT',HB(['See it from another','perspective.']))+step(495,'ACT',HB(['Choose respect,','every day.']))+'</div>'+
     '<div class="pn-art" style="'+at(633,182,891)+'">'+pic(D+'p15-beam','A beam of warm light runs from a young man, through icons for learning, reflection and connection, to a young woman standing in its glow.')+
       '<p class="pn-tag" style="'+at(-6,40,120)+'font-size:'+u(18.5)+';line-height:'+u(26)+';font-weight:700">YOU GROW</p>'+
@@ -348,7 +348,7 @@
     '<h2 class="pn-h" id="r16h" style="'+at(55,122,640)+'font-size:'+u(62)+';line-height:'+u(78)+'">'+HB(['Most solutions','respond to harm.','<em>Few help prevent it.</em>'])+'</h2>'+
     '<p style="'+at(55,396,488)+'font-size:'+u(17)+';line-height:'+u(26)+'">Most existing solutions focus on responding to incidents through reporting, emergency support, monitoring, or intervention.</p>'+
     '<p style="'+at(54,499,488)+'font-size:'+u(17)+';line-height:'+u(26)+'">While these tools play an important role, they often <span class="t">address harm after discomfort has already occurred</span>. Respectly explores a different opportunity: helping people <span class="t">build awareness before harm</span>ful situations arise.</p>'+
-    '<aside class="pn-callout" style="'+at(54,706,564,198)+'"><img src="'+D+'p16-target.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17)+';line-height:'+u(34)+';font-weight:400"><b style="font-weight:600">Market Gap</b><br>'+HB(['Few solutions focus on helping men','develop the awareness and behavioural','skills that contribute to safer public spaces.'])+'</p></aside>'+
+    '<aside class="pn-callout" style="'+at(54,706,564,198)+'"><img loading="lazy" decoding="async" src="'+D+'p16-target.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17)+';line-height:'+u(34)+';font-weight:400"><b style="font-weight:600">Market Gap</b><br>'+HB(['Few solutions focus on helping men','develop the awareness and behavioural','skills that contribute to safer public spaces.'])+'</p></aside>'+
     '<div class="pn-art" style="'+at(682,97,854)+'">'+pic(D+'p16-map','Positioning map of safety solutions on two axes, reactive to educational and protective to preventative. SafetiPin sits on the reactive, preventative side; Hollaback! on the educational, preventative side; Noonlight, Safecity and bSafe on the reactive, protective side; Stand Up against street harassment on the educational, protective side; Respectly furthest into the educational, preventative corner.')+
       '<p class="pn-tag pn-axis" style="'+at(370,0,104)+'">Preventative</p>'+
       '<p class="pn-tag pn-axis" style="'+at(-2,425,72)+'">Reactive</p>'+
@@ -375,9 +375,9 @@
     pillar(1299,'04','GROWTH',['SCALING IMPACT THROUGH','SYSTEMS.'],['Respectly intends to begin with','individual learning and gradually','expands into environments','capable of reinforcing long-term','behavioral change.'],3,[1260,632,1567],'Bar chart of growth stages rising from V1 individual learning to V2 facilitated discussion to V3 institutional adoption.')+
     '<h3 class="pn-h3" style="'+at(57,910)+'font-size:'+u(19)+';line-height:'+u(26)+';color:var(--teal);letter-spacing:.02em">GROWTH ROADMAP</h3>'+
     stage(57,'V1','(0-12 Months)',170,174,['Scenario-based lessons','Reflection prompts','Behavioral practice tools'])+
-    '<img class="pn-arrow" src="'+D+'p17-arrow.png" alt="" style="'+at(503,1010,57)+'">'+
+    '<img loading="lazy" decoding="async" class="pn-arrow" src="'+D+'p17-arrow.png" alt="" style="'+at(503,1010,57)+'">'+
     stage(624,'V2','(12-24 Months)',728,736,['Group discussion tools','Facilitator resources','Progress insights'])+
-    '<img class="pn-arrow" src="'+D+'p17-arrow.png" alt="" style="'+at(1064,1010,57)+'">'+
+    '<img loading="lazy" decoding="async" class="pn-arrow" src="'+D+'p17-arrow.png" alt="" style="'+at(1064,1010,57)+'">'+
     stage(1189,'V3','(24+ Months)',1300,1306,['Workplace programs','University partnerships','Community initiatives'])+
     '<p style="'+at(58,1154,900)+'font-size:'+u(11.5)+'">*This strategy represents a conceptual roadmap and should not be interpreted as actual performance or adoption data.</p>'+
   '</section>';
@@ -400,10 +400,10 @@
     verdicts(598,[['ok','AWARENESS'],['ok','LEARNING'],['ok','PRACTICE'],['no','LIMITED PERSPECTIVE-TAKING'],['no','FOCUSED ON ACTIONS RATHER THAN EMPATHY']])+
     iter(958,'04','Iteration 03','PERSPECTIVE &amp; REFLECTION',['Experiences that help users','understand situations','through another person\u2019s','point of view.'])+
     verdicts(880,[['ok','AWARENESS'],['ok','LEARNING'],['ok','PRACTICE'],['ok','PERSPECTIVE'],['no','NO LONG-TERM REINFORCEMENT']])+
-    [251,523,796,1069].map(function(x){return '<img class="pn-arrow" src="'+D+'p18-arrow.png" alt="" style="'+at(x-2,299,57)+'">';}).join('')+
-    '<aside class="pn-callout" style="'+at(54,784,768,128)+'"><img src="'+D+'p18-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17.5)+';line-height:'+u(34)+'">Research revealed that no single intervention was enough.<br>Meaningful change required several aspects working together.</p></aside>'+
+    [251,523,796,1069].map(function(x){return '<img loading="lazy" decoding="async" class="pn-arrow" src="'+D+'p18-arrow.png" alt="" style="'+at(x-2,299,57)+'">';}).join('')+
+    '<aside class="pn-callout" style="'+at(54,784,768,128)+'"><img loading="lazy" decoding="async" src="'+D+'p18-bulb.png" alt=""><span class="bar" aria-hidden="true"></span><p style="font-size:'+u(17.5)+';line-height:'+u(34)+'">Research revealed that no single intervention was enough.<br>Meaningful change required several aspects working together.</p></aside>'+
     '<div class="pn-box" style="'+at(1215,268,320,503)+'background:#FFF6E7;border-radius:'+u(22)+'">'+
-      '<img src="'+D+'p18-orange.png" alt="" style="'+at(26,42,81)+'">'+
+      '<img loading="lazy" decoding="async" src="'+D+'p18-orange.png" alt="" style="'+at(26,42,81)+'">'+
       '<p style="'+at(121,58)+'font-size:'+u(11)+';font-weight:700;color:#F29A0C">FINAL CONCEPT:</p>'+
       '<h3 style="'+at(121,80)+'font-size:'+u(16.5)+';font-weight:700;font-style:italic">RESPECTLY</h3>'+
       '<p style="'+at(36,154,275)+'font-size:'+u(16)+';line-height:'+u(22.5)+'">'+HB(['A learning platform that','combines awareness, reflection,','practice, perspective-taking,','and progress tracking into a','continuous growth experience.'])+'</p>'+
@@ -425,16 +425,16 @@
     '<p style="'+at(868,220,480)+'font-size:'+u(17)+';line-height:'+u(26)+'">'+HB(['<span class="t">LATCH analysis</span> and <span class="t">open card sorting</span> were used to','validate the structure, ensuring content was intuitive,','scalable, and easy to explore as the product grows.'])+'</p>'+
     '<p class="pn-h" aria-hidden="true" style="'+at(56,388)+'font-size:'+u(50)+';line-height:'+u(60)+';color:var(--teal)">01</p>'+
     '<h3 class="pn-h3" style="'+at(57,469)+'font-size:'+u(19)+';line-height:'+u(26)+';color:var(--teal);letter-spacing:.02em">LATCH ANALYSIS</h3>'+
-    '<div class="pn-art" style="'+at(72,554,644)+'" data-m-hide><img src="'+D+'p19-latch.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(72,554,644)+'" data-m-hide><img loading="lazy" decoding="async" src="'+D+'p19-latch.png" alt="" style="width:100%"></div>'+
     '<ul class="pn-latch" style="'+at(0,0,1,1)+'">'+[[95,'Location','no'],[240,'Alphabet','no'],[386,'Time','ok'],[532,'Category','ok'],[684,'Hierarchy','ok']].map(function(l){return '<li style="'+at(l[0]-70,646,140)+'"><span>'+l[1]+'</span>'+IC[l[2]]+'</li>';}).join('')+'</ul>'+
     '<p class="pn-h" aria-hidden="true" style="'+at(848,388)+'font-size:'+u(50)+';line-height:'+u(60)+';color:var(--teal)">02</p>'+
     '<h3 class="pn-h3" style="'+at(848,469)+'font-size:'+u(19)+';line-height:'+u(26)+';color:var(--teal);letter-spacing:.02em">CARD SORTING</h3>'+
-    '<div class="pn-art" style="'+at(856,555,361)+'" data-m-hide><img src="'+D+'p19-sort.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(856,555,361)+'" data-m-hide><img loading="lazy" decoding="async" src="'+D+'p19-sort.png" alt="" style="width:100%"></div>'+
     '<div class="pn-stats" style="'+at(0,0,1,1)+'">'+[[889,'8','participants'],[1038,'&gt;85%','agreement'],[1184,'2','iterations']].map(function(t){return '<div class="pn-stat" style="'+at(t[0]-80,640,160)+'"><b style="font-size:'+u(22)+';line-height:'+u(30)+'">'+t[1]+'</b><span style="font-size:'+u(15)+';line-height:'+u(22)+';margin-top:'+u(6)+'">'+t[2]+'</span></div>';}).join('')+'</div>'+
     '<p style="'+at(1301,578,262)+'font-size:'+u(14.5)+';line-height:'+u(22)+'">'+HB(['Participants organized content','into categories that felt intuitive to','them. Two rounds of refinement','helped validate and simplify the','final information architecture.'])+'</p>'+
     '<p class="pn-h" aria-hidden="true" style="'+at(56,796)+'font-size:'+u(50)+';line-height:'+u(60)+';color:var(--teal)">03</p>'+
     '<h3 class="pn-h3" style="'+at(63,856)+'font-size:'+u(19)+';line-height:'+u(26)+';color:var(--teal);letter-spacing:.02em">INFORMATION ARCHITECTURE</h3>'+
-    '<div class="pn-art" style="'+at(159,896,1289)+'"><img src="'+D+'p19-tree.png" alt="Respectly\u2019s app structure branches into five sections: Learn, Practice, Perspectives, Journey and Profile." style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(159,896,1289)+'"><img loading="lazy" decoding="async" src="'+D+'p19-tree.png" alt="Respectly\u2019s app structure branches into five sections: Learn, Practice, Perspectives, Journey and Profile." style="width:100%"></div>'+
     branch(189,90,'Learn',['Build understanding,','one lesson at a time.'],['Foundations','Respect Basics','Understanding Others','Communication','Everyday Contexts','Digital Interactions','Key Takeaways'])+
     branch(478,388,'Practice',['Turn learning','into action.'],['Scenario Library','Public Spaces','Friendships','Dating','Workplace','Online Conversations','Group Settings','Review &amp; Outcomes'])+
     branch(807,704,'Perspectives',['See beyond your','own experience.'],['Your Perspective','Their Perspective','Compare Perspectives','Reflection Prompts','Empathy Builder','Key Insights'])+
@@ -455,14 +455,14 @@
     '<h2 class="pn-h" id="r22h" style="'+at(55,120,640)+'font-size:'+u(62)+';line-height:'+u(78)+'">Engineering the <em class="hb">experience</em></h2>'+
     '<p style="'+at(55,306,600)+'font-size:'+u(17)+';line-height:'+u(25.2)+'">'+HB(['Respectly was designed as a <span class="t">component-first system in Figma</span>','before being engineered into a high-fidelity web prototype using a','modern front-end stack. Rather than treating AI as a design tool, it','was used as a <span class="t">development accelerator</span> for handling','implementation while design direction, UX decisions, accessibility,','motion and quality remained human-led.'])+'</p>'+
     bstep(861.5,['01','Design'],'FIGMA',['Components','Auto Layout','Variables &amp; Tokens','Responsive Constraints','Interactive Prototype'],802)+
-    '<img class="pn-arrow" src="'+D+'p22-arrow.png" alt="" style="'+at(971,231,53)+'">'+
-    bstep(1134,['02','Development'],'CLAUDE CODE',['React &amp; TypeScript','Component Architecture','Responsive UI','Motion System','Debug &amp; Optimise'],1070)+
-    '<img class="pn-arrow" src="'+D+'p22-arrow.png" alt="" style="'+at(1244,231,53)+'">'+
+    '<img loading="lazy" decoding="async" class="pn-arrow" src="'+D+'p22-arrow.png" alt="" style="'+at(971,231,53)+'">'+
+    bstep(1134,['02','Development'],'CLAUDE',['React &amp; TypeScript','Component Architecture','Responsive UI','Motion System','Debug &amp; Optimise'],1070)+
+    '<img loading="lazy" decoding="async" class="pn-arrow" src="'+D+'p22-arrow.png" alt="" style="'+at(1244,231,53)+'">'+
     bstep(1406.5,['03','Prototype'],'HTML \u2022 CSS \u2022 JAVASCRIPT',['Interactive Prototype','Responsive Design','WCAG 2.2 AA','Performance Tested','User Testing Ready'],1347)+
     '<h3 class="pn-h3" style="'+at(55,540)+'font-size:'+u(19)+';line-height:'+u(26)+';color:var(--teal);letter-spacing:.02em">IMPLEMENTATION WORKFLOW</h3>'+
-    '<div class="pn-art" style="'+at(66,609,798)+'" data-m-hide><img src="'+D+'p22-flow.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(66,609,798)+'" data-m-hide><img loading="lazy" decoding="async" src="'+D+'p22-flow.png" alt="" style="width:100%"></div>'+
     '<div class="pn-steps pn-flow6" style="'+at(0,0,1,1)+'">'+flow(100.5,'DESIGN',['Component','system, Auto','Layout &amp;','Variables'])+flow(245,'BUILD',['React, TypeScript','&amp; AI-assisted','implementation'])+flow(390,'MOTION',['CSS Motion,','interactions &amp;','micro-','animations'])+flow(538.5,'QA',['Responsive','layouts &amp;','interaction','testing'])+flow(683.5,'A11Y',['WCAG 2.2 AA,','keyboard &amp;','screen reader','support'])+flow(828,'PERFORMANCE',['Optimisation,','code quality &amp;','production','polish'])+'</div>'+
-    '<div class="pn-art" style="'+at(237,773,599)+'" data-m-hide><img src="'+D+'p22-arc.png" alt="" style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(237,773,599)+'" data-m-hide><img loading="lazy" decoding="async" src="'+D+'p22-arc.png" alt="" style="width:100%"></div>'+
     '<p style="'+at(386,857,300)+'font-size:'+u(12)+';font-weight:700;color:#F29A0C;text-align:center">CONTINUOUS REFINEMENT</p>'+
     '<h3 class="pn-h3" style="'+at(964,540)+'font-size:'+u(19)+';line-height:'+u(26)+';color:var(--teal);letter-spacing:.02em">AI-ASSISTED DEVELOPMENT</h3>'+
     '<div class="pn-box" style="'+at(963,613,283,243)+'background:#EAF4F5;border-radius:'+u(20)+'"><h4 style="'+at(0,30,283)+'font-size:'+u(15)+';font-weight:600;color:var(--teal);text-align:center">AI-ASSISTED DEVELOPMENT</h4>'+
@@ -471,7 +471,7 @@
       '<ul class="pn-ul" style="'+at(32,66,235)+'font-size:'+u(15)+';line-height:'+u(22.5)+'">'+['Information Architecture','UX strategy','Accessibility','Motion direction','Visual refinement','Interaction quality'].map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul></div>'+
   '</section>';
   function rcard(x,i,title,body){return '<div class="pn-box" style="'+at(x,402,446,180)+'background:#EAF4F5;border-radius:'+u(22)+'">'+
-    '<img src="'+D+'p26-ico'+i+'.png" alt="" style="'+at(39,39,94)+'">'+
+    '<img loading="lazy" decoding="async" src="'+D+'p26-ico'+i+'.png" alt="" style="'+at(39,39,94)+'">'+
     '<h3 style="'+at(164,23,270)+'font-size:'+u(17)+';line-height:'+u(22.5)+';font-weight:600;color:var(--teal)">'+HB(title)+'</h3>'+
     '<p style="'+at(164,84,270)+'font-size:'+u(15)+';line-height:'+u(23)+'">'+HB(body)+'</p></div>';}
   P['images/respectly/26-reflection.jpg']=
@@ -481,7 +481,7 @@
     '<p style="'+at(518,118,580)+'font-size:'+u(17.5)+';line-height:'+u(27)+'">'+HB(['I chose this topic because I couldn\u2019t ignore the small things.','The route changes. The \u201Ctext me when you get home.\u201D The','everyday adjustments that slowly become normal.'])+'</p>'+
     '<p style="'+at(518,226,580)+'font-size:'+u(17.5)+';line-height:'+u(26)+'">'+HB(['Respectly changed the way I think about design. It\u2019s my way of','contributing to the world where understanding comes before','judgement. If this project leaves someone with one thought','they didn\u2019t have yesterday, I\u2019d consider that meaningful design.'])+'</p>'+
     '<div class="pn-vr" style="'+at(1176,100,null,256)+'" aria-hidden="true"></div>'+
-    '<div class="pn-art" style="'+at(1246,100,240)+'"><img src="'+D+'p26-note.png" alt="Handwritten note: Design should leave someone better than it found them." style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(1246,100,240)+'"><img loading="lazy" decoding="async" src="'+D+'p26-note.png" alt="Handwritten note: Design should leave someone better than it found them." style="width:100%"></div>'+
     rcard(54,0,['Something I\u2019d always','noticed.'],['I grew up seeing these moments.','This project made me stop and ask','why they had become so normal.'])+
     rcard(577,1,['I let the research','lead.'],['Some of my favourite ideas','never made it into the final','product; and I\u2019m glad they didn\u2019t.'])+
     rcard(1100,2,['The product is only','one part.'],['Designing this taught me to think','beyond features and consider','the larger system they exist in.'])+
@@ -549,7 +549,7 @@
     '<div class="pn-type" style="'+at(0,0,1,1)+'">'+[221,409,595,777].map(function(x){return line(x,972,1.5,57);}).join('')+
       TY.map(function(t){return '<div style="'+at(t[1],966,170)+'"><b>'+t[0]+'</b><span style="font-weight:'+t[2]+'">AaBbCcDdEeFfGg</span><span style="font-weight:'+t[2]+'">0123456789</span></div>';}).join('')+'</div>'+
     bl(1034,956,'CLEAR SPACE')+
-    '<div class="pn-art" style="'+at(1196,948,142)+'"><img src="'+D+'p21-clear.jpg" alt="Clear space diagram: an x-height margin marked on all four sides of the R mark." style="width:100%"></div>'+
+    '<div class="pn-art" style="'+at(1196,948,142)+'"><picture style="display:contents"><source type="image/webp" srcset="'+D+'p21-clear.webp"><img loading="lazy" decoding="async" src="'+D+'p21-clear.jpg" alt="Clear space diagram: an x-height margin marked on all four sides of the R mark." style="width:100%"></picture></div>'+
     '<p style="'+at(1388,976,200)+'font-size:'+u(13)+';line-height:'+u(18.5)+'">'+HB(['Clear space around the logo','should be equal to the','height of the inner counter.'])+'</p>'+
   '</section>';
 
@@ -575,7 +575,7 @@
     '</div>'+
     '<div class="pn-vr" style="'+at(169,372,null,644)+'" aria-hidden="true"></div><div class="pn-hr" style="'+at(43,443,605)+'background:#cfd3d8" aria-hidden="true"></div>'+
     '<div class="pn-tyscale" style="'+at(0,0,1,1)+'">'+
-      [[283,'p20-dev0',21,316,'MOBILE','320-768 px'],[416,'p20-dev1',32,453,'TABLET','768-1024 px'],[550,'p20-dev2',40,590,'DESKTOP','&gt;= 1024 px']].map(function(d){return '<img src="'+D+d[1]+'.png" alt="" style="'+at(d[0],384,d[2])+'"><p class="pn-dev" style="'+at(d[3],387)+'"><b>'+d[4]+'</b><span>'+d[5]+'</span></p>';}).join('')+
+      [[283,'p20-dev0',21,316,'MOBILE','320-768 px'],[416,'p20-dev1',32,453,'TABLET','768-1024 px'],[550,'p20-dev2',40,590,'DESKTOP','&gt;= 1024 px']].map(function(d){return '<img loading="lazy" decoding="async" src="'+D+d[1]+'.png" alt="" style="'+at(d[0],384,d[2])+'"><p class="pn-dev" style="'+at(d[3],387)+'"><b>'+d[4]+'</b><span>'+d[5]+'</span></p>';}).join('')+
       [344,483,621].map(function(x){return '<p class="pn-tiny" style="'+at(x-70,462,140)+'" aria-hidden="true">Size / Line Height (px)</p>';}).join('')+
       TS.map(function(c){return '<div class="pn-tycat" style="'+at(55,c[3],120)+'"><b>'+c[0]+'</b><span>'+c[1]+'</span><span>'+c[2]+'</span></div>'+
         c[4].map(function(r){return '<p class="pn-tyrow" style="'+at(207,r[1]-8)+'">'+r[0]+'</p>'+[r[2],r[3],r[4]].map(function(v,i){return '<p class="pn-tyval" style="'+at([318,457,595][i],r[1]-11)+'">'+v+'</p>';}).join('');}).join('');}).join('')+
@@ -597,12 +597,12 @@
     '<p class="pn-dsl" style="'+at(313,1132)+'">BUTTON VARIANTS</p>'+
     '<div class="pn-bv" style="'+at(0,0,1,1)+'">'+[['Primary',414],['Secondary',591],['Tertiary (Text)',771],['Destructive',924]].map(function(c){return '<p class="pn-bvh" style="'+at(c[1],1191)+'">'+c[0]+'</p>';}).join('')+
       [['Default',1253],['Hovered',1315],['Pressed',1378],['Loading',1441],['Disabled',1505]].map(function(r){return '<p class="pn-bvr" style="'+at(313,r[1])+'">'+r[0]+'</p>';}).join('')+'</div>'+
-    '<div class="pn-art pn-wide" style="'+at(409,1235,656)+'"><img src="'+D+'p20-buttons.png" alt="Button variants by state. Primary, teal fill; secondary, teal outline; tertiary, text link; destructive, red fill with a trash icon. Each shown default, hovered, pressed, loading with a spinner, and disabled in grey." style="width:100%"></div>'+
+    '<div class="pn-art pn-wide" style="'+at(409,1235,656)+'"><img loading="lazy" decoding="async" src="'+D+'p20-buttons.png" alt="Button variants by state. Primary, teal fill; secondary, teal outline; tertiary, text link; destructive, red fill with a trash icon. Each shown default, hovered, pressed, loading with a spinner, and disabled in grey." style="width:100%"></div>'+
     '<p class="pn-dsl" style="'+at(1151,1132)+'">BUTTON SIZES</p>'+
     '<div class="pn-bv" style="'+at(0,0,1,1)+'">'+[['Primary',1238],['Secondary',1416]].map(function(c){return '<p class="pn-bvh" style="'+at(c[1],1191)+'">'+c[0]+'</p>';}).join('')+
       [['Large','H: 48px',1252],['Medium','H: 40px',1354],['Small','H: 32px',1456]].map(function(r){return '<p class="pn-bvr" style="'+at(1157,r[2])+'">'+r[0]+'<small>'+r[1]+'</small></p>';}).join('')+'</div>'+
-    '<div class="pn-art" style="'+at(1227,1238,316)+'"><img src="'+D+'p20-sizes.png" alt="Button sizes for primary and secondary buttons: large, 48px high, minimum width 160px; medium, 40px high, minimum width 140px; small, 32px high, minimum width 120px." style="width:100%"></div>'+
-    dsHead(57,1600,'04','SPACING')+'<p style="'+at(160,1741,320)+'font-size:'+u(27)+';font-weight:600;text-align:center">4-Point Grid</p>'+'<div class="pn-art pn-wide" style="'+at(60,1825,552)+'"><img src="'+D+'p20-spacing.png" alt="4-point spacing scale shown as teal squares growing from 4pt to 48pt in 4pt steps, then 52pt to 84pt." style="width:100%"></div>'+dsHead(683,1600,'05','RADIUS')+'<ul class="pn-rad" style="'+at(0,0,1,1)+'">'+[[690, 1763, 112, 115], [856, 1764, 112, 111], [1023, 1761, 111, 114], [1189, 1764, 112, 111], [1356, 1786, 151, 66]].map(function(b,i){var t=[['radius-xs','4','Chips, tags',6],['radius-sm','8','Inputs, fields',9],['radius-md','12','Sheets, tips',13],['radius-lg','20','Cards',20],['radius-full','999','Pills, buttons',999]][i],cx=b[0]+b[2]/2;return '<li><i aria-hidden="true" style="'+at(b[0],b[1],b[2],b[3])+'border-radius:'+(t[3]>100?'999px':u(t[3]))+'"></i><b style="'+at(cx-80,1898,160)+'">'+t[0]+'</b><span class="v" style="'+at(cx-80,1922,160)+'">'+t[1]+(t[1]==='999'?'':'<small>px</small>')+'</span><span style="'+at(cx-80,1948,160)+'">'+t[2]+'</span></li>';}).join('')+'</ul>'+dsHead(57,2040,'06','GRID &amp; LAYOUT')+'<div class="pn-art pn-gridimg" style="'+at(83,2200,158)+'"><img src="'+D+'p20-grid0.png" alt="Mobile layout grid with 4 columns." style="width:100%"></div>'+'<div class="pn-art pn-gridimg" style="'+at(288,2230,240)+'"><img src="'+D+'p20-grid1.png" alt="Tablet layout grid with 8 columns." style="width:100%"></div>'+'<div class="pn-art pn-gridimg" style="'+at(575,2260,388)+'"><img src="'+D+'p20-grid2.png" alt="Desktop layout grid with a dark sidebar and 12 columns." style="width:100%"></div>'+'<div class="pn-gcap" style="'+at(0,0,1,1)+'">'+[[164,'Mobile','320-768 px','4 cols \u00b7 16 margin \u00b7 16 gutter'],[413,'Tablet','768-1024 px','8 cols \u00b7 24 margin \u00b7 24 gutter'],[779,'Desktop','\u2265 1024 px','12 cols \u00b7 32 margin \u00b7 24 gutter']].map(function(g){return '<p style="'+at(g[0]-130,2539,260)+'"><b>'+g[1]+'</b><span>'+g[2]+'</span><span>'+g[3]+'</span></p>';}).join('')+'</div>'+dsHead(1069,2066,'07','MOTION')+'<dl class="pn-mo" style="'+at(1069,2212,458)+'">'+[['ease \u00b7 settle','cubic-bezier(0.22, 1, 0.36, 1)'],['spring \u00b7 <span class="hb">hero</span>','stiffness 180 \u00b7 damping 24 \u00b7 mass <span class="hb">1.1</span>'],['spring \u00b7 interactive','stiffness 300 \u00b7 damping 30'],['stagger','60 ms'],['perspective','1400'],['duration','150 / 250 / 400 ms']].map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>';}).join('')+'</dl>'+dsHead(57,2702,'08','ICONOGRAPHY')+'<div class="pn-art" style="'+at(50,2830,510)+'"><img src="'+D+'p20-icons.png" alt="Line icon set: home, book, chat, edit, profile, search, bookmark, calendar, bell, lock, trophy and settings." style="width:100%"></div>'+dsHead(714,2702,'09','PROGRESS')+'<p class="pn-dsl" style="'+at(714,2846)+'">LINEAR PROGRESS</p>'+'<div class="pn-lin" role="img" aria-label="Linear progress bar about a third full" style="'+at(714,2933,159,14)+'"><i style="width:37%"></i></div>'+'<p class="pn-dsl" style="'+at(986,2846)+'">CIRCULAR PROGRESS</p>'+'<div class="pn-art" style="'+at(975,2870,160)+'"><img src="'+D+'p20-circ.png" alt="Circular progress ring at 72%." style="width:100%"></div>'+'<p class="pn-dsl" style="'+at(1240,2846)+'">STEP PROGRESS</p>'+'<div class="pn-art" style="'+at(1212,2918,378)+'"><img src="'+D+'p20-steps.png" alt="Step progress with steps 1 to 4, step 4 current." style="width:100%"></div>'+dsHead(56,3100,'10','CARDS &amp; COMPONENTS')+'<p class="pn-cl2" style="'+at(56,3272)+'"><b>Reflection Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(48,3295,293)+'">'+pic(D+'p20-c-reflection','Reflection card on a cream notebook page: What did you notice about your reaction? with a write-your-thoughts field.')+'</div>'+'<p class="pn-cl2" style="'+at(435,3131)+'"><b>Lesson Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(424,3160,241)+'">'+pic(D+'p20-c-lesson','Lesson card: lesson 03, Body Language, people notice your posture before your words, 6 minutes.')+'</div>'+'<p class="pn-cl2" style="'+at(774,3131)+'"><b>Scenario Card</b> \u2022 Tablet</p><div class="pn-art" style="'+at(764,3159,441)+'">'+pic(D+'p20-c-scenario','Scenario card: your friends keep making fun of someone after they have asked everyone to stop. What is the most respectful response? with four options.')+'</div>'+'<p class="pn-cl2" style="'+at(1317,3131)+'"><b>Streak Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(1307,3159,233)+'">'+pic(D+'p20-c-streak','Streak card on navy: a 7 day streak with the week ticked off and Keep it going!')+'</div>'+'<p class="pn-cl2" style="'+at(56,3575)+'"><b>Tip Card</b> \u2022 Desktop</p><div class="pn-art" style="'+at(47,3600,768)+'">'+pic(D+'p20-c-tip','Tip card: Respect shows up in the small moments, with a listen, respond and respect cycle around an ear icon.')+'</div>'+'<p class="pn-cl2" style="'+at(879,3575)+'"><b>Progress Card</b> \u2022 Desktop</p><div class="pn-art" style="'+at(871,3600,669)+'">'+pic(D+'p20-c-progress','Progress card: 65% overall progress, you are doing great, along a path from start through basics, practice and growth to mastery.')+'</div>'+'<p class="pn-cl2" style="'+at(56,4065)+'"><b>Module Card</b> \u2022 Desktop</p><div class="pn-art" style="'+at(47,4102,383)+'">'+pic(D+'p20-c-module','Module card: Understanding Boundaries, learn how to understand boundaries with clarity.')+'</div>'+'<p class="pn-cl2" style="'+at(485,4065)+'"><b>Insight Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(476,4102,239)+'">'+pic(D+'p20-c-insight','Insight card on navy: respect is not just about what you say, it is about how you make others feel, with a save button.')+'</div>'+'<p class="pn-cl2" style="'+at(789,4065)+'"><b>Badge/Status Cards</b> \u2022 Tablet</p><div class="pn-art" style="'+at(778,4102,767)+'">'+pic(D+'p20-c-badges','Four badge cards: First Reflection unlocked, Building the Habit in progress, Active Learner level 2, and Kind Dialogue unlocked.')+'</div>'+
+    '<div class="pn-art" style="'+at(1227,1238,316)+'"><img loading="lazy" decoding="async" src="'+D+'p20-sizes.png" alt="Button sizes for primary and secondary buttons: large, 48px high, minimum width 160px; medium, 40px high, minimum width 140px; small, 32px high, minimum width 120px." style="width:100%"></div>'+
+    dsHead(57,1600,'04','SPACING')+'<p style="'+at(160,1741,320)+'font-size:'+u(27)+';font-weight:600;text-align:center">4-Point Grid</p>'+'<div class="pn-art pn-wide" style="'+at(60,1825,552)+'"><img loading="lazy" decoding="async" src="'+D+'p20-spacing.png" alt="4-point spacing scale shown as teal squares growing from 4pt to 48pt in 4pt steps, then 52pt to 84pt." style="width:100%"></div>'+dsHead(683,1600,'05','RADIUS')+'<ul class="pn-rad" style="'+at(0,0,1,1)+'">'+[[690, 1763, 112, 115], [856, 1764, 112, 111], [1023, 1761, 111, 114], [1189, 1764, 112, 111], [1356, 1786, 151, 66]].map(function(b,i){var t=[['radius-xs','4','Chips, tags',6],['radius-sm','8','Inputs, fields',9],['radius-md','12','Sheets, tips',13],['radius-lg','20','Cards',20],['radius-full','999','Pills, buttons',999]][i],cx=b[0]+b[2]/2;return '<li><i aria-hidden="true" style="'+at(b[0],b[1],b[2],b[3])+'border-radius:'+(t[3]>100?'999px':u(t[3]))+'"></i><b style="'+at(cx-80,1898,160)+'">'+t[0]+'</b><span class="v" style="'+at(cx-80,1922,160)+'">'+t[1]+(t[1]==='999'?'':'<small>px</small>')+'</span><span style="'+at(cx-80,1948,160)+'">'+t[2]+'</span></li>';}).join('')+'</ul>'+dsHead(57,2040,'06','GRID &amp; LAYOUT')+'<div class="pn-art pn-gridimg" style="'+at(83,2200,158)+'"><img loading="lazy" decoding="async" src="'+D+'p20-grid0.png" alt="Mobile layout grid with 4 columns." style="width:100%"></div>'+'<div class="pn-art pn-gridimg" style="'+at(288,2230,240)+'"><img loading="lazy" decoding="async" src="'+D+'p20-grid1.png" alt="Tablet layout grid with 8 columns." style="width:100%"></div>'+'<div class="pn-art pn-gridimg" style="'+at(575,2260,388)+'"><img loading="lazy" decoding="async" src="'+D+'p20-grid2.png" alt="Desktop layout grid with a dark sidebar and 12 columns." style="width:100%"></div>'+'<div class="pn-gcap" style="'+at(0,0,1,1)+'">'+[[164,'Mobile','320-768 px','4 cols \u00b7 16 margin \u00b7 16 gutter'],[413,'Tablet','768-1024 px','8 cols \u00b7 24 margin \u00b7 24 gutter'],[779,'Desktop','\u2265 1024 px','12 cols \u00b7 32 margin \u00b7 24 gutter']].map(function(g){return '<p style="'+at(g[0]-130,2539,260)+'"><b>'+g[1]+'</b><span>'+g[2]+'</span><span>'+g[3]+'</span></p>';}).join('')+'</div>'+dsHead(1069,2066,'07','MOTION')+'<dl class="pn-mo" style="'+at(1069,2212,458)+'">'+[['ease \u00b7 settle','cubic-bezier(0.22, 1, 0.36, 1)'],['spring \u00b7 <span class="hb">hero</span>','stiffness 180 \u00b7 damping 24 \u00b7 mass <span class="hb">1.1</span>'],['spring \u00b7 interactive','stiffness 300 \u00b7 damping 30'],['stagger','60 ms'],['perspective','1400'],['duration','150 / 250 / 400 ms']].map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>';}).join('')+'</dl>'+dsHead(57,2702,'08','ICONOGRAPHY')+'<div class="pn-art" style="'+at(50,2830,510)+'"><img loading="lazy" decoding="async" src="'+D+'p20-icons.png" alt="Line icon set: home, book, chat, edit, profile, search, bookmark, calendar, bell, lock, trophy and settings." style="width:100%"></div>'+dsHead(714,2702,'09','PROGRESS')+'<p class="pn-dsl" style="'+at(714,2846)+'">LINEAR PROGRESS</p>'+'<div class="pn-lin" role="img" aria-label="Linear progress bar about a third full" style="'+at(714,2933,159,14)+'"><i style="width:37%"></i></div>'+'<p class="pn-dsl" style="'+at(986,2846)+'">CIRCULAR PROGRESS</p>'+'<div class="pn-art" style="'+at(975,2870,160)+'"><img loading="lazy" decoding="async" src="'+D+'p20-circ.png" alt="Circular progress ring at 72%." style="width:100%"></div>'+'<p class="pn-dsl" style="'+at(1240,2846)+'">STEP PROGRESS</p>'+'<div class="pn-art" style="'+at(1212,2918,378)+'"><img loading="lazy" decoding="async" src="'+D+'p20-steps.png" alt="Step progress with steps 1 to 4, step 4 current." style="width:100%"></div>'+dsHead(56,3100,'10','CARDS &amp; COMPONENTS')+'<p class="pn-cl2" style="'+at(56,3272)+'"><b>Reflection Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(48,3295,293)+'">'+pic(D+'p20-c-reflection','Reflection card on a cream notebook page: What did you notice about your reaction? with a write-your-thoughts field.')+'</div>'+'<p class="pn-cl2" style="'+at(435,3131)+'"><b>Lesson Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(424,3160,241)+'">'+pic(D+'p20-c-lesson','Lesson card: lesson 03, Body Language, people notice your posture before your words, 6 minutes.')+'</div>'+'<p class="pn-cl2" style="'+at(774,3131)+'"><b>Scenario Card</b> \u2022 Tablet</p><div class="pn-art" style="'+at(764,3159,441)+'">'+pic(D+'p20-c-scenario','Scenario card: your friends keep making fun of someone after they have asked everyone to stop. What is the most respectful response? with four options.')+'</div>'+'<p class="pn-cl2" style="'+at(1317,3131)+'"><b>Streak Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(1307,3159,233)+'">'+pic(D+'p20-c-streak','Streak card on navy: a 7 day streak with the week ticked off and Keep it going!')+'</div>'+'<p class="pn-cl2" style="'+at(56,3575)+'"><b>Tip Card</b> \u2022 Desktop</p><div class="pn-art" style="'+at(47,3600,768)+'">'+pic(D+'p20-c-tip','Tip card: Respect shows up in the small moments, with a listen, respond and respect cycle around an ear icon.')+'</div>'+'<p class="pn-cl2" style="'+at(879,3575)+'"><b>Progress Card</b> \u2022 Desktop</p><div class="pn-art" style="'+at(871,3600,669)+'">'+pic(D+'p20-c-progress','Progress card: 65% overall progress, you are doing great, along a path from start through basics, practice and growth to mastery.')+'</div>'+'<p class="pn-cl2" style="'+at(56,4065)+'"><b>Module Card</b> \u2022 Desktop</p><div class="pn-art" style="'+at(47,4102,383)+'">'+pic(D+'p20-c-module','Module card: Understanding Boundaries, learn how to understand boundaries with clarity.')+'</div>'+'<p class="pn-cl2" style="'+at(485,4065)+'"><b>Insight Card</b> \u2022 Mobile</p><div class="pn-art" style="'+at(476,4102,239)+'">'+pic(D+'p20-c-insight','Insight card on navy: respect is not just about what you say, it is about how you make others feel, with a save button.')+'</div>'+'<p class="pn-cl2" style="'+at(789,4065)+'"><b>Badge/Status Cards</b> \u2022 Tablet</p><div class="pn-art" style="'+at(778,4102,767)+'">'+pic(D+'p20-c-badges','Four badge cards: First Reflection unlocked, Building the Habit in progress, Active Learner level 2, and Kind Dialogue unlocked.')+'</div>'+
   '</section>';
 
   P['images/respectly/24-live-app-qr.png']=
@@ -610,8 +610,8 @@
     '<p class="pn-label" style="'+at(55,57)+'">Design showcase</p>'+
     '<h2 class="pn-h" id="r24h" style="'+at(55,170,500)+'font-size:'+u(62)+';line-height:'+u(77)+'">Explore <em class="hb">Respectly</em></h2>'+
     '<p style="'+at(55,362,320)+'font-size:'+u(17)+';line-height:'+u(25)+'">'+HB(['Scan to experience the live','Respectly application.'])+'</p>'+
-    '<div class="pn-art" style="'+at(672,44,294)+'"><img src="'+D+'p24-qr.png" alt="QR code linking to the live Respectly web app." style="width:100%"></div>'+
-    '<a class="pn-link" href="https://aashikavinod.github.io/Respectly" target="_blank" rel="noopener" style="'+at(674,365,320,54)+'"><img src="'+D+'p24-link.png" alt="" style="width:'+u(54)+'">Deployed Web App<span class="pn-sr"> (opens in a new tab)</span></a>'+
+    '<div class="pn-art" style="'+at(672,44,294)+'"><img loading="lazy" decoding="async" src="'+D+'p24-qr.png" alt="QR code linking to the live Respectly web app." style="width:100%"></div>'+
+    '<a class="pn-link" href="https://aashikavinod.github.io/Respectly" target="_blank" rel="noopener" style="'+at(674,365,320,54)+'"><img loading="lazy" decoding="async" src="'+D+'p24-link.png" alt="" style="width:'+u(54)+'">Deployed Web App<span class="pn-sr"> (opens in a new tab)</span></a>'+
     '<p style="'+at(1075,377,440)+'font-size:'+u(13)+';line-height:'+u(19)+'">'+HB(['Just exploring? You can sign in using a test username and any','temporary password to try the app. No personal details needed.'])+'</p>'+
   '</section>';
   var C1=[[68,390,32],[114,408,33],[161,421,33],[207,433,33],[254,435,33],[300,439,34],[346,439,34],[393,439,34]];
@@ -625,19 +625,19 @@
     '<div class="pn-bars" role="img" aria-label="Participants per day across the seven-day pilot: 61 joined, falling gradually to 44 on day 7." style="'+at(0,0,1,1)+'">'+
       C1.map(function(b){return '<i style="'+at(b[0],b[1],b[2],561-b[1])+'"></i>';}).join('')+'<i class="on" style="'+at(440,438,33,124)+'"></i>'+
       '<span style="'+at(70,362)+'">61</span><span class="b" style="'+at(438,407)+'">44</span></div>'+
-    '<div class="pn-art pn-mob" style="'+at(0,0,1,1)+'"><img src="'+D+'p25-m1.png" alt="Participants per day across the seven-day pilot: 61 joined, falling gradually to 44 on day 7." style="width:100%"></div>'+'<p style="'+at(68,568)+'font-size:'+u(15.5)+'">Joined</p><p style="'+at(426,568)+'font-size:'+u(15.5)+';font-weight:600">Day 7</p>'+
+    '<div class="pn-art pn-mob" style="'+at(0,0,1,1)+'"><img loading="lazy" decoding="async" src="'+D+'p25-m1.png" alt="Participants per day across the seven-day pilot: 61 joined, falling gradually to 44 on day 7." style="width:100%"></div>'+'<p style="'+at(68,568)+'font-size:'+u(15.5)+'">Joined</p><p style="'+at(426,568)+'font-size:'+u(15.5)+';font-weight:600">Day 7</p>'+
     '<p style="'+at(68,598,520)+'font-size:'+u(19.5)+'"><b style="font-weight:600">44 of 61</b> (72%) completed all seven days.</p>'+
     '<p style="'+at(68,626,520)+'font-size:'+u(16.5)+';color:#4b5560">Everyone who finished Day 4 completed it.</p>'+
     '<h3 class="pn-h3" style="'+at(619,268)+'font-size:'+u(28)+';line-height:'+u(34)+'"><em class="t">They felt more confident</em></h3>'+
     '<div class="pn-bars" role="img" aria-label="Confident noticing her discomfort: 36% before, 89% after. Confident knowing how to help: 27% before, 86% after." style="'+at(0,0,1,1)+'">'+
       '<i style="'+at(644,501,61,64)+'"></i><i class="on" style="'+at(718,405,61,160)+'"></i><i style="'+at(859,517,62,48)+'"></i><i class="on" style="'+at(933,411,61,154)+'"></i>'+
       [[674,468,'36%'],[748,372,'89%'],[890,484,'27%'],[963,378,'86%']].map(function(v){return '<span class="v" style="'+at(v[0]-40,v[1],80)+'">'+v[2]+'</span>';}).join('')+'</div>'+
-    '<div class="pn-art pn-mob" style="'+at(0,0,1,1)+'"><img src="'+D+'p25-m2.png" alt="Confident noticing her discomfort: 36% before, 89% after. Confident knowing how to help: 27% before, 86% after." style="width:100%"></div>'+'<p style="'+at(612,571,200)+'font-size:'+u(16)+';line-height:'+u(20)+';text-align:center">'+HB(['Confident noticing','her discomfort'])+'</p>'+
+    '<div class="pn-art pn-mob" style="'+at(0,0,1,1)+'"><img loading="lazy" decoding="async" src="'+D+'p25-m2.png" alt="Confident noticing her discomfort: 36% before, 89% after. Confident knowing how to help: 27% before, 86% after." style="width:100%"></div>'+'<p style="'+at(612,571,200)+'font-size:'+u(16)+';line-height:'+u(20)+';text-align:center">'+HB(['Confident noticing','her discomfort'])+'</p>'+
     '<p style="'+at(826,571,200)+'font-size:'+u(16)+';line-height:'+u(20)+';text-align:center">'+HB(['Confident knowing','how to help'])+'</p>'+
     '<p style="'+at(619,624,520)+'font-size:'+u(17)+';color:#4b5560"><i class="pn-key"></i>Before <i class="pn-key on"></i>After \u00b7 share rating 4-5 of 5</p>'+
     '<p style="'+at(619,649,520)+'font-size:'+u(17)+';color:#4b5560">n = 44 finishers \u00b7 Fisher\u2019s exact, p &lt; 0.001</p>'+
     '<h3 class="pn-h3" style="'+at(1169,268)+'font-size:'+u(28)+';line-height:'+u(34)+'"><em class="t">They kept going</em></h3>'+
-    '<div class="pn-art" style="'+at(1180,322,236)+'"><img src="'+D+'p25-ring.png" alt="" style="width:100%"><p class="pn-tag pn-ring" style="'+at(0,90,236)+'">70%</p></div>'+
+    '<div class="pn-art" style="'+at(1180,322,236)+'"><img loading="lazy" decoding="async" src="'+D+'p25-ring.png" alt="" style="width:100%"><p class="pn-tag pn-ring" style="'+at(0,90,236)+'">70%</p></div>'+
     '<p style="'+at(1169,580,420)+'font-size:'+u(20)+'">chose to do the optional Day 8.</p>'+
     '<p style="'+at(1169,606,420)+'font-size:'+u(17)+';color:#4b5560">31 of 44 finishers</p>'+
     '<div class="pn-hr" style="'+at(67,717,1436)+'background:#E6E9EC" aria-hidden="true"></div>'+

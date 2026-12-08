@@ -35,3 +35,9 @@
 
 /* Nunito Bold, Unmapped pill label (OFL, from Google Fonts, Latin subset) */
 @font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url(nunito-700.woff2) format('woff2')}
+
+/* Playfair Display (IndiaHCI award banner) and Caveat (After Hours notes): self-hosted from Fontsource, SIL OFL. */
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500;font-display:swap;src:url(playfair-display-latin-500-italic.woff2) format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(playfair-display-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:400;font-display:swap;src:url(caveat-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(caveat-latin-600-normal.woff2) format('woff2');}

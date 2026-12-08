@@ -31,7 +31,12 @@
       var a = document.createElement("a");
       a.setAttribute("href", l.url);
       a.textContent = l.label;
-      if (/^https?:/.test(l.url)) { a.setAttribute("target", "_blank"); a.setAttribute("rel", "noopener"); }
+      if (l.download) { a.setAttribute("download", ""); a.setAttribute("type", "application/pdf"); }
+      if (/^https?:/.test(l.url)) {
+        a.setAttribute("target", "_blank"); a.setAttribute("rel", "noopener noreferrer");
+        a.appendChild(document.createTextNode(" \u2197"));
+        a.setAttribute("aria-label", l.label + " (opens in a new tab)");
+      }
       soc.appendChild(a);
     });
   }
