@@ -704,6 +704,16 @@
   /* the diagram's glow/vignette is designed for the navy background: fade it when the page background is light (no grey band at the hand-over) */
   .venn-sticky::before{transition:opacity .35s ease;}
   html:not(.bg-dark) .venn-sticky::before{opacity:0;}
+
+  /* card link overlay: the whole card is a real link */
+  .folder .fold-link{position:absolute;inset:0;z-index:5;border-radius:inherit;}
+  @media (max-width:1024px){ #work .folder{position:relative !important;} }
+  .folder .fold-link:focus-visible{outline:2px solid #F2540D;outline-offset:4px;}
+
+  /* plain role line under the tagline */
+  .hero-plain{margin:8px auto 0;max-width:34ch;font-family:'Instrument Sans',sans-serif;font-size:clamp(14px,1.15vw,16px);line-height:1.5;color:#3C4A6B;text-align:center;opacity:0;transform:translateY(6px);transition:opacity .6s ease .1s,transform .6s ease .1s;}
+  .hero-inner.revealed .hero-plain{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){ .hero-plain{opacity:1;transform:none;transition:none;} }
 </style>
 </head>
 <body>
@@ -751,6 +761,7 @@
       <span class="hn-line"><span>Vinod</span></span>
     </h1>
     <p class="hero-tagline" id="heroTagline">0-to-1 AI-native product builder</p>
+    <p class="hero-plain" id="heroPlain">I design products end to end, from research to a working prototype.</p>
     <a class="hero-skip" id="heroSkip" href="#work">skip straight to the work &rarr;</a>
     <div class="scroll-hint" id="scrollHint"><span class="sh-lead">Scroll to render the system</span><span class="sh-sub">the work makes more sense from here</span><div class="scroll-chev"><span></span><span></span><span></span></div></div>
   </div>
@@ -788,7 +799,7 @@
           <span class="ev-plot"></span><span class="ev-stem"></span>
           <span class="ev-glyph" aria-hidden="true"><svg viewBox="0 0 26 20"><path class="g-line" d="M1 12 H6 L8.5 4 L11.5 16 L14 10 H25"/></svg></span>
           <span class="ev-idx">01</span>
-          <span class="ev-title">UPTIME</span>
+          <span class="ev-title">EXPERIENCE</span>
           <span class="ev-val" data-pad="2"><span class="ev-num">02</span><span class="ev-suffix">+</span></span>
           <span class="ev-unit">years</span>
           <span class="ev-label">designing</span>
@@ -797,7 +808,7 @@
           <span class="ev-plot"></span><span class="ev-stem"></span>
           <span class="ev-glyph" aria-hidden="true"><svg viewBox="0 0 26 22"><path class="g-edge" d="M5 6 L20 16 M5 6 L21 6"/><circle class="g-node n1" cx="5" cy="6" r="2.3"/><circle class="g-node n2" cx="21" cy="6" r="2.3"/><circle class="g-node n3" cx="20" cy="16" r="2.3"/></svg></span>
           <span class="ev-idx">02</span>
-          <span class="ev-title">CONNECTIONS</span>
+          <span class="ev-title">COLLABORATION</span>
           <span class="ev-val" data-pad="2"><span class="ev-num">15</span><span class="ev-suffix">+</span></span>
           <span class="ev-unit">companies &amp; clients</span>
           <span class="ev-label">worked with</span>
@@ -806,7 +817,7 @@
           <span class="ev-plot"></span><span class="ev-stem"></span>
           <span class="ev-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="g-arrow" d="M12 20 V5 M6.5 10.5 L12 4.5 L17.5 10.5"/><path class="g-pad" d="M6 21.5 H18"/></svg></span>
           <span class="ev-idx">03</span>
-          <span class="ev-title">DEPLOYMENTS</span>
+          <span class="ev-title">SHIPPED</span>
           <span class="ev-val" data-pad="2"><span class="ev-num">08</span><span class="ev-suffix">+</span></span>
           <span class="ev-unit">digital experiences</span>
           <span class="ev-label">shipped</span>
@@ -815,7 +826,7 @@
           <span class="ev-plot"></span><span class="ev-stem"></span>
           <span class="ev-glyph" aria-hidden="true"><svg viewBox="0 0 26 26"><ellipse class="g-orbit" cx="13" cy="13" rx="11" ry="4.6" transform="rotate(-22 13 13)"/><circle class="g-globe" cx="13" cy="13" r="5.5"/><g class="g-satgrp"><circle class="g-sat" cx="24" cy="13" r="1.7"/></g></svg></span>
           <span class="ev-idx">04</span>
-          <span class="ev-title">WORLD DOMINATION</span>
+          <span class="ev-title">REACH</span>
           <span class="ev-val" data-pad="2"><span class="ev-num">03</span></span>
           <span class="ev-unit">continents</span>
           <span class="ev-label">reached</span>
@@ -1131,15 +1142,14 @@
   [].slice.call(document.querySelectorAll('.ev-val')).forEach(function(el){
     var num=el.querySelector('.ev-num'); if(!num) return;
     var v=parseInt(num.textContent,10); if(isNaN(v)) return;
-    el.setAttribute('data-value',v);
-    if(!EV_RM) num.textContent=evPad(0,el);
+    el.setAttribute('data-value',v);   // the real number stays on screen until the count-up starts (never 00 for a visitor who skips it)
   });
   function evCountUp(el){
     if(!el||el.__ct) return; el.__ct=1;
     var num=el.querySelector('.ev-num'), target=parseInt(el.getAttribute('data-value'),10);
     if(!num||isNaN(target)) return;
     if(EV_RM){ num.textContent=evPad(target,el); return; }
-    var start=null,dur=1000;
+    num.textContent=evPad(0,el); var start=null,dur=1000;
     function step(now){ if(start===null)start=now; var p=Math.min(1,(now-start)/dur), e=1-Math.pow(1-p,3);
       num.textContent=evPad(Math.round(target*e),el);
       if(p<1) requestAnimationFrame(step); }
@@ -1570,11 +1580,14 @@
 
   document.querySelectorAll('.folder').forEach(f=>{
     var launch=function(){var u=f.dataset.href;if(!u)return;f.classList.add('traced');var _rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(function(){window.location.href=u;},_rm?0:240);};
-    f.setAttribute('role','link'); f.setAttribute('tabindex','0');
+    /* a real link covers the card: new tab, copy link and bookmarks work; a plain click still plays the card animation */
+    var nmTxt=(f.querySelector('.fi-name')||{}).textContent||'Case study';
+    var lk=document.createElement('a'); lk.className='fold-link'; lk.href=f.dataset.href; lk.setAttribute('aria-label',nmTxt.trim()+' case study');
+    lk.addEventListener('click',function(ev){ if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey||ev.button!==0) return; ev.preventDefault(); ev.stopPropagation(); launch(); });
+    f.appendChild(lk); f.removeAttribute('role'); f.removeAttribute('tabindex');
     var nm=f.querySelector('.fi-name'), tb=f.querySelector('.folder-tab');
     /* accessible name comes from the folder's visible text */
-    f.addEventListener('click',launch);
-    f.addEventListener('keydown',function(ev){ if(ev.key==='Enter'||ev.key===' '||ev.key==='Spacebar'){ ev.preventDefault(); launch(); } });
+    f.addEventListener('click',function(ev){ if(ev.target.closest('.fold-link')) return; launch(); });
   });
   function scrollToWorkSpread(){
     var w=document.getElementById('work'); if(!w)return;
