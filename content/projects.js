@@ -2,7 +2,11 @@
    PROJECTS  -  every case study lives here (ONE place).
    This drives the homepage folders, the folder hover-notes,
    the native project intro/metadata block on each case-study
+<<<<<<< HEAD
    page, and the per-page SEO.
+=======
+   page (shown ABOVE the Behance embed), and the per-page SEO.
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
 
    To ADD a project:      copy a whole { ... } block, paste it,
                           and change the values. Give it a new
@@ -56,6 +60,7 @@ window.PROJECTS = [
     folderNote: "Helping men notice what women navigate every day.",
     folderMeta: "Product design \u00b7 UX research \u00b7 Front-end build<br>2025 \u00b7 2026",
     title: "Respectly",
+<<<<<<< HEAD
     tag: "Shipped",
     discipline: "UX Research · Interaction · Visual · Build",
     year: "2025 · 2026",
@@ -66,10 +71,23 @@ window.PROJECTS = [
     status: "Shipped",
     team: "Solo",
     methods: "UX Research \u00b7 Gamification \u00b7 Behaviour Design \u00b7 Information Architecture \u00b7 Interaction Design \u00b7 Usability Testing \u00b7 Field Pilot",
+=======
+    tag: "Solo",
+    discipline: "UX Research · Interaction · Visual · Build",
+    year: "2025 · 2026",
+    descriptor: "Building everyday awareness through respectful interactions",
+    overview: "Respectly is a mobile learning platform that helps young men build empathy, awareness, and respectful relationship skills through reflection and real-world practice.",
+    contribution: "I led the project end to end across UX research, product strategy, interaction design, visual design, branding, prototyping, usability testing, and front-end development.",
+    role: "Product Designer · UX Researcher · UX Engineer",
+    status: "Shipped",
+    team: "Solo",
+    methods: "UX Research · User Research · Accessibility · Information Architecture · Interaction Design · Usability Testing · Prototyping",
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     tools: "Figma · Adobe Illustrator · HTML/CSS/JavaScript",
     thumbnail: "a",
     eyebrow: "Case Study 01",
     behance: "https://www.behance.net/aashikav2",
+<<<<<<< HEAD
     summary: "A gamified learning platform that helps men notice and change the everyday behaviour that shapes women's safety. I researched, designed, illustrated and built it alone, proved it in a 7-day field pilot with 61 men, and grew it into a 100-day journey. It won the Best Student Design Award at IndiaHCI 2026.",
     images: [
       {src:"images/respectly/01-cover-page.jpg", cap:"Cover", alt:"Respectly cover: a gamified learning platform on men's everyday behaviour and women's safety"},
@@ -108,14 +126,53 @@ window.PROJECTS = [
       {v:"70%", l:"of finishers chose to keep going with an optional extra day"}
     ],
     metricsNote: "7-day field pilot with 61 men, before vs after. Self-reported; both confidence gains are significant (Fisher's exact test, p < 0.001). The pilot has since grown into the full 100-day journey.",
+=======
+    summary: "A mobile learning platform that helps young men build empathy and respectful relationship skills through reflection and real-world practice. I designed, illustrated, and engineered it end to end, on the belief that the smallest everyday moments leave the biggest impact.",
+    images: [
+      {src:"images/respectly/01-cover-page.jpg", alt:"Respectly cover, a mobile learning platform focused on empathy and respectful relationships"},
+      {type:"video", src:"videos/respectly-teaser.mp4", poster:"videos/respectly-teaser-poster.jpg", kind:"teaser", alt:"Respectly teaser film"},
+      {src:"images/respectly/02-metadata.jpg", alt:"Respectly project metadata and overview"},
+      {src:"images/respectly/03-why-this-problem-matters.jpg", alt:"Why the problem Respectly addresses matters"},
+      {src:"images/respectly/04-problem-space-explorations.jpg", alt:"Problem space explorations for Respectly"},
+      {src:"images/respectly/05-initial-hypotheses.jpg", alt:"Initial hypotheses for Respectly"},
+      {src:"images/respectly/06-secondary-research.jpg", alt:"Secondary research for Respectly"},
+      {src:"images/respectly/07-primary-research.jpg", alt:"Primary research for Respectly"},
+      {src:"images/respectly/08-research-wall.jpg", alt:"Research wall of findings for Respectly"},
+      {src:"images/respectly/09-affinity-map-synthesis.jpg", alt:"Affinity map synthesis of Respectly research"},
+      {src:"images/respectly/10-personas.jpg", alt:"User personas for Respectly"},
+      {src:"images/respectly/11-empathy-maps.jpg", alt:"Empathy maps for Respectly users"},
+      {src:"images/respectly/12-insight-extraction-and-reframing-the-problem.jpg", alt:"Insight extraction and problem reframing for Respectly"},
+      {src:"images/respectly/13-hmw.jpg", alt:"How Might We questions framing the Respectly design direction"},
+      {src:"images/respectly/14-ideations.jpg", alt:"Ideation sketches for Respectly"},
+      {src:"images/respectly/15-final-concept-justification.jpg", alt:"Final concept and justification for Respectly"},
+      {src:"images/respectly/16-competitor-ladscape.jpg", alt:"Competitor landscape for Respectly"},
+      {src:"images/respectly/17-product-strategy.jpg", alt:"Product strategy for Respectly"},
+      {src:"images/respectly/18-concept-development.jpg", alt:"Concept development for Respectly"},
+      {src:"images/respectly/19-ia.jpg", alt:"Respectly information architecture showing the structure of the mobile learning experience"},
+      {src:"images/respectly/20-design-system.jpg", alt:"Respectly design system showing typography, colour, components, and interface patterns"},
+      {src:"images/respectly/21-branding.jpg", alt:"Respectly branding and visual identity"},
+      {src:"images/respectly/22-code-and-technical-build.jpg", alt:"Respectly front-end code and technical build"},
+      {src:"images/respectly/23-usability-testing.jpg", alt:"Usability testing of the Respectly prototype"},
+      {type:"video", src:"videos/respectly-mvp-walkthrough.mp4", poster:"videos/respectly-mvp-walkthrough-poster.jpg", kind:"walkthrough", alt:"Walkthrough of the Respectly app showing its main screens"},
+      {src:"images/respectly/24-live-app-qr.png", alt:"Scan the QR code to open the live Respectly web app; sign in with a test username and any temporary password, no personal details needed"},
+      {src:"images/respectly/25-pilot-results.png", alt:"Seven-day field pilot with 61 participants: 44 of 61 (72 percent) completed all seven days; confidence noticing her discomfort rose from 36 to 89 percent and knowing how to help from 27 to 86 percent; 70 percent did the optional Day 8"},
+      {src:"images/respectly/26-reflection.jpg", alt:"Project reflection and outcomes for Respectly"}
+    ],
+    prototype: { type:"html", url:"https://aashikavinod.github.io/Respectly", label:"Respectly · live prototype", at:25 },
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     award: {
       logo:"images/respectly/indiahci-logo-white.png",
       kicker:"Student Design Consortium · IndiaHCI 2026",
       title:"Best Student Design Award",
       highlights:["7 finalist teams","Up against Masters teams from the IITs & NID","A record year for submissions"],
       photos:[
+<<<<<<< HEAD
         {src:"images/respectly/27-sdc-presentation.jpg", cap:"IndiaHCI presentation", alt:"Aashika Vinod presenting Respectly on stage at the IndiaHCI 2026 Student Design Consortium"},
         {src:"images/respectly/28-sdc-poster.jpg", cap:"IndiaHCI poster", alt:"Aashika Vinod with the Respectly research poster, laptop, and live app at the IndiaHCI 2026 Student Design Consortium"}
+=======
+        {src:"images/respectly/27-sdc-presentation.jpg", alt:"Aashika Vinod presenting Respectly on stage at the IndiaHCI 2026 Student Design Consortium"},
+        {src:"images/respectly/28-sdc-poster.jpg", alt:"Aashika Vinod with the Respectly research poster, laptop, and live app at the IndiaHCI 2026 Student Design Consortium"}
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
       ]
     }
   },
@@ -125,6 +182,7 @@ window.PROJECTS = [
        developer-ready handoff. Keep this NDA-safe: no confidential
        detail, and do NOT claim it was built/developed by Aashika. */
     slug: "3bhuvan",
+<<<<<<< HEAD
     seoTitle: "3Bhuvan · Enterprise Temple SaaS · Aashika Vinod",
     seoDesc: "Case study: restructuring an 18-module temple operations SaaS into 7 sections as its only designer for most of the build. Structure and decisions in full, screens under NDA.",
     hero: {"kicker": "Case study 02", "theme": "bx-page", "glance": {"cls": "pn-b", "word": "<span class=\"rg-word\"><b class=\"rg-3\">3</b>Bhuvan</span>", "art": {"src": "images/3bhuvan/pn/b01-art", "alt": "Illustration: a laptop showing the 3Bhuvan dashboard in front of a temple tower"}, "label": "At a glance", "links": [{"label": "See the live website", "href": "https://3bhuvan.com", "ext": true}, {"label": "Case study PDF", "href": "case-studies/Aashika-Vinod-3Bhuvan-Case-Study.pdf", "download": true}], "summary": "Giving a sprawling temple platform a clear structure.", "facts": ["UI/UX and visual designer", "Intern, then part-time", "8-9 months", "Under NDA"], "band": {"title": "What I delivered", "stats": [{"v": "18 → 7", "l": "modules regrouped into sections", "viz": {"t": "group", "a": 18, "b": 7}}, {"v": "62", "l": "frames designed"}, {"v": "10M+", "l": "devotees on the platform", "s": "Company figure"}]}, "points": [{"k": "Problem", "ico": "eye", "h": "No structure.", "v": "72 planned features in 18 modules, with no priority."}, {"k": "Solution", "ico": "spark", "h": "7 clear sections.", "v": "Every feature got a clear place."}, {"k": "My role", "ico": "person", "h": "Main designer.", "v": "Structure, flows, UI and handoff, for most of the build."}], "sub": "Software temples use for operations, donations and devotees. As its main designer, I shaped 72 features into 7 clear sections."}},
@@ -150,9 +208,24 @@ window.PROJECTS = [
     team: "Only designer for most of the build, with a dev team",
     methods: "Information Architecture \u00b7 User Flows \u00b7 Design Systems \u00b7 Interaction Design \u00b7 UI Design \u00b7 Brand & Social",
     tools: "Figma \u00b7 Illustrator \u00b7 Photoshop \u00b7 Canva \u00b7 Notion",
+=======
+    title: "3Bhuvan",
+    tag: "Shipped",
+    discipline: "UX Research · Product · UI",
+    year: "",
+    descriptor: "Designing clearer experiences for real-world workflows",
+    overview: "3Bhuvan is a real-world digital product focused on making complex workflows clearer and easier to navigate.",
+    contribution: "I worked across UX research, product thinking, information architecture, interaction design, and UI design, taking the experience from problem exploration through a developer-ready handoff.",
+    role: "UX Researcher · Product Designer",
+    status: "Shipped / Handed Off",
+    team: "Collaborative",
+    methods: "UX Research · Information Architecture · User Flows · Interaction Design · UI Design · Prototyping",
+    tools: "Figma",
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     thumbnail: "b",
     eyebrow: "Case Study 02",
     behance: "https://www.behance.net/aashikav2",
+<<<<<<< HEAD
     summary: "AgroZone Technology's enterprise SaaS for temple operations, which the company reports is used by 360+ temples and 10M+ devotees. I was the only designer on it for most of the build, taking it from a long feature list to a full IA, design system and 62 designed screens before the dev team took it into build.",
     metrics: [
       {v:"360+", l:"temples run on the platform"},
@@ -178,6 +251,10 @@ window.PROJECTS = [
       {src:"images/3bhuvan/3b-14.jpg", cap:"Reported figures", alt:"Panel 14 of 15, 'Where 3Bhuvan is now,' labelled as reported by 3Bhuvan and not independently verified. Around a pencil-sketch temple: 10M+ devotees managed, 20M+ rituals and donations booked, 100K+ livestream views, 360+ temples digitised, 3.15 billion rupees (₹3.15B+) in transactions a year, and 9,000+ hours saved a year. A disclosure says the figures were reported by AgroZone Technology Pvt Ltd for the 3Bhuvan platform, are not independently verified, and are not a measure of Aashika's design work."},
       {src:"images/3bhuvan/3b-15.jpg", cap:"Reflection", alt:"Panel 15 of 15, 'Reflection.' Four notes. Ownership: Aashika was trusted with far more than expected as an intern, and for everything between the first designer's small start and the devs taking over, was the only one working in the Figma file. The team: working with the stakeholders and the devs taught the most. The constraint: there was no budget for user research or testing, so decisions were made from what the team knew and never tested with real users. Next time: test with users, even informally, and pull the devs in earlier while changes are still cheap. A sketched temple skyline fills the bottom of the panel."}
     ],
+=======
+    summary: "3Bhuvan is a real-world product focused on making complex workflows clearer and easier to navigate. I took the experience from problem exploration through a developer-ready handoff.",
+    images: [],
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     prototype: null
   },
   {
@@ -196,6 +273,7 @@ window.PROJECTS = [
     folderNote: "Exploring a new city without staring at your phone.",
     folderMeta: "Spatial UX \u00b7 XR interaction \u00b7 10\u2011state prototype<br>2025",
     title: "Unmapped",
+<<<<<<< HEAD
     tag: "Concept",
     discipline: "UX Research · Spatial UX · Interaction",
     year: "2025",
@@ -203,6 +281,15 @@ window.PROJECTS = [
     overview: "Unmapped pairs a phone app for planning a trip with XR glasses for finding your way once you're there. It came out of interviews where travellers kept describing the same things: rigid itineraries, too much planning, and spending a new city looking down at a screen.",
     contribution: "I designed the XR side: the wearable interface, its interaction flows and the information architecture for the whole system. Two teammates designed the phone app, and we shared the research. It was my first time designing for XR, on a one-month timeline.",
     role: "XR & UX Designer",
+=======
+    tag: "XR lead",
+    discipline: "UX Research · Spatial UX · Interaction",
+    year: "2025",
+    descriptor: "Exploring travel through spatial interaction",
+    overview: "Unmapped explores how spatial computing can make travel discovery more contextual, interactive, and connected to place.",
+    contribution: "I led the XR interaction direction and UX research, developing the spatial interaction model and exploring how location-based experiences could support discovery.",
+    role: "XR Lead · UX Researcher",
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     status: "Prototype",
     team: "",
     methods: "UX Research · Spatial UX · Interaction Design · Prototyping",
@@ -211,6 +298,7 @@ window.PROJECTS = [
     eyebrow: "Case Study 03",
     behance: "https://www.behance.net/aashikav2",
     summary: "A hybrid travel companion that pairs mobile trip planning with real-time XR guidance, so exploring a new city feels hands-free and alive. I led the XR interaction and ran the UX research behind it, turning cultural trails and quests into a way to find the places maps leave out.",
+<<<<<<< HEAD
     metrics: [
       {v:"1", l:"month to design the full mobile and XR system"},
       {v:"2", l:"devices, a phone app and an XR wearable"},
@@ -241,6 +329,28 @@ window.PROJECTS = [
       { type:"html", url:"https://embed.figma.com/proto/Fm3Az7Hmr54uDz0EyeineV/Unmapped-app?node-id=340-12547&p=f&viewport=639%2C295%2C0.08&scaling=scale-down&content-scaling=fixed&starting-point-node-id=340%3A12547&show-proto-sidebar=1&page-id=340%3A12370&embed-host=share", label:"Unmapped phone app \u00b7 Figma prototype", at:13 },
       { type:"html", url:"https://embed.figma.com/proto/Fm3Az7Hmr54uDz0EyeineV/Unmapped-app?node-id=301-3448&p=f&viewport=112%2C337%2C0.05&scaling=contain&content-scaling=fixed&page-id=301%3A3411&embed-host=share", label:"Unmapped XR wearable \u00b7 Figma prototype", at:15 }
     ]
+=======
+    images: [
+      {src:"images/unmapped/01.jpg", alt:"Unmapped case study, slide 1"},
+      {src:"images/unmapped/02.jpg", alt:"Unmapped case study, slide 2"},
+      {src:"images/unmapped/03.jpg", alt:"Unmapped case study, slide 3"},
+      {src:"images/unmapped/04.jpg", alt:"Unmapped case study, slide 4"},
+      {src:"images/unmapped/05.jpg", alt:"Unmapped case study, slide 5"},
+      {src:"images/unmapped/06.jpg", alt:"Unmapped case study, slide 6"},
+      {src:"images/unmapped/07.jpg", alt:"Unmapped case study, slide 7"},
+      {src:"images/unmapped/08.jpg", alt:"Unmapped case study, slide 8"},
+      {src:"images/unmapped/09.jpg", alt:"Unmapped case study, slide 9"},
+      {src:"images/unmapped/10.jpg", alt:"Unmapped case study, slide 10"},
+      {src:"images/unmapped/11.jpg", alt:"Unmapped case study, slide 11"},
+      {src:"images/unmapped/12.jpg", alt:"Unmapped case study, slide 12"},
+      {src:"images/unmapped/13.jpg", alt:"Unmapped case study, slide 13"},
+      {src:"images/unmapped/14.jpg", alt:"Unmapped case study, slide 14"},
+      {src:"images/unmapped/15.jpg", alt:"Unmapped case study, slide 15"},
+      {src:"images/unmapped/16.jpg", alt:"Unmapped case study, slide 16"},
+      {src:"images/unmapped/17.jpg", alt:"Unmapped case study, slide 17"}
+    ],
+    prototype: null
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
   }
 ];
 

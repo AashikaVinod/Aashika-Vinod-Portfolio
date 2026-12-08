@@ -69,7 +69,11 @@
       var mt = f.querySelector(".fi-meta"); if (mt) mt.innerHTML = p.folderMeta || ((p.discipline || "") + "<br>" + (p.year || ""));
       /* accessible name comes from the folder's visible text */
       var pv = f.querySelector(".folder-preview"); if (pv) pv.className = "folder-preview " + (p.thumbnail || "");
+<<<<<<< HEAD
       var note = f.querySelector(".fi-note"); if (note) note.textContent = p.folderNote || p.descriptor || "";
+=======
+      var note = f.querySelector(".fi-note"); if (note) note.textContent = p.descriptor || "";
+>>>>>>> 914100c1b57d65a453d8abc78e4a2ec9662653c9
     });
   }
 })();
