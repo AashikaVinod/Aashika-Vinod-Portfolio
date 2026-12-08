@@ -643,9 +643,10 @@
 
   /* reserve the drawer stage's height from the first paint (same formula the script applies later: drawer + 4 shelves + hold),
      so the drawer doesn't jump when the script runs */
-  .drawer-stage{--pg-drawer:491px;min-height:calc(var(--pg-drawer) + 4 * clamp(120px,17vh,180px) + max(120px,16vh));}
-  @media (max-width:900px){ .drawer-stage{--pg-drawer:473px;} }
-  @media (max-width:600px){ .drawer-stage{--pg-drawer:369px;} }
+  .drawer-stage{--pg-drawer:581px;min-height:calc(var(--pg-drawer) + 4 * clamp(60px,8.5vh,90px) + max(80px,10vh));}
+  @media (max-width:900px){ .drawer-stage{--pg-drawer:563px;} }
+  @media (max-width:600px){ .drawer-stage{--pg-drawer:489px;} }
+  @media (max-width:379px){ .drawer-stage{--pg-drawer:575px;} }
 
   /* no-JavaScript fallback list (crawlers, readers without JS) */
   .ns-list{max-width:760px;margin:32px auto;padding:0 24px;font-family:"Instrument Sans",sans-serif;color:var(--ink,#0E2457);line-height:1.5;}
@@ -655,16 +656,19 @@
   .logo-nav img{width:auto;}
 
   /* ---- responsive polish: small labels at the 10.5px floor; small links get a larger, invisible tap area ---- */
-  .sh-sub,.n-kind,.fi-meta,.fn-id,.dc-label,.dc-meta,.ph-open,.ph-num,.ph-meta,.fp-metric span{font-size:10.5px!important;}
+  .sh-sub,.fi-meta,.fn-id,.dc-label,.dc-meta,.ph-open,.ph-num,.ph-meta,.fp-metric span{font-size:10.5px!important;}
   .resume-nav,.cs-back,.csn-prev,.csn-next,.csn-all,.back-home,.footer-social a,.breadcrumb a{display:inline-flex;align-items:center;padding-top:6px!important;padding-bottom:6px!important;margin-top:-6px!important;margin-bottom:-6px!important;min-height:24px;}
   .logo-nav{padding-top:3px;padding-bottom:3px;margin-top:-3px;margin-bottom:-3px;min-height:24px;}
-  .node,.rail-cat{position:relative;}
-  .node::after,.rail-cat::after{content:"";position:absolute;inset:-5px -2px;}
+  .node::after{content:"";position:absolute;inset:-5px -2px;}
 
   /* folder tabs and folder faces: labels at the 10.5px floor; tabs (buttons) at least 24px tall */
   .folder-tab,.folder-tab span,.ff-meta,.ff-meta span,.drawer-rail span{font-size:10.5px!important;}
   .folder-tab{min-height:24px;display:inline-flex!important;align-items:center;}
   #envLight{pointer-events:none;}
+
+  /* stacked drawer: only the front folder shows its description; the others show it when hovered or focused (the next tab would cover it) */
+  .stack:not(.fanned) .folder:not(:last-child):not(:hover):not(:focus-within) .ff-desc{opacity:0;}
+  .ff-desc{transition:opacity .2s ease;}
 </style>
 </head>
 <body>
@@ -847,8 +851,8 @@
   /* ---------- build ---------- */
   const stack=document.getElementById('stack');
   const FACE_H=150;   // taller folder panels (tab + tall face)
-  let STACK_STEP=52; // filing-cabinet overlap - same stacked look on every screen, just scaled
-  function pgStep(){ return window.innerWidth < 620 ? 44 : 52; }
+  let STACK_STEP=82; // filing-cabinet overlap: each folder shows its tab and its title in full
+  function pgStep(){ return window.innerWidth < 380 ? 104 : (window.innerWidth < 620 ? 84 : 82); }   // tall enough that the next tab never covers a title
   function deckReserve(){ return window.innerWidth < 620 ? 118 : (FACE_H + 44); }
   STACK_STEP=pgStep();
   const FAN_STEP=132;
@@ -1235,7 +1239,7 @@
     if(reduceMotion){ drawerCmd.innerHTML=`<span class="pr">›</span> <span class="tw">${CMD}</span> <span class="ok">[ok]</span>`; done(); return; }
     let i=0; drawerCmd.innerHTML='<span class="pr">›</span> <span class="tw" id="tw"></span>';
     const tw=document.getElementById('tw');
-    (function step(){ if(i<=CMD.length){ tw.textContent=CMD.slice(0,i); i++; setTimeout(step,26); }
+    (function step(){ if(i<=CMD.length){ tw.textContent=CMD.slice(0,i); i++; setTimeout(step,12); }
       else { drawerCmd.innerHTML+=' <span class="ok">[ok]</span>'; done(); } })();
   }
 
@@ -1454,9 +1458,9 @@
     if(!drawerStage) return;
     if(activeIdx>=0){ drawerStage.style.minHeight=''; return; } // a folder is open: let it flow
     drawerH=drawer.offsetHeight;
-    var perShelf=Math.round(Math.max(120, Math.min(180, window.innerHeight*0.17)));
+    var perShelf=Math.round(Math.max(60, Math.min(90, window.innerHeight*0.085)));   // half the scroll per shelf, so the drawer fills in quickly
     pgRevealScroll=folders.length*perShelf;                              // scroll needed to reveal every shelf
-    var holdScroll=Math.round(Math.max(120, window.innerHeight*0.16));   // a settled hold before the pin releases
+    var holdScroll=Math.round(Math.max(80, window.innerHeight*0.10));    // a short settled hold before the pin releases
     pgPinRoom=pgRevealScroll+holdScroll;
     drawerStage.style.minHeight=(drawerH+pgPinRoom)+'px';
   }
@@ -1509,17 +1513,17 @@
     typeCmd(()=>{
       hudText.textContent='OPENING';
       // 2) the sealed front lifts away with a light sweep
-      setTimeout(()=>{ drawer.classList.add('opening'); playOpen(); }, 320);
+      setTimeout(()=>{ drawer.classList.add('opening'); playOpen(); }, 120);
       // 3) reveal the interior, then deal the folders in
       setTimeout(()=>{
         drawer.classList.remove('booting');
         hudText.textContent='READY';
-      }, 1000);
-      setTimeout(startScrollReveal, 1160);
+      }, 420);
+      setTimeout(startScrollReveal, 480);
     });
     // Safety net: arm the pin on a hard timer regardless of whether the boot
     // type-animation callback fires, so the drawer is always pinnable.
-    setTimeout(function(){ drawer.classList.remove('booting'); startScrollReveal(); }, 2600);
+    setTimeout(function(){ drawer.classList.remove('booting'); startScrollReveal(); }, 1200);
   }
   bootSequence();
   window.addEventListener('resize',function(){ STACK_STEP=pgStep(); if(activeIdx<0 && revealStarted){ folders.forEach(function(f,i){ if(!f.classList.contains('predeal')) f.style.transform='translateY('+(i*STACK_STEP)+'px)'; }); } layout();sizeStage();});

@@ -693,14 +693,17 @@
   @media (max-width:1024px){ #work{background:#E3EDF9;--title-dyn:#0E2457;--muted-dyn:#3E4E70;--line-dyn:#C2D4EA;color:#0E2457;} }
 
   /* ---- responsive polish: small labels at the 10.5px floor; small links get a larger, invisible tap area ---- */
-  .sh-sub,.n-kind,.fi-meta,.fn-id,.dc-label,.dc-meta,.ph-open,.ph-num,.ph-meta,.fp-metric span{font-size:10.5px!important;}
+  .sh-sub,.fi-meta,.fn-id,.dc-label,.dc-meta,.ph-open,.ph-num,.ph-meta,.fp-metric span{font-size:10.5px!important;}
   .resume-nav,.cs-back,.csn-prev,.csn-next,.csn-all,.back-home,.footer-social a,.breadcrumb a{display:inline-flex;align-items:center;padding-top:6px!important;padding-bottom:6px!important;margin-top:-6px!important;margin-bottom:-6px!important;min-height:24px;}
   .logo-nav{padding-top:3px;padding-bottom:3px;margin-top:-3px;margin-bottom:-3px;min-height:24px;}
-  .node,.rail-cat{position:relative;}
-  .node::after,.rail-cat::after{content:"";position:absolute;inset:-5px -2px;}
+  .node::after{content:"";position:absolute;inset:-5px -2px;}
 
   /* reduced motion: the evidence caption normally appears when the count-up finishes; without motion, just show it */
   @media (prefers-reduced-motion: reduce){ .stmt-caption{opacity:1!important;transform:none!important;} }
+
+  /* the diagram's glow/vignette is designed for the navy background: fade it when the page background is light (no grey band at the hand-over) */
+  .venn-sticky::before{transition:opacity .35s ease;}
+  html:not(.bg-dark) .venn-sticky::before{opacity:0;}
 </style>
 </head>
 <body>
@@ -1488,6 +1491,7 @@
     const dark=lum<0.5; // bg is dark → light text
     if(dark!==lastDark){
       lastDark=dark;
+      document.documentElement.classList.toggle('bg-dark',dark);   // lets dark-only layers (the diagram vignette) fade when the background is light
       document.body.style.color=dark?'#E3EDF9':'#0E2457';
       document.documentElement.style.setProperty('--muted-dyn', dark?'#B9CBEA':'#3E4E70');
       document.documentElement.style.setProperty('--line-dyn', dark?'rgba(227,237,249,.18)':'#C2D4EA');

@@ -137,8 +137,7 @@
   .cap .t{font-family:'Funnel Display',sans-serif;font-weight:500;font-size:clamp(30px,4.2vw,58px);letter-spacing:-.03em;line-height:1.0;color:var(--ink);}
   .cap .v{font-family:'Instrument Sans',sans-serif;font-size:clamp(15px,1.35vw,18px);color:var(--ink-soft);line-height:1.55;max-width:26ch;margin-top:20px;}
   .cap .u{font-family:'Monaspace Krypton',monospace;font-size:11px;letter-spacing:.03em;color:var(--ink-soft);opacity:.6;margin-top:22px;}
-  .cap.lite::before{content:'';position:absolute;inset:-22px -26px -22px -26px;z-index:-1;
-      background:rgba(15,21,30,.78);border-radius:12px;}
+  .cap.lite::before{content:'';position:absolute;inset:-22px -26px -22px -26px;z-index:-1; background:rgba(15,21,30,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:12px;}
   .cap.lite .k{color:rgba(var(--cream-rgb),.72);}
   .cap.lite .k b{color:var(--red);}
   .cap.lite .t{color:#F6F2EB;text-shadow:0 2px 22px rgba(12,16,24,.55);}
@@ -182,8 +181,7 @@
   /* portrait: light-spread captions get a soft readable card so text never gets lost behind an
      overlapping photo (dark spreads already carry .cap.lite). Barely visible over cream, opaque
      enough to hold up over a photo. */
-  body.ah-portrait .cap:not(.lite){
-    background:rgba(var(--cream-rgb),.86);
+  body.ah-portrait .cap:not(.lite){ background:rgba(var(--cream-rgb),.95);
     -webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);
     border-radius:14px;padding:22px 26px;
     box-shadow:0 24px 60px -34px rgba(var(--navy-rgb),.5);
@@ -359,14 +357,16 @@
   .site-footer{position:relative;z-index:6;}
 
   /* ---- responsive polish: small labels at the 10.5px floor; small links get a larger, invisible tap area ---- */
-  .sh-sub,.n-kind,.fi-meta,.fn-id,.dc-label,.dc-meta,.ph-open,.ph-num,.ph-meta,.fp-metric span{font-size:10.5px!important;}
+  .sh-sub,.fi-meta,.fn-id,.dc-label,.dc-meta,.ph-open,.ph-num,.ph-meta,.fp-metric span{font-size:10.5px!important;}
   .resume-nav,.cs-back,.csn-prev,.csn-next,.csn-all,.back-home,.footer-social a,.breadcrumb a{display:inline-flex;align-items:center;padding-top:6px!important;padding-bottom:6px!important;margin-top:-6px!important;margin-bottom:-6px!important;min-height:24px;}
   .logo-nav{padding-top:3px;padding-bottom:3px;margin-top:-3px;margin-bottom:-3px;min-height:24px;}
-  .node,.rail-cat{position:relative;}
-  .node::after,.rail-cat::after{content:"";position:absolute;inset:-5px -2px;}
+  .node::after{content:"";position:absolute;inset:-5px -2px;}
 
   /* the intro line is the page's h1; keep its look */
   h1.t{margin:0;font-weight:500;}
+
+  /* the header label stays readable when a full-bleed photo runs under it */
+  .section-tag{padding:4px 10px;border-radius:999px;background:rgba(227,237,249,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);}
 </style>
 </head>
 <body>
@@ -557,11 +557,11 @@
     { label:'family &amp; friends', eyebrow:'my favourite people', title:'family &amp; friends', slug:'family-friends', mood:'playful',
       voice:"Long drives, loud dinners, no plans needed. The ones who feel like home.",
       pieces:[
-        ph('room',    P.gold, .30,.40,18,0.749,-6,1.05,3,'po','images/after-hours/ff-1.jpg'),
-        ph('portrait',P.gold, .50,.29,17,0.750, 4,1.1,4,'po','images/after-hours/ff-2.jpg'),
-        ph('coast',   P.gold, .68,.46,17,0.749,-3,1.0,3,'po','images/after-hours/ff-3.jpg'),
-        ph('room',    P.gold, .44,.64,16,0.750, 7,1.14,5,'po','images/after-hours/ff-4.jpg'),
-        ph('road',    P.gold, .80,.66,12,1.770,-8,1.2,4,'po','images/after-hours/ff-5.jpg'),
+        ph('room',    P.gold, .36,.42,17,0.749,-6,1.05,3,'po','images/after-hours/ff-1.jpg'),
+        ph('portrait',P.gold, .54,.36,16,0.750, 4,1.1,4,'po','images/after-hours/ff-2.jpg'),
+        ph('coast',   P.gold, .72,.46,16,0.749,-3,1.0,3,'po','images/after-hours/ff-3.jpg'),
+        ph('room',    P.gold, .58,.70,15,0.750, 7,1.14,5,'po','images/after-hours/ff-4.jpg'),
+        ph('road',    P.gold, .84,.68,11,1.770,-8,1.2,4,'po','images/after-hours/ff-5.jpg'),
         dd('sun',P.gold.accent, .20,.24,0,1.28,7),
         cap(.22,.78,9)
       ]}
