@@ -149,7 +149,7 @@
     '<p class="pn-label" style="'+at(55,57)+'">Primary research</p>'+
     '<h2 class="pn-h" id="r07h" style="'+at(55,117,700)+'font-size:'+u(64)+';line-height:'+u(88)+'">Primary Research</h2>'+
     '<p style="'+at(54,232,548)+'font-size:'+u(17.1)+';line-height:'+u(26)+'">To understand how safety is experienced, perceived, and navigated in everyday life, I combined <span class="t">surveys, interviews, and contextual observations.</span></p>'+
-    tcard(898,0,'63','survey','responses','34 women &amp; 28 men aged 18-24 in urban Bangalore.')+
+    tcard(898,0,'63','survey','responses','34 women &amp; 28 men aged 18-24 in urban Bangalore, plus 1 incomplete.')+
     tcard(1134,1,'15','interviews','','8 women &amp; 7 men aged 18-24. Random, availability sampling of participants.')+
     tcard(1370,2,'8','contextual','observations','Public places such as Metro, mall, bus stops, food court')+
     '<h3 class="pn-h3" style="'+at(46,390)+'font-size:'+u(32)+';line-height:'+u(44)+'">Survey Highlights</h3>'+

@@ -8,6 +8,7 @@
 <link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/monaspace-krypton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Aashika Vinod &middot; Product Designer &amp; Creative Technologist</title>
+<link rel="canonical" href="https://aashikavinod.github.io/Aashika-Vinod-Portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aashika Vinod">
 <meta property="og:title" content="Aashika Vinod &middot; Product Designer &amp; Creative Technologist">
@@ -433,9 +434,7 @@
   .nm-cluster{margin-bottom:22px;border:1px solid var(--line-dyn);border-radius:12px;padding:16px;}
   .nm-cluster h3{font-family:'Monaspace Krypton',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
   .nm-cluster h3 .nm-dot{width:8px;height:8px;border-radius:50%;}
-  .nm-cluster .nm-tags{display:flex;flex-wrap:wrap;gap:6px;}
-  .nm-cluster .nm-tags span{font-family:'Monaspace Krypton',monospace;font-size:10px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted-dyn);border:1px solid var(--line-dyn);border-radius:5px;padding:5px 9px;}
-
+    
   /* ============ RESPONSIVE ============ */
   /* Tablet and below: scale the node web down so it never overflows */
   @media (max-width:900px){
@@ -591,8 +590,9 @@
   <script src="content/site.js"></script>
   <script src="content/navigation.js"></script>
   <script src="content/projects.js"></script>
+<script src="content/skills.js"></script>
 <style id="a11y">
-/* v39 accessibility helpers. Nothing here changes how the site looks with a mouse. */
+/* Accessibility helpers. Nothing here changes how the site looks with a mouse. */
 .skip-link{position:fixed;left:16px;top:-80px;z-index:100000;background:#0E2457;color:#fff;font:500 14px/1 'Instrument Sans',sans-serif;padding:12px 16px;border-radius:8px;text-decoration:none;transition:top .2s ease}
 .skip-link:focus,.skip-link:focus-visible{top:16px;outline:2px solid #F2540D;outline-offset:3px}
 #main:focus{outline:none}
@@ -606,12 +606,13 @@
 }
 </style>
 <style id="polish">
-/* v39 polish pass. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
+.top-blur{display:none;}
+/* Phone and tablet polish. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
 @media (max-width:834px),(max-width:1024px) and (hover:none){
   /* a soft blur under the fixed logo and status, so scrolling content never collides with them */
-  html::after{content:"";position:fixed;left:0;right:0;top:0;height:74px;z-index:99;pointer-events:none;
+  .top-blur{display:block!important;position:fixed;left:0;right:0;top:0;height:96px;z-index:99;pointer-events:none;
     -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
-    -webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+    -webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
   /* touch targets of at least 44px, without moving anything visually */
   .logo-nav{padding:11px;margin:-11px}
   .resume-nav{padding:15px 11px;margin:-15px -11px}
@@ -623,11 +624,11 @@
   .fn-desc{font-size:12px!important}
   .footer-social a{font-size:12px!important}
 }
-@media (max-width:834px),(max-width:1024px) and (hover:none){.fi-meta{font-size:11px!important}.nm-cluster .nm-tags span{font-size:11.5px!important}@media (min-width:560px){#folders .folder,.folder{max-width:540px;margin-left:auto;margin-right:auto}}}
+@media (max-width:834px),(max-width:1024px) and (hover:none){.fi-meta{font-size:11px!important}@media (min-width:560px){#folders .folder,.folder{max-width:540px;margin-left:auto;margin-right:auto}}}
 @media (max-width:834px),(max-width:1024px) and (hover:none){.ev-idx{font-size:11px!important}.fi-open{font-size:11px!important;white-space:nowrap}@media (max-width:480px){.folder-info{flex-wrap:wrap;row-gap:6px}.folder-info .fi-name{flex:1 1 auto}.folder-info .fi-meta{order:3;flex:0 0 100%;text-align:left}}}
 </style>
 <style id="folder-preview">
-  /* restored folder preview (v44 design, illustrations removed) */
+  /* restored folder preview (original design, illustrations removed) */
   .folder-preview{position:relative;width:100%;aspect-ratio:16/9;background-size:cover;background-position:center;overflow:hidden;}
   .folder-preview .fi-note{position:absolute;left:22px;right:22px;bottom:16px;margin:0;font-family:'Instrument Sans',sans-serif;font-size:14px;line-height:1.34;color:#fff;opacity:0;transform:translateY(10px);text-shadow:0 1px 10px rgba(var(--navy-rgb),.4);transition:opacity .3s ease,transform .45s var(--ease-out);pointer-events:none;}
   .folder:hover .fi-note,.folder:focus-visible .fi-note{opacity:1;transform:none;}
@@ -707,16 +708,65 @@
 
   /* card link overlay: the whole card is a real link */
   .folder .fold-link{position:absolute;inset:0;z-index:5;border-radius:inherit;}
-  @media (max-width:1024px){ #work .folder{position:relative !important;} }
+  @media (max-width:820px){ #work .folder{position:relative !important;} }
   .folder .fold-link:focus-visible{outline:2px solid #F2540D;outline-offset:4px;}
 
   /* plain role line under the tagline */
   .hero-plain{margin:8px auto 0;max-width:34ch;font-family:'Instrument Sans',sans-serif;font-size:clamp(14px,1.15vw,16px);line-height:1.5;color:#3C4A6B;text-align:center;opacity:0;transform:translateY(6px);transition:opacity .6s ease .1s,transform .6s ease .1s;}
   .hero-inner.revealed .hero-plain{opacity:1;transform:none;}
   @media (prefers-reduced-motion: reduce){ .hero-plain{opacity:1;transform:none;transition:none;} }
+
+  /* stacked cards (820px and below, same breakpoint as the stack layout): the coloured preview grows to fit; badge first, note below it */
+  @media (max-width:820px){
+    #work .folder-preview{height:auto!important;aspect-ratio:auto!important;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:18px 16px 16px;box-sizing:border-box;}
+    #work .folder-preview .fp-metric{position:static!important;align-self:flex-start;order:-1;flex-shrink:0!important;height:auto!important;max-height:none!important;}
+    #work .folder-preview .fi-note{position:static!important;margin:0!important;flex-shrink:0!important;}
+    #work .folder-body{height:auto!important;}
+    #work .folder-preview{flex-shrink:0!important;}
+  }
+
+  /* narrower fan (821-1279px): the card is smaller, so the hover note takes the badge's place while it shows */
+  @media (min-width:821px) and (max-width:1279px){
+    #work .folder .fp-metric{transition:opacity .2s ease;}
+    #work .folder:hover .fp-metric,#work .folder:focus-within .fp-metric{opacity:0;}
+  }
+
+  /* top-right page links: Playground next to Resume, sharing one row */
+  /* each link has an invisible 11px tap padding cancelled by negative margins, so text spacing equals the gap
+     and the right offset; tap areas stay just clear of each other */
+  .top-links{position:fixed;top:48px;right:40px;z-index:100;display:flex;align-items:center;gap:26px;}
+  .top-links .resume-nav{position:static!important;top:auto!important;right:auto!important;padding:15px 11px!important;margin:-15px -11px!important;}
+  @media (max-width:820px){ .top-links{top:40px;right:16px;gap:24px;} }
+
+  /* evidence log: label text uses a deeper, readable shade of each metric's colour (bright colours stay on icons and lines) */
+  .ev-metric:nth-child(3){--mt:#B23A0A;} .ev-metric:nth-child(4){--mt:#1D5FA6;} .ev-metric:nth-child(5){--mt:#2B7352;} .ev-metric:nth-child(6){--mt:#7A4A9E;}
+  .ev-idx,.ev-unit{color:var(--mt,var(--mc,#B23A0A))!important;}
+  .ev-idx{font-size:10.5px!important;}
+
+  /* audit: small labels raised to the 10.5px floor */
+  .footer-meta span{font-size:10.5px!important;}.hero-eyebrow,.folder-tab,.folder-tab span,.node-legend,.node-legend *,.nm-cluster h3{font-size:10.5px!important;}
+
+  /* ---- skills diagram: proof instead of beliefs; links to where it's shown ---- */
+  .system-core.tracing .sc-active{pointer-events:auto;}
+  .sca-belief{font-family:'Instrument Sans',sans-serif!important;font-size:15px!important;line-height:1.5!important;color:rgba(247,241,232,.94)!important;margin-bottom:14px!important;}
+  .sca-section{align-items:center!important;flex-wrap:wrap;}
+  .sca-deps{display:flex;flex-wrap:wrap;gap:4px 16px;}
+  .sca-deps a,.nm-links a{display:inline-flex;align-items:center;gap:5px;min-height:28px;font-family:'Monaspace Krypton',monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#FF9A6E;text-decoration:none;border-bottom:1px solid rgba(255,154,110,.45);}
+  .sca-deps a:hover,.nm-links a:hover{color:#fff;border-bottom-color:#fff;}
+  .sca-deps a:focus-visible,.nm-links a:focus-visible{outline:2px solid #FF9A6E;outline-offset:3px;}
+  .nm-proof{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:16px;}
+  .nm-proof li{display:flex;flex-direction:column;gap:4px;}
+  .nm-proof b{font-family:'Funnel Display','Instrument Sans',sans-serif;font-weight:600;font-size:16px;letter-spacing:-.01em;}
+  .nm-proof li > span:not(.nm-links){font-family:'Instrument Sans',sans-serif;font-size:14.5px;line-height:1.45;opacity:.86;}
+  .nm-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:2px;}
+
+  /* every node is a skill now, so the kind tag is noise; idle text sits in the middle of the card */
+  .node .n-kind{display:none!important;}
+  .sc-idle{align-self:center;}
 </style>
 </head>
 <body>
+<div class="top-blur" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <a class="skip-boot" id="skipBoot" href="#work">Skip to the work <span aria-hidden="true">&rarr;</span></a>
@@ -726,7 +776,7 @@
 <div class="blueprint-grid" id="grid"></div>
 <div class="render-bar" id="renderBar"></div>
 <header><div class="logo-nav" id="logoNav"><img src="images/logo-nav.png" alt="" width="146" height="66"><span class="nm">AASHIKA VINOD</span></div></header>
-<nav aria-label="Résumé"><a class="resume-nav" id="resumeNav" href="resume.html" data-cursor="OPEN">Resume <span class="rn-arrow" aria-hidden="true">&#8594;</span></a></nav>
+<nav aria-label="Résumé"><nav class="top-links" aria-label="Pages"><a class="resume-nav pg-nav" id="pgNav" href="playground.html" data-cursor="OPEN">Playground</a><a class="resume-nav" id="resumeNav" href="resume.html" data-cursor="OPEN">Resume <span class="rn-arrow" aria-hidden="true">&#8594;</span></a></nav></nav>
 <div aria-hidden="true" class="section-tag" id="sectionTag"></div>
 <div aria-hidden="true" class="hud render-status" id="hudStatus"><span class="render-dot"></span><span id="renderPct">RENDERING 000%</span></div>
 
@@ -761,7 +811,7 @@
       <span class="hn-line"><span>Vinod</span></span>
     </h1>
     <p class="hero-tagline" id="heroTagline">0-to-1 AI-native product builder</p>
-    <p class="hero-plain" id="heroPlain">I design products end to end, from research to a working prototype.</p>
+    <p class="hero-plain" id="heroPlain">I design and ship products end to end, from research to launch.</p>
     <a class="hero-skip" id="heroSkip" href="#work">skip straight to the work &rarr;</a>
     <div class="scroll-hint" id="scrollHint"><span class="sh-lead">Scroll to render the system</span><span class="sh-sub">the work makes more sense from here</span><div class="scroll-chev"><span></span><span></span><span></span></div></div>
   </div>
@@ -847,8 +897,8 @@
         <!-- IDLE state: what the diagram is -->
         <div class="sc-idle" id="scIdle">
           <div class="sc-eyebrow">aashika.os · design system</div>
-          <h2 class="sc-title">Not a list of job titles. A <em>system of capabilities</em>.</h2>
-          <div class="sc-instruction" id="scInstruction">Research, structure, design, and build, wired together. Hover any node to trace what it depends on.</div>
+          <h2 class="sc-title">What I do, and <em>where you’ll see it</em>.</h2>
+          <div class="sc-instruction" id="scInstruction">Hover or tap a skill to see the proof.</div>
         </div>
         <!-- ACTIVE state: details of the traced node -->
         <div class="sc-active" id="scActive" aria-hidden="true">
@@ -856,7 +906,7 @@
           <h3 class="sca-name" id="scaName">Node</h3>
           <div class="sca-belief" id="scaBelief"></div>
           <div class="sca-section">
-            <span class="sca-lbl">depends on</span>
+            <span class="sca-lbl">See it in</span>
             <span class="sca-deps" id="scaDeps">&middot;</span>
           </div>
         </div>
@@ -864,6 +914,7 @@
       <!-- skill nodes injected by JS -->
     </div>
     <div class="nodemap-mobile" id="nodemapMobile"><!-- stacked clusters injected by JS on mobile --></div>
+    <noscript><section class="ns-skills" aria-label="Skills and where they are shown"><h2>What I do, and where you’ll see it</h2><h3>Make</h3><ul><li><b>UI Design</b>: Every screen of Respectly, a live 100-day learning app, and 62 frames for 3Bhuvan, a temple-management platform.</li><li><b>Design Systems</b>: Grew 3Bhuvan’s design system across 72 features, and built Respectly’s from scratch.</li><li><b>Visual Design</b>: The 3Bhuvan logo and social posts, and Respectly’s brand from type to colour.</li><li><b>Interaction Design</b>: Respectly’s practice scenes: swipe, tap, and switch between his view and hers in one Metro moment.</li></ul><h3>Build</h3><ul><li><b>Front-End Development</b>: Respectly’s live app, built in React and TypeScript with AI, to WCAG 2.2 AA.</li><li><b>Prototyping</b>: A working app 61 men used in a 7-day pilot, and a clickable smart-glasses prototype.</li><li><b>XR / Spatial</b>: Unmapped’s smart-glasses interface: 10 steps, from saying where you want to go to saving the memory.</li><li><b>Creative Coding</b>: Side builds like UrbanSync, a bilingual civic-services app for Bangalore.</li></ul><h3>Understand</h3><ul><li><b>UX Research</b>: 63 surveys, 15 interviews and 8 field observations behind Respectly.</li><li><b>Usability Testing</b>: 8 people tested Respectly; each problem they hit became a design fix.</li><li><b>Accessibility</b>: Respectly is built to WCAG 2.2 AA, and PlayLens is designed for children of all abilities.</li><li><b>Synthesis</b>: Turned Respectly’s research into one clear problem: everyday behaviour nobody notices.</li><li><b>Psychology</b>: Respectly is built on behaviour change, and my research paper studies how students shift identity online.</li></ul><h3>Structure</h3><ul><li><b>Info Architecture</b>: 72 features in 18 modules, sorted into 7 clear sections for 3Bhuvan.</li><li><b>User Flows</b>: Unmapped’s 10-step glasses flow, and 3Bhuvan’s booking, split from one long form into short steps.</li><li><b>Design Strategy</b>: Shifted Respectly from a safety tool for women to everyday behaviour change for men.</li><li><b>AI Systems</b>: Built Respectly’s working app with AI, while I designed every screen and made every design call.</li></ul></section></noscript>
     <div class="node-legend" id="nodeLegend">
       <span><span class="lg-dot lg-c0"></span>Make</span>
       <span><span class="lg-dot lg-c1"></span>Build</span>
@@ -879,9 +930,9 @@
     <h2 class="work-title">Enough about how I think.<br><em>Here's the work.</em></h2>
     <div class="work-instruction">Selected work across research, product design and building with AI.</div>
     <div class="deck" id="deck">
-      <div class="folder" id="fold1" data-href="project.html?p=respectly" data-i="0" data-pj="respectly"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_01 · SHIPPED</div><div class="folder-body"><div class="folder-preview a"><p class="fi-note">Helping men notice what women navigate every day.</p><div class="fp-metric"><b>86%</b><span>of men felt they could help, up from 27% before the pilot</span></div></div><div class="folder-info"><div class="fi-name">Respectly</div><div class="fi-meta">Product design · UX research · Front-end build<br>2025 · 2026</div><div class="fi-open">open →</div></div></div></div>
-      <div class="folder" id="fold2" data-href="project.html?p=3bhuvan" data-i="1" data-pj="3bhuvan"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_02 · SHIPPED</div><div class="folder-body"><div class="folder-preview b"><p class="fi-note">Giving a sprawling temple platform a clear structure.</p><div class="fp-metric"><b>10M+</b><span>devotees on the platform (company-reported)</span></div></div><div class="folder-info"><div class="fi-name">3Bhuvan</div><div class="fi-meta">Enterprise SaaS · Information architecture · Design system<br>2025 · 2026</div><div class="fi-open">open →</div></div></div></div>
-      <div class="folder" id="fold3" data-href="project.html?p=unmapped" data-i="2" data-pj="unmapped"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_03 · CONCEPT</div><div class="folder-body"><div class="folder-preview c"><p class="fi-note">Exploring a new city without staring at your phone.</p><div class="fp-metric"><b>10</b><span>steps in the glasses flow, designed in one month</span></div></div><div class="folder-info"><div class="fi-name">Unmapped</div><div class="fi-meta">Spatial UX · XR interaction · 10&#8209;state prototype<br>2025</div><div class="fi-open">open →</div></div></div></div>
+      <div class="folder" id="fold1" data-href="respectly.html" data-i="0" data-pj="respectly"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_01 · SHIPPED</div><div class="folder-body"><div class="folder-preview a"><p class="fi-note">Research, a live 100-day app built with AI in React and TypeScript to WCAG 2.2 AA, and a 7-day pilot (61 started, 44 finished, p < 0.001). Best Student Design, IndiaHCI 2026.</p><div class="fp-metric"><b>86%</b><span>of men felt they could help, up from 27% before the pilot</span></div></div><div class="folder-info"><div class="fi-name">Respectly</div><div class="fi-meta">Product design · UX research · Front-end build<br>2025 · 2026</div><div class="fi-open">open →</div></div></div></div>
+      <div class="folder" id="fold2" data-href="3bhuvan.html" data-i="1" data-pj="3bhuvan"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_02 · SHIPPED</div><div class="folder-body"><div class="folder-preview b"><p class="fi-note">Restructured an 18-module, 72-feature temple SaaS into 7 role-based sections. 10M+ devotees on the platform, reported by 3Bhuvan.</p><div class="fp-metric"><b>10M+</b><span>devotees on the platform (company-reported)</span></div></div><div class="folder-info"><div class="fi-name">3Bhuvan</div><div class="fi-meta">Enterprise SaaS · Information architecture · Design system<br>2025 · 2026</div><div class="fi-open">open →</div></div></div></div>
+      <div class="folder" id="fold3" data-href="unmapped.html" data-i="2" data-pj="unmapped"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_03 · CONCEPT</div><div class="folder-body"><div class="folder-preview c"><p class="fi-note">Owned the XR glasses UI, its 10-state flow and the cross-device structure, in a 3-person, one-month sprint.</p><div class="fp-metric"><b>10</b><span>steps in the glasses flow, designed in one month</span></div></div><div class="folder-info"><div class="fi-name">Unmapped</div><div class="fi-meta">Spatial UX · XR interaction · 10&#8209;state prototype<br>2025</div><div class="fi-open">open →</div></div></div></div>
     </div>
   </div>
 </section>
@@ -954,7 +1005,7 @@
     try{loader.classList.add('done');loader.style.display='none';}catch(e){}
     try{osWindows.concat(osFrags).forEach(function(el){if(el)el.style.display='none';});}catch(e){}
     if(typeof logoReveal!=='undefined'&&logoReveal)logoReveal.style.display='none';
-    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');
+    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');
     hudStatus.classList.add('visible');renderBar.classList.add('visible');
     revealHero();
     mouseMoved=true;waitingForMove=false;
@@ -972,7 +1023,7 @@
     osWindows.concat(osFrags).forEach(function(el){if(el)el.animate([{opacity:parseFloat(getComputedStyle(el).opacity)||0},{opacity:0}],{duration:450,easing:'ease',fill:'forwards'});});
     if(logoDot)logoDot.style.opacity='0';
     if(logoReveal)logoReveal.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.55)'}],{duration:520,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});
-    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');
+    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');
     hudStatus.classList.add('visible');renderBar.classList.add('visible');
     mouseMoved=true;waitingForMove=false;
     setTimeout(revealHero,620);
@@ -1041,7 +1092,7 @@
         revealHero();   // hero only begins once the loading animation (dot becoming the cursor) is fully done
       };
       // 3) logo (without dot) flies to the nav once the dot is on its way
-      setTimeout(()=>{logoReveal.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.3) translate(-1400px,-560px)'}],{duration:700,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');hudStatus.classList.add('visible');renderBar.classList.add('visible');},340);
+      setTimeout(()=>{logoReveal.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.3) translate(-1400px,-560px)'}],{duration:700,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');hudStatus.classList.add('visible');renderBar.classList.add('visible');},340);
     };
   }
 
@@ -1181,51 +1232,45 @@
   const MODE_VERB={c0:'I make',c1:'I build',c2:'I understand',c3:'I structure'};
   // pj = projects this node was applied in (real projects, referenced not embedded)
   const NODES=[
-    // Make (was Design)
-    {id:'ui',    label:'UI Design',       kind:'skill', c:'c0', p:1, pj:['respectly','3bhuvan','unmapped']},
-    {id:'dsys',  label:'Design Systems',  kind:'skill', c:'c0', pj:['respectly','3bhuvan']},
-    {id:'illus', label:'Visual Design',    kind:'skill', c:'c0', pj:['respectly','3bhuvan']},
-    {id:'motion',label:'Interaction Design',          kind:'skill', c:'c0', pj:['unmapped']},
-    {id:'figma', label:'Figma',           kind:'tool',  c:'c0', pj:['respectly','3bhuvan','unmapped']},
-    {id:'proc',  label:'Procreate',       kind:'tool',  c:'c0', pj:['respectly']},
-    {id:'framer',label:'Framer',          kind:'tool',  c:'c0', pj:[]},
-    {id:'canva', label:'Canva',           kind:'tool',  c:'c0', pj:['3bhuvan']},
-    // Build (was Engineering)
-    {id:'front', label:'Front-End Development',       kind:'skill', c:'c1', p:1, pj:['respectly']},
-    {id:'proto', label:'Prototyping',     kind:'skill', c:'c1', pj:['respectly','unmapped']},
-    {id:'xr',    label:'XR / Spatial',    kind:'skill', c:'c1', pj:['unmapped']},
-    {id:'creative',label:'Creative Coding', kind:'skill', c:'c1', pj:['respectly']},
-    {id:'claude',label:'Claude',     kind:'tool',  c:'c1', pj:['respectly']},
-    {id:'git',   label:'Git',             kind:'tool',  c:'c1', pj:['respectly']},
-    {id:'react', label:'React',           kind:'tool',  c:'c1', pj:[]},
-    {id:'shopify',label:'Shopify',        kind:'tool',  c:'c1', pj:[]},
-    // Understand (was Research)
-    {id:'ux',    label:'UX Research',     kind:'skill', c:'c2', p:1, pj:['respectly']},
-    {id:'usab',  label:'Usability Testing',       kind:'skill', c:'c2', pj:['respectly','unmapped']},
-    {id:'a11y',  label:'Accessibility',   kind:'skill', c:'c2', pj:['respectly']},
-    {id:'synth', label:'Synthesis',       kind:'skill', c:'c2', pj:['respectly']},
-    {id:'psych', label:'Psychology',      kind:'skill', c:'c2', pj:['respectly']},
-    {id:'figjam',label:'FigJam',          kind:'tool',  c:'c2', pj:['respectly']},
-    // Structure (was Systems Thinking)
-    {id:'ia',    label:'Info Architecture',              kind:'skill', c:'c3', pj:['3bhuvan','unmapped']},
-    {id:'flows', label:'User Flows',      kind:'skill', c:'c3', pj:['3bhuvan','unmapped']},
-    {id:'logic', label:'Design Strategy',    kind:'skill', c:'c3', pj:['respectly','3bhuvan']},
-    {id:'ai',    label:'AI Systems',      kind:'skill', c:'c3', p:1, pj:['respectly']},
-    {id:'notion',label:'Notion',          kind:'tool',  c:'c3', pj:['respectly','3bhuvan','unmapped']}
+    // Make
+    {id:'ui',    label:'UI Design',             kind:'skill', c:'c0', p:1, pj:['respectly','3bhuvan']},
+    {id:'dsys',  label:'Design Systems',        kind:'skill', c:'c0', pj:['3bhuvan','respectly']},
+    {id:'illus', label:'Visual Design',         kind:'skill', c:'c0', pj:['3bhuvan','respectly']},
+    {id:'motion',label:'Interaction Design',    kind:'skill', c:'c0', pj:['respectly']},
+    // Build
+    {id:'front', label:'Front-End Development', kind:'skill', c:'c1', p:1, pj:['respectly']},
+    {id:'proto', label:'Prototyping',           kind:'skill', c:'c1', pj:['respectly','unmapped']},
+    {id:'xr',    label:'XR / Spatial',          kind:'skill', c:'c1', pj:['unmapped']},
+    {id:'creative',label:'Creative Coding',     kind:'skill', c:'c1', pj:['playground']},
+    // Understand
+    {id:'ux',    label:'UX Research',           kind:'skill', c:'c2', p:1, pj:['respectly']},
+    {id:'usab',  label:'Usability Testing',     kind:'skill', c:'c2', pj:['respectly']},
+    {id:'a11y',  label:'Accessibility',         kind:'skill', c:'c2', pj:['respectly','playground']},
+    {id:'synth', label:'Synthesis',             kind:'skill', c:'c2', pj:['respectly']},
+    {id:'psych', label:'Psychology',            kind:'skill', c:'c2', pj:['respectly','playground']},
+    // Structure
+    {id:'ia',    label:'Info Architecture',     kind:'skill', c:'c3', pj:['3bhuvan','unmapped']},
+    {id:'flows', label:'User Flows',            kind:'skill', c:'c3', pj:['unmapped','3bhuvan']},
+    {id:'logic', label:'Design Strategy',       kind:'skill', c:'c3', pj:['respectly']},
+    {id:'ai',    label:'AI Systems',            kind:'skill', c:'c3', p:1, pj:['respectly']}
   ];
+  /* the proof lines live in content/skills.js, so they are easy to edit */
+  const PROOF=window.SKILL_PROOF||{};
+
+  const PROOF_LINKS={respectly:['Respectly','respectly.html'],'3bhuvan':['3Bhuvan','3bhuvan.html'],unmapped:['Unmapped','unmapped.html'],playground:['Playground','playground.html']};
+  function proofLinks(pj){ return (pj||[]).map(function(k){ var L=PROOF_LINKS[k]; return L?'<a href="'+L[1]+'">'+L[0]+' <span aria-hidden="true">\u2192</span></a>':''; }).join(''); }
+
   const PROJECT_NAMES={respectly:'Respectly','3bhuvan':'3Bhuvan',unmapped:'Unmapped'};
   // connections: within-mode dependencies + cross-mode bridges.
   // 3rd element 'b' marks a semantic BRIDGE (dashed) - a skill reinforcing a *different* mode.
   const EDGES=[
-    ['ui','dsys'],['ui','illus'],['ui','motion'],['ui','figma'],['dsys','figma'],['illus','proc'],
-    ['ui','framer'],['illus','canva'],['front','react'],['front','shopify'],
-    ['front','proto'],['front','creative'],['proto','xr'],['creative','claude'],['claude','git'],['xr','creative'],
-    ['ux','usab'],['ux','psych'],['ux','a11y'],['synth','figjam'],['usab','synth'],['psych','ux'],
-    ['ia','flows'],['ia','logic'],['logic','ai'],['flows','notion'],['ai','logic'],
+    ['ui','dsys'],['ui','illus'],['ui','motion'],
+    ['front','proto'],['front','creative'],['proto','xr'],['xr','creative'],
+    ['ux','usab'],['ux','psych'],['ux','a11y'],['usab','synth'],
+    ['ia','flows'],['ia','logic'],['logic','ai'],
     // cross-mode bridges (dashed)
-    ['ui','front','b'],['dsys','front','b'],['figma','proto','b'],['ux','ia','b'],['synth','logic','b'],['ia','ui','b'],['proto','flows','b'],
-    ['ux','ui','b'],['psych','ai','b'],['a11y','front','b'],['xr','ai','b'],['usab','flows','b'],
-    ['framer','proto','b'],['shopify','ui','b']
+    ['ui','front','b'],['dsys','front','b'],['ux','ia','b'],['synth','logic','b'],['ia','ui','b'],['proto','flows','b'],
+    ['ux','ui','b'],['psych','ai','b'],['a11y','front','b'],['xr','ai','b'],['usab','flows','b']
   ];
 
   const clusterOf={}; NODES.forEach(n=>clusterOf[n.id]=n.c);
@@ -1248,7 +1293,7 @@
     c2:{xa:leftEdge,  xb:panelL,    ya:cy+40, yb:nmStage.h-MARGIN_Y, align:'right'}, // Understand bottom-left
     c3:{xa:panelR,    xb:rightEdge, ya:cy+40, yb:nmStage.h-MARGIN_Y, align:'left'}   // Structure  bottom-right
   };
-  const ROW_H=46;
+  const ROW_H=64;   /* half-row stagger (32) is taller than a pill, so neighbouring columns never collide */
   CLUSTERS.forEach(cl=>{
     // primary node first so it anchors the row nearest the panel
     const members=NODES.filter(n=>n.c===cl.id).sort((a,b)=>(b.p?1:0)-(a.p?1:0));
@@ -1302,21 +1347,12 @@
     CLUSTERS.forEach(cl=>{
       const block=document.createElement('div');
       block.className='nm-cluster';
-      const items=NODES.filter(n=>n.c===cl.id).map(n=>`<span>${n.label}</span>`).join('');
-      block.innerHTML=`<h3><span class="nm-dot" style="background:${clusterColor[cl.id]}"></span>${cl.name}</h3><div class="nm-tags">${items}</div>`;
+      const items=NODES.filter(n=>n.c===cl.id).map(n=>`<li><b>${n.label}</b><span>${PROOF[n.id]||''}</span><span class="nm-links">${proofLinks(n.pj)}</span></li>`).join('');
+      block.innerHTML=`<h3><span class="nm-dot" style="background:${clusterColor[cl.id]}"></span>${cl.name}</h3><ul class="nm-proof">${items}</ul>`;
       nmMobile.appendChild(block);
     });
   }
 
-  // Aashika's own words, keyed to the node. Shown in the live panel when tracing that node.
-  const BELIEFS={
-    ai:    'AI is actually good. Design can make tech better.',
-    ux:    'If something feels off, I trust that. Gut is data too.',
-    front: 'Always an artist, always loved tech. I refuse to pick.',
-    ui:    'Nothing is ever good enough. That is the point.',
-    psych: 'You are always designing for a mind, not a screen.',
-    logic: 'I shuffle options until the structure is obvious.'
-  };
   // live panel refs
   const scActive=document.getElementById('scActive'),scaMode=document.getElementById('scaMode'),scaDot=document.getElementById('scaDot');
   const scaName=document.getElementById('scaName'),scaBelief=document.getElementById('scaBelief'),scaDeps=document.getElementById('scaDeps');
@@ -1343,9 +1379,8 @@
     scaDot.style.background=clusterColor[cl];
     scaMode.textContent=MODE_VERB[cl];
     scaName.textContent=node.label;
-    scaBelief.textContent=BELIEFS[id]?('“'+BELIEFS[id]+'”'):'';
-    const deps=[...neighbours[id]].slice(0,5).map(d=>labelById[d]);
-    scaDeps.textContent=deps.length?deps.join('  ·  '):'·';
+    scaBelief.textContent=PROOF[id]||'';
+    scaDeps.innerHTML=proofLinks(node.pj);
     // node→project mapping still drives the WORK folder echo, but is no longer shown here
     // (projects change over time; the system map stays about how she thinks, not what she shipped)
     window.__lastTrace=id;
@@ -1353,16 +1388,15 @@
   // size the panel to its longest state once (per width), so it never jumps or overflows between nodes
   function sizeSystemCore(){
     if(!systemCore||!scaName) return;
-    var keep=[scaMode.textContent,scaName.textContent,scaBelief.textContent,scaDeps.textContent];
+    var keep=[scaMode.textContent,scaName.textContent,scaBelief.textContent,scaDeps.innerHTML];
     systemCore.style.minHeight=''; var maxH=0, active=document.getElementById('scActive');
     NODES.forEach(function(n){
       scaMode.textContent=MODE_VERB[n.c]; scaName.textContent=n.label;
-      scaBelief.textContent=BELIEFS[n.id]?('\u201c'+BELIEFS[n.id]+'\u201d'):'';
-      var deps=[...neighbours[n.id]].slice(0,5).map(function(d){return labelById[d];});
-      scaDeps.textContent=deps.length?deps.join('  \u00b7  '):'\u00b7';
+      scaBelief.textContent=PROOF[n.id]||'';
+      scaDeps.innerHTML=proofLinks(n.pj);
       maxH=Math.max(maxH,active.offsetHeight);
     });
-    scaMode.textContent=keep[0]; scaName.textContent=keep[1]; scaBelief.textContent=keep[2]; scaDeps.textContent=keep[3];
+    scaMode.textContent=keep[0]; scaName.textContent=keep[1]; scaBelief.textContent=keep[2]; scaDeps.innerHTML=keep[3];
     var cs=getComputedStyle(systemCore);
     var need=maxH+parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth);
     systemCore.style.minHeight=Math.ceil(Math.max(need,systemCore.offsetHeight))+'px';
@@ -1377,19 +1411,32 @@
     systemCore.classList.remove('tracing');
   }
   var nodeArr=Object.values(nodeEls);
+  /* keyboard + screen readers: the card comes after the skills in tab order; it is announced and its links are reachable only while it shows a skill */
+  nmScale.appendChild(systemCore);
+  var scActiveEl=document.getElementById('scActive');
+  if(scaBelief) scaBelief.setAttribute('aria-live','polite');
+  function cardLinks(on){ if(!scActiveEl) return; scActiveEl.setAttribute('aria-hidden',on?'false':'true'); scActiveEl.querySelectorAll('a').forEach(function(x){ x.tabIndex=on?0:-1; }); }
+  cardLinks(false);
+  var __trace0=traceNode; traceNode=function(el){ __trace0(el); cardLinks(true); };
+  var __untrace0=untrace; untrace=function(){ __untrace0(); cardLinks(false); };
+  systemCore.addEventListener('focusout',function(e){ var t=e.relatedTarget; if(t&&(systemCore.contains(t)||(t.closest&&t.closest('.node')))) return; untrace(); });
   /* touch: a tap traces a node and the trace stays until the next tap somewhere else */
   var __nmTouchAt=-1e9;
+  var __nmLeaveT=0;
+  /* the card stays open while the pointer is on it, so its links can be clicked */
+  systemCore.addEventListener('mouseenter',function(){ clearTimeout(__nmLeaveT); });
+  systemCore.addEventListener('mouseleave',function(){ if(systemCore.classList.contains('tracing')) __nmLeaveT=setTimeout(untrace,220); });
   window.addEventListener('pointerdown',function(e){ if(e.pointerType!=='touch') return; __nmTouchAt=performance.now();
-    if(!(e.target&&e.target.closest&&e.target.closest('.node'))) untrace(); },{passive:true,capture:true});
+    if(!(e.target&&e.target.closest&&(e.target.closest('.node')||e.target.closest('#systemCore')))) untrace(); },{passive:true,capture:true});
   nodeArr.forEach((el,i)=>{
-    el.addEventListener('mouseenter',()=>traceNode(el));
-    el.addEventListener('mouseleave',function(){ if(performance.now()-__nmTouchAt<900) return; untrace(); });  /* a tap fires a synthetic mouseleave; keep the trace */
+    el.addEventListener('mouseenter',()=>{ clearTimeout(__nmLeaveT); traceNode(el); });
+    el.addEventListener('mouseleave',function(){ if(performance.now()-__nmTouchAt<900) return; __nmLeaveT=setTimeout(untrace,220); });  /* a tap fires a synthetic mouseleave; keep the trace */
     el.setAttribute('role','button');
     el.setAttribute('tabindex', i===0?'0':'-1');
     var nd=nodeById[el.dataset.id];
     /* accessible name comes from the visible label + kind text */
     el.addEventListener('focus',()=>traceNode(el));
-    el.addEventListener('blur',untrace);
+    el.addEventListener('blur',function(e){ if(e.relatedTarget&&systemCore.contains(e.relatedTarget)) return; untrace(); });
     /* tap (touch tablets) and click trace the node too, not only hover and keyboard focus */
     el.addEventListener('click',function(){ traceNode(el); });
     el.addEventListener('keydown',function(ev){

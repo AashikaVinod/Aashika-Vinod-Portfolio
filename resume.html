@@ -7,6 +7,7 @@
 <link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/monaspace-krypton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Resume &middot; Aashika Vinod &middot; Product Designer &amp; Creative Technologist</title>
+<link rel="canonical" href="https://aashikavinod.github.io/Aashika-Vinod-Portfolio/resume.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aashika Vinod">
 <meta property="og:title" content="Resume &middot; Aashika Vinod &middot; Product Designer &amp; Creative Technologist">
@@ -422,7 +423,7 @@
   <script src="content/site.js"></script>
   <script src="content/navigation.js"></script>
 <style id="a11y">
-/* v39 accessibility helpers. Nothing here changes how the site looks with a mouse. */
+/* Accessibility helpers. Nothing here changes how the site looks with a mouse. */
 .skip-link{position:fixed;left:16px;top:-80px;z-index:100000;background:#0E2457;color:#fff;font:500 14px/1 'Instrument Sans',sans-serif;padding:12px 16px;border-radius:8px;text-decoration:none;transition:top .2s ease}
 .skip-link:focus,.skip-link:focus-visible{top:16px;outline:2px solid #F2540D;outline-offset:3px}
 #main:focus{outline:none}
@@ -435,12 +436,13 @@
 }
 </style>
 <style id="polish">
-/* v39 polish pass. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
+.top-blur{display:none;}
+/* Phone and tablet polish. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
 @media (max-width:834px),(max-width:1024px) and (hover:none){
   /* a soft blur under the fixed logo and status, so scrolling content never collides with them */
-  html::after{content:"";position:fixed;left:0;right:0;top:0;height:74px;z-index:99;pointer-events:none;
+  .top-blur{display:block!important;position:fixed;left:0;right:0;top:0;height:96px;z-index:99;pointer-events:none;
     -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
-    -webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+    -webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
   /* touch targets of at least 44px, without moving anything visually */
   .logo-nav{padding:11px;margin:-11px}
   .cs-back,.csn-prev,.csn-next,.csn-all,.footer-social a,.breadcrumb a,.drawer-foot a,.cs-short-h a{padding-top:16px;padding-bottom:16px;margin-top:-16px;margin-bottom:-16px}
@@ -484,9 +486,13 @@
 
   /* role text uses the text-safe orange (brand orange is for dots, lines and fills) */
   .tl-role{color:#B23A0A!important;}
+
+  /* audit: small labels raised to the 10.5px floor */
+  .tag,.footer-meta span{font-size:10.5px!important;}.ct-k,.ov-k{font-size:10.5px!important;}
 </style>
 </head>
 <body>
+<div class="top-blur" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <div class="env"></div>
@@ -590,6 +596,12 @@
     </div>
     <div class="tl">
       <div class="tl-item reveal">
+        <div class="tl-dur">Jul 2026 - Present</div>
+        <div class="tl-head"><span class="tl-company">BuzzFeed</span><span class="tl-role">Community Creator &middot; Contract</span></div>
+        <p class="tl-desc">Paid contract creator for BuzzFeed, writing interactive quizzes and editorial pieces: 3.1M views in six months, per BuzzFeed&rsquo;s analytics.</p>
+        <div class="tags"><span class="tag">Interactive quizzes</span><span class="tag">Editorial</span><span class="tag">Content</span></div>
+      </div>
+      <div class="tl-item reveal">
         <div class="tl-dur">May 2026 - Present</div>
         <div class="tl-head">
           <span class="tl-company">Rastr</span>
@@ -667,23 +679,23 @@
       <div class="tl-item reveal">
         <div class="tl-dur">Sep 2025 - Dec 2026</div>
         <div class="tl-head"><span class="tl-company">Respectly</span><span class="tl-role">Solo &middot; Product designer</span></div>
-        <p class="tl-desc">A behaviour-change app that helps men notice what women navigate every day. I researched, designed and built it with AI. In a 7-day pilot with 61 men, self-reported confidence to help rose from 27% to 86%. Best Student Design, IndiaHCI 2026.</p>
+        <p class="tl-desc">A behaviour-change app that helps men notice what women navigate every day. I researched, designed and built it with AI; it is now live as a 100-day journey, built to roll out in schools, universities and organisations. In a 7-day pilot with 61 men, self-reported confidence to help rose from 27% to 86%. Best Student Design, IndiaHCI 2026.</p>
         <div class="tags"><span class="tag">Research</span><span class="tag">Product design</span><span class="tag">AI build</span><span class="tag">Pilot study</span></div>
-        <a class="tl-link" href="project.html?p=respectly">Read the case study <span aria-hidden="true">&rarr;</span></a>
+        <a class="tl-link" href="respectly.html">Read the case study <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="tl-item reveal">
         <div class="tl-dur">2025 - 2026</div>
         <div class="tl-head"><span class="tl-company">3Bhuvan</span><span class="tl-role">Only designer for most of the build &middot; AgroZone</span></div>
         <p class="tl-desc">Software temples use for operations, donations and devotees. As its only designer for most of the build, I shaped 72 features in 18 modules into 7 clear sections and designed 62 frames.</p>
         <div class="tags"><span class="tag">Enterprise SaaS</span><span class="tag">Information architecture</span><span class="tag">Design system</span></div>
-        <a class="tl-link" href="project.html?p=3bhuvan">Read the case study <span aria-hidden="true">&rarr;</span></a>
+        <a class="tl-link" href="3bhuvan.html">Read the case study <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="tl-item reveal">
         <div class="tl-dur">2025 &middot; 1 month</div>
         <div class="tl-head"><span class="tl-company">Unmapped</span><span class="tl-role">XR &amp; UX designer &middot; team of 3</span></div>
         <p class="tl-desc">A phone-and-smart-glasses travel concept. I designed the glasses experience: a 10-step flow from voice destination to saved memory.</p>
         <div class="tags"><span class="tag">XR</span><span class="tag">Spatial UX</span><span class="tag">Prototype</span></div>
-        <a class="tl-link" href="project.html?p=unmapped">Read the case study <span aria-hidden="true">&rarr;</span></a>
+        <a class="tl-link" href="unmapped.html">Read the case study <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
   </section>

@@ -7,6 +7,7 @@
 <link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/monaspace-krypton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Building Aashika &middot; Learning, Research &amp; Recognition &middot; Aashika Vinod</title>
+<link rel="canonical" href="https://aashikavinod.github.io/Aashika-Vinod-Portfolio/building-aashika.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aashika Vinod">
 <meta property="og:title" content="Building Aashika &middot; Learning, Research &amp; Recognition &middot; Aashika Vinod">
@@ -401,7 +402,7 @@
   <script src="content/navigation.js"></script>
   <script src="content/building-aashika.js"></script>
 <style id="a11y">
-/* v39 accessibility helpers. Nothing here changes how the site looks with a mouse. */
+/* Accessibility helpers. Nothing here changes how the site looks with a mouse. */
 .skip-link{position:fixed;left:16px;top:-80px;z-index:100000;background:#0E2457;color:#fff;font:500 14px/1 'Instrument Sans',sans-serif;padding:12px 16px;border-radius:8px;text-decoration:none;transition:top .2s ease}
 .skip-link:focus,.skip-link:focus-visible{top:16px;outline:2px solid #F2540D;outline-offset:3px}
 #main:focus{outline:none}
@@ -415,12 +416,13 @@ main#main{overflow-x:clip} /* cards slide in from the side; never let that cause
 }
 </style>
 <style id="polish">
-/* v39 polish pass. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
+.top-blur{display:none;}
+/* Phone and tablet polish. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
 @media (max-width:834px),(max-width:1024px) and (hover:none){
   /* a soft blur under the fixed logo and status, so scrolling content never collides with them */
-  html::after{content:"";position:fixed;left:0;right:0;top:0;height:74px;z-index:99;pointer-events:none;
+  .top-blur{display:block!important;position:fixed;left:0;right:0;top:0;height:96px;z-index:99;pointer-events:none;
     -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
-    -webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+    -webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
   /* touch targets of at least 44px, without moving anything visually */
   .logo-nav{padding:11px;margin:-11px}
   .cs-back,.csn-prev,.csn-next,.csn-all,.footer-social a,.breadcrumb a,.drawer-foot a,.cs-short-h a{padding-top:16px;padding-bottom:16px;margin-top:-16px;margin-bottom:-16px}
@@ -461,9 +463,21 @@ main#main{overflow-x:clip} /* cards slide in from the side; never let that cause
 
   /* Building: small labels at the 10.5px floor (card year, open hint, detail panel labels) */
   .mod-open,.hint-touch,.dsr-eyebrow,.dsr-meta,.th-y{font-size:10.5px!important;}
+
+  /* the hint is a first-moment cue: a soft pill while visible, and it fades once the visitor starts scrolling */
+  .hint{padding:6px 14px;border-radius:999px;background:rgba(227,237,249,.92);transition:opacity .35s ease;}
+  .hint.gone{opacity:0!important;pointer-events:none;}
+
+  /* audit: small labels raised to the 10.5px floor */
+  .footer-meta span{font-size:10.5px!important;}
+
+  /* the hint now sits in the page flow under the intro (it no longer floats over the cards) */
+  #hint.hint{position:static!important;left:auto!important;bottom:auto!important;transform:none!important;display:inline-block;margin-top:16px;padding:0!important;background:none!important;width:auto!important;text-align:left!important;}
+  #hint.hint.gone{opacity:.72!important;}
 </style>
 </head>
 <body>
+<div class="top-blur" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <div class="render-bar" id="renderBar"></div>
@@ -477,11 +491,12 @@ main#main{overflow-x:clip} /* cards slide in from the side; never let that cause
     <div class="rh-k">Knowledge Repository</div>
     <h1 class="rh-title">Building Aashika</h1>
     <div class="rh-t">How I grew as a designer. <b>The work, awards, and research behind the craft.</b></div>
+    <div class="hint" id="hint"><span class="hint-hover">hover to preview, click to open</span><span class="hint-touch">tap a module to open</span></div>
   </div>
   <div class="repo-rails" id="repoRails"></div>
 </section>
 
-<div class="hint" id="hint"><span class="hint-hover">hover to preview, click to open</span><span class="hint-touch">tap a module to open</span></div>
+
 
 <div class="dossier" id="dossier" aria-hidden="true">
   <div class="dsr-scrim" id="dsrScrim"></div>
@@ -503,7 +518,7 @@ main#main{overflow-x:clip} /* cards slide in from the side; never let that cause
   </div>
 </div>
 
-<noscript><section class="ns-list" aria-label="Learning, research and recognition"><h2>Learning, research and recognition</h2><ul><li><b>Designed a temple SaaS</b>, AgroZone Technology. Only designer on 3Bhuvan for most of the build</li><li><b>Best Student Design Award</b>, IndiaHCI 2026. Awarded at IndiaHCI 2026</li><li><b>Invited to Google’s office</b>, Google. Research participant at Google</li><li><b>Read by millions on BuzzFeed</b>, BuzzFeed. Paid content creator</li><li><b>Best Research Paper</b>, FLAME University. Undergraduate Research Day</li><li><b>Built and taught an AI course in Kannada</b>. Taught in Kannada</li><li><b>Designed a health clinic on wheels</b>, Rotary. Visual design for a mobile clinic</li><li><b>Built the chess club’s whole identity</b>, RV University. Leading the club’s design</li><li><b>Best Female Chess Player</b>, RV University. Representing RV University</li><li><b>Immerse Essay Scholarship</b>, Immerse Education. International essay scholarship</li><li><b>Merit Scholarship</b>, RV University. Academic merit</li></ul></section></noscript>
+<noscript><section class="ns-list" aria-label="Learning, research and recognition"><h2>Learning, research and recognition</h2><ul><li><b>Designed a temple SaaS</b>, AgroZone Technology. Only designer on 3Bhuvan for most of the build</li><li><b>Best Student Design Award</b>, IndiaHCI 2026. Awarded at IndiaHCI 2026</li><li><b>UX research participant at Google</b>, Google. Moderated user studies at Google’s office</li><li><b>BuzzFeed Community Creator</b>, BuzzFeed. Paid contract, Jul 2026 to present</li><li><b>Best Research Paper</b>, FLAME University. Undergraduate Research Day</li><li><b>Built and taught an AI course in Kannada</b>. Taught in Kannada</li><li><b>Designed a health clinic on wheels</b>, Rotary. Visual design for a mobile clinic</li><li><b>Built the chess club’s whole identity</b>, RV University. Leading the club’s design</li><li><b>Best Female Chess Player</b>, RV University. Representing RV University</li><li><b>Immerse Essay Scholarship</b>, Immerse Education. International essay scholarship</li><li><b>Merit Scholarship</b>, RV University. Academic merit</li></ul></section></noscript>
 </main>
 
 <footer class="site-footer" id="siteFooter">
@@ -840,5 +855,10 @@ main#main{overflow-x:clip} /* cards slide in from the side; never let that cause
 <script src="apply-content.js"></script>
 <script>(function(){try{var cur=(location.pathname.split('/').pop()||'index.html')+(location.hash||'');document.querySelectorAll('.footer-nav a').forEach(function(a){var h=(a.getAttribute('href')||'').split('/').pop();if(h===cur)a.classList.add('active');});}catch(e){}})();</script>
 <script>(function(){if(window.__retypeFX)return;window.__retypeFX=1;var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(RM)return;function run(el){if(el.__rt)return;var real=el.getAttribute('data-rt-text');if(real===null){real=el.textContent;el.setAttribute('data-rt-text',real);}var len=real.length;if(!len)return;el.__rt=1;var i=0;el.textContent='';var id=setInterval(function(){i++;el.textContent=real.slice(0,i)+(i<len?'_':'');if(i>=len){clearInterval(id);el.textContent=real;el.__rt=0;}},34);}function bind(){document.querySelectorAll('.footer-mail,.fe-eyebrow,[data-scramble],[data-retype]').forEach(function(el){if(el.__rtBound)return;el.__rtBound=1;el.addEventListener('mouseenter',function(){run(el);});});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind);else bind();})();</script>
+
+<script>
+/* hide the bottom hint once the visitor scrolls (it otherwise floats over the cards) */
+(function(){ var h=document.getElementById('hint'); if(!h) return; function chk(){ if(window.scrollY>160){ h.classList.remove('in'); h.classList.add('gone'); window.removeEventListener('scroll',chk); } } window.addEventListener('scroll',chk,{passive:true}); })();
+</script>
 </body>
 </html>

@@ -61,7 +61,7 @@
     F.slice(0, 4).forEach(function (slug, i) {
       var p = bySlug[slug], f = document.getElementById("fold" + (i + 1));
       if (!p || !f) return;
-      f.setAttribute("data-href", "project.html?p=" + slug);
+      f.setAttribute("data-href", slug + ".html");
       f.setAttribute("data-pj", slug);
       var tab = f.querySelector(".folder-tab");
       if (tab && tab.lastChild) tab.lastChild.nodeValue = "PROJECT_0" + (i + 1) + " \u00b7 " + (p.tag || "");

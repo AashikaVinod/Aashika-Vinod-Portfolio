@@ -7,6 +7,7 @@
 <link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/monaspace-krypton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Playground &middot; Design Experiments &middot; Aashika Vinod</title>
+<link rel="canonical" href="https://aashikavinod.github.io/Aashika-Vinod-Portfolio/playground.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aashika Vinod">
 <meta property="og:title" content="Playground &middot; Design Experiments &middot; Aashika Vinod">
@@ -192,7 +193,7 @@
   body.deep .rail-back{max-width:160px;opacity:1;padding-left:13px;padding-right:13px;margin-right:12px;}
   .rail-back:hover{background:color-mix(in srgb,var(--cat,var(--red)) 40%,transparent);}
   .rail-path{transition:opacity .3s ease;}
-  /* CATEGORY INDEX - the four folders shown together as one family; the lit pip marks
+  /* CATEGORY INDEX - the three folders shown together as one family; the lit pip marks
      where you are. Always present, so opening or switching reads as moving within one
      indexed drawer rather than entering a separate gallery. */
   .rail-cats{display:flex;align-items:center;gap:8px;position:relative;z-index:1;margin-left:2px;}
@@ -597,7 +598,7 @@
   <script src="content/site.js"></script>
   <script src="content/navigation.js"></script>
 <style id="a11y">
-/* v39 accessibility helpers. Nothing here changes how the site looks with a mouse. */
+/* Accessibility helpers. Nothing here changes how the site looks with a mouse. */
 .skip-link{position:fixed;left:16px;top:-80px;z-index:100000;background:#0E2457;color:#fff;font:500 14px/1 'Instrument Sans',sans-serif;padding:12px 16px;border-radius:8px;text-decoration:none;transition:top .2s ease}
 .skip-link:focus,.skip-link:focus-visible{top:16px;outline:2px solid #F2540D;outline-offset:3px}
 #main:focus{outline:none}
@@ -611,12 +612,13 @@
   .rail-cat{width:24px;height:24px;margin:-4px;}
 </style>
 <style id="polish">
-/* v39 polish pass. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
+.top-blur{display:none;}
+/* Phone and tablet polish. Phones and tablets only: desktop with a mouse (over 1024px) is unchanged. */
 @media (max-width:834px),(max-width:1024px) and (hover:none){
   /* a soft blur under the fixed logo and status, so scrolling content never collides with them */
-  html::after{content:"";position:fixed;left:0;right:0;top:0;height:74px;z-index:99;pointer-events:none;
+  .top-blur{display:block!important;position:fixed;left:0;right:0;top:0;height:96px;z-index:99;pointer-events:none;
     -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
-    -webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+    -webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
   /* touch targets of at least 44px, without moving anything visually */
   .logo-nav{padding:11px;margin:-11px}
   .cs-back,.csn-prev,.csn-next,.csn-all,.footer-social a,.breadcrumb a,.drawer-foot a,.cs-short-h a{padding-top:16px;padding-bottom:16px;margin-top:-16px;margin-bottom:-16px}
@@ -643,10 +645,10 @@
 
   /* reserve the drawer stage's height from the first paint (same formula the script applies later: drawer + 4 shelves + hold),
      so the drawer doesn't jump when the script runs */
-  .drawer-stage{--pg-drawer:581px;min-height:calc(var(--pg-drawer) + 4 * clamp(60px,8.5vh,90px) + max(80px,10vh));}
-  @media (max-width:900px){ .drawer-stage{--pg-drawer:563px;} }
-  @media (max-width:600px){ .drawer-stage{--pg-drawer:489px;} }
-  @media (max-width:379px){ .drawer-stage{--pg-drawer:575px;} }
+  .drawer-stage{--pg-drawer:499px;min-height:calc(var(--pg-drawer) + 3 * clamp(60px,8.5vh,90px) + max(80px,10vh));}
+  @media (max-width:900px){ .drawer-stage{--pg-drawer:481px;} }
+  @media (max-width:600px){ .drawer-stage{--pg-drawer:405px;} }
+  @media (max-width:379px){ .drawer-stage{--pg-drawer:471px;} }
 
   /* no-JavaScript fallback list (crawlers, readers without JS) */
   .ns-list{max-width:760px;margin:32px auto;padding:0 24px;font-family:"Instrument Sans",sans-serif;color:var(--ink,#0E2457);line-height:1.5;}
@@ -669,9 +671,13 @@
   /* stacked drawer: only the front folder shows its description; the others show it when hovered or focused (the next tab would cover it) */
   .stack:not(.fanned) .folder:not(:last-child):not(:hover):not(:focus-within) .ff-desc{opacity:0;}
   .ff-desc{transition:opacity .2s ease;}
+
+  /* audit: small labels raised to the 10.5px floor */
+  .footer-meta span{font-size:10.5px!important;}.sound-toggle span{font-size:10.5px!important;}
 </style>
 </head>
 <body>
+<div class="top-blur" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="env"></div>
 <div class="env-light" id="envLight"></div>
@@ -688,7 +694,7 @@
 
   <div class="p-head">
     <h1 class="p-title">Playground<span class="mark" aria-hidden="true"><i></i><i></i></span></h1>
-    <p class="p-sub">A drawer of experiments. Four folders. Pull one out to see what's inside.</p>
+    <p class="p-sub">A drawer of experiments. Three folders. Pull one out to see what's inside.</p>
   </div>
 
   <div class="drawer-cmd" id="drawerCmd"></div>
@@ -713,7 +719,7 @@
     </div>
     <div class="drawer-rail">
       <button type="button" class="rail-back" id="railBack" aria-label="Back to all folders">← all folders</button>
-      <span class="rail-path">drawer · /root/playground</span><span class="rail-line"></span><div class="rail-cats" id="railCats" role="group" aria-label="Category index"></div><span id="railState">4 folders</span></div>
+      <span class="rail-path">drawer · /root/playground</span><span class="rail-line"></span><div class="rail-cats" id="railCats" role="group" aria-label="Category index"></div><span id="railState">3 folders</span></div>
     <div class="stack" id="stack"><!-- folders injected --></div>
     <div class="drawer-foot">
       <span id="footText">CLOSED · MOVE OVER THE STACK · CLICK TO OPEN</span>
@@ -725,7 +731,7 @@
   <!-- FOOTER -->
   </div><!-- /.wrap -->
 
-  <noscript><section class="ns-list" aria-label="Playground projects"><h2>Playground</h2><h3>01 / Development</h3><ul><li><a href="https://aashikavinod.github.io/URBANSYNC/">UrbanSync</a> (2026). A civic-services web app for Bangalore: report water, road, electricity and waste issues, get a tracking ID, and follow real-time alerts. Built bilingual in English and Kannada.</li><li><a href="https://aashikavinod.github.io/Axis---Business-Consulting-Website/">Axis Consulting</a> (2026). A multi-page marketing site for a business-consulting firm: services, case studies, performance stats and contact, designed and built end to end.</li><li><a href="https://aashikavinod.github.io/Trace-Research-Repository/">TRACE</a> (2026). A UX research repository built on a relational database, so every design decision can be traced back to the observations, findings and sessions behind it. A DBMS and SQL project with a live front-end.</li><li><a href="https://aashikavinod.github.io/PLAYLENS-PROTOTYPE/">PlayLens</a> (2026). An XR playground companion for children with different abilities. Scan a playground in AR and it reads each structure for reach, entry and visibility, flagging a clear approach or where a child needs a hand. An early prototype MVP.</li></ul><h3>02 / Visual Design</h3><ul><li><a href="https://www.behance.net/gallery/241382255/The-Dualities-of-Me">The Dualities of Me</a> (2025). A visual exploration of identity and contrast, the polished public self against the private one, told through type and imagery.</li><li><a href="https://www.behance.net/gallery/241720923/ChessArena-Social-Media-Management">ChessArena Social</a> (2025). Social-media design and content management for ChessArena: a consistent visual system across posts, announcements and event promos.</li><li><a href="https://www.behance.net/gallery/241730217/Hextarr-Learning-Educational-Carousel-Designs">Hextarr Carousels</a> (2025). Educational carousels for Hextarr Learning, turning dense lesson content into slides people can swipe through and follow.</li></ul><h3>03 / Art</h3><ul><li><b>Mixed Media</b> (2025). A mixed-media piece, layering materials and mark-making by hand.</li><li><b>Sketchbook</b> (2025). Pages from my sketchbook, where ideas get worked out by hand.</li><li><b>Through My Lens</b> (2025). A few photographs from my camera roll that made the cut.</li></ul><h3>04 / Research</h3><ul><li><a href="https://www.researchgate.net/publication/403021984_Versions_of_the_Self_How_Students_Shift_Identities_across_Digital_Platforms">Versions of the Self</a> (2025). A research paper on how students shift and adapt their identities across different digital platforms, from social media to games and beyond.</li></ul></section></noscript>
+  <noscript><section class="ns-list" aria-label="Playground projects"><h2>Playground</h2><h3>01 / Development</h3><ul><li><a href="https://aashikavinod.github.io/URBANSYNC/">UrbanSync</a> (2026). A civic-services web app for Bangalore: report water, road, electricity and waste issues, get a tracking ID, and follow real-time alerts. Built bilingual in English and Kannada.</li><li><a href="https://aashikavinod.github.io/Axis---Business-Consulting-Website/">Axis Consulting</a> (2026). A multi-page marketing site for a business-consulting firm: services, case studies, performance stats and contact, designed and built end to end.</li><li><a href="https://aashikavinod.github.io/Trace-Research-Repository/">TRACE</a> (2026). A UX research repository built on a relational database, so every design decision can be traced back to the observations, findings and sessions behind it. A DBMS and SQL project with a live front-end.</li><li><a href="https://aashikavinod.github.io/PLAYLENS-PROTOTYPE/">PlayLens</a> (2026). An XR playground companion for children with different abilities. Scan a playground in AR and it reads each structure for reach, entry and visibility, flagging a clear approach or where a child needs a hand. An early prototype MVP.</li></ul><h3>02 / Visual Design</h3><ul><li><a href="https://www.behance.net/gallery/241382255/The-Dualities-of-Me">The Dualities of Me</a> (2025). A visual exploration of identity and contrast, the polished public self against the private one, told through type and imagery.</li><li><a href="https://www.behance.net/gallery/241720923/ChessArena-Social-Media-Management">ChessArena Social</a> (2025). Social-media design and content management for ChessArena: a consistent visual system across posts, announcements and event promos.</li><li><a href="https://www.behance.net/gallery/241730217/Hextarr-Learning-Educational-Carousel-Designs">Hextarr Carousels</a> (2025). Educational carousels for Hextarr Learning, turning dense lesson content into slides people can swipe through and follow.</li></ul><h3>03 / Research</h3><ul><li><a href="https://www.researchgate.net/publication/403021984_Versions_of_the_Self_How_Students_Shift_Identities_across_Digital_Platforms">Versions of the Self</a> (2025). A research paper on how students shift and adapt their identities across different digital platforms, from social media to games and beyond.</li></ul></section></noscript>
 </main>
 
 <footer class="p-footer">
@@ -818,23 +824,6 @@
          blurb:"Educational carousels for Hextarr Learning, turning dense lesson content into slides people can swipe through and follow.",
          cover:'images/playground/hextarr-cover.jpg',
          slides:[{img:'images/playground/hextarr-cover.jpg'},{img:'images/playground/hextarr-1.jpg'},{img:'images/playground/hextarr-2.jpg'},{img:'images/playground/hextarr-3.jpg'}]}
-      ]},
-    // Art: personal work, real images
-    {id:'art',label:'Art',cat:'var(--c-art)',desc:'Mixed-media art, sketchbook pages & photography.',
-      ease:'var(--ease-spring)', stagger:130, entryY:80, entryRot:16, entryScale:.86, dir:'scatter',
-      projects:[
-        {name:'Mixed Media', year:'2025', status:'Personal', tags:['Mixed media','Art'], link:null,
-         blurb:"A mixed-media piece, layering materials and mark-making by hand.",
-         cover:'images/playground/art-mixed.jpg',
-         slides:[{img:'images/playground/art-mixed.jpg'}]},
-        {name:'Sketchbook', year:'2025', status:'Personal', tags:['Drawing','Sketch'], link:null,
-         blurb:"Pages from my sketchbook, where ideas get worked out by hand.",
-         cover:'images/playground/art-draw-1.jpg',
-         slides:[{img:'images/playground/art-draw-1.jpg'},{img:'images/playground/art-draw-2.jpg'}]},
-        {name:'Through My Lens', year:'2025', status:'Personal', tags:['Photography'], link:null,
-         blurb:"A few photographs from my camera roll that made the cut.",
-         cover:'images/playground/art-photo-1.jpg',
-         slides:[{img:'images/playground/art-photo-1.jpg'},{img:'images/playground/art-photo-2.jpg'}]}
       ]},
     // Research: papers & investigations
     {id:'research',label:'Research',cat:'var(--c-research)',desc:'Papers, observations & design investigations.',
