@@ -19,8 +19,8 @@ window.SKILL_PROOF = {
     illus:'The 3Bhuvan logo and social posts, and Respectly\u2019s brand from type to colour.',
     motion:'Respectly\u2019s practice scenes: swipe, tap, and switch between his view and hers in one Metro moment.',
     front:'Respectly\u2019s live app, built in React and TypeScript with AI, to WCAG 2.2 AA.',
-    proto:'A working app 61 men used in a 7-day pilot, and a clickable smart-glasses prototype.',
-    xr:'Unmapped\u2019s smart-glasses interface: 10 steps, from saying where you want to go to saving the memory.',
+    proto:'A working app 61 men used in a 7-day pilot, and a mixed reality chess coach tested on paper before it was built.',
+    xr:'KibitzXR, a chess coach for the Meta Quest 3 that draws its explanations on a real chessboard.',
     creative:'Side builds like UrbanSync, a bilingual civic-services app for Bangalore.',
     ux:'63 surveys, 15 interviews and 8 field observations behind Respectly.',
     usab:'8 people tested Respectly; each problem they hit became a design fix.',
@@ -28,7 +28,7 @@ window.SKILL_PROOF = {
     synth:'Turned Respectly\u2019s research into one clear problem: everyday behaviour nobody notices.',
     psych:'Respectly is built on behaviour change, and my research paper studies how students shift identity online.',
     ia:'72 features in 18 modules, sorted into 7 clear sections for 3Bhuvan.',
-    flows:'Unmapped\u2019s 10-step glasses flow, and 3Bhuvan\u2019s booking, split from one long form into short steps.',
+    flows:'Every KibitzXR flow has a way back in when hand tracking drops out, and 3Bhuvan\u2019s booking became short steps.',
     logic:'Shifted Respectly from a safety tool for women to everyday behaviour change for men.',
     ai:'Built Respectly\u2019s working app with AI, while I designed every screen and made every design call.'
   };

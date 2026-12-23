@@ -29,7 +29,7 @@ can see on the page. That shows you the file and the line to change.
 3. Don't use em dashes (house style).
 4. After editing a case study's headline, facts or key facts in
    `content/projects.js`, its shareable page (`respectly.html`,
-   `3bhuvan.html`, `unmapped.html`) needs regenerating. See
+   `3bhuvan.html`, `kibitzxr.html`) needs regenerating. See
    `notes/HOW_TO_UPDATE_THIS_PORTFOLIO.md`, or ask Claude.
 
 ## Checking your change

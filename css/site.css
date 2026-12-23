@@ -1,0 +1,36 @@
+/* ============================================================
+   SHARED SITE STYLES (every page except the homepage, which has its own intro-timed nav)
+
+   1. The page nav: Work · Play · CV, top right under the status readout.
+   2. Finishing touches: text selection, caret and scrollbar in the palette,
+      balanced headings, and numbers that line up.
+
+   Colours: #0E2457 is the site navy (ink), #B23A0A the text-safe orange
+   (the bright #F2540D is for fills only; it is too light for small text).
+   ============================================================ */
+
+/* 1. page nav */
+/* a soft frosted capsule keeps the links readable over dark sections, photos and banners
+   (the same treatment as the case study stage nav) */
+.site-nav{position:fixed;top:40px;right:calc(var(--gutter,40px) - 14px);z-index:100;display:flex;align-items:center;gap:2px;
+  padding:4px;border-radius:999px;background:rgba(247,250,255,.82);
+  -webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2);
+  border:1px solid rgba(14,36,87,.08);box-shadow:0 6px 18px -10px rgba(14,36,87,.35);}
+.site-nav a{font-family:'Monaspace Krypton',monospace;font-size:11px;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--ink,#0E2457);text-decoration:none;padding:9px 12px;border-radius:999px;transition:color .2s ease,background-color .2s ease;}
+.site-nav a:hover{background:rgba(14,36,87,.06);}
+.site-nav a:hover,.site-nav a:focus-visible{color:#B23A0A;}
+.site-nav a[aria-current]{color:#B23A0A;}
+.site-nav a:focus-visible{outline:2px solid #B23A0A;outline-offset:2px;border-radius:4px;}
+/* on the CV page the nav sits to the left of the Download CV button */
+.site-nav--beside{top:42px;right:calc(var(--gutter,40px) + 146px);}
+@media (max-width:700px){
+  .site-nav{top:34px;right:10px;}
+  .site-nav--beside{top:34px;right:10px;}   /* the Download CV button moves to the bottom on phones */
+}
+
+/* 2. finishing touches */
+::selection{background:rgba(242,84,13,.2);color:inherit;}
+input,textarea{caret-color:#B23A0A;}
+html{scrollbar-color:rgba(14,36,87,.35) transparent;}
+h1,h2,h3{text-wrap:balance;}

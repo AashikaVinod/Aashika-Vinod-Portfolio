@@ -244,3 +244,7 @@
   .pn-b .bst14w>*{min-width:0}
   .pn-b .bst14w .bl{overflow-wrap:anywhere}
 }
+/* the slider track must stay positioned in the reflowed layout, or its fill bar stretches to the panel's full height */
+@media (max-width:1199px){ .pn-b .bslider > .btrack{position:relative !important;} }
+/* drawn lock for the NDA / note labels (replaces the emoji): inherits the note's text colour */
+.pn-b .blk{display:inline-block;width:.78em;height:.92em;vertical-align:-.08em;margin-right:.42em;}

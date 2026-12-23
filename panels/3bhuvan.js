@@ -75,14 +75,14 @@
     '<div class="pn-art" data-m-hide style="'+at(188,488,214)+'">'+pic(D+'b04-orn','')+'</div>'+
     navX([[65,'CONTEXT'],[223,'UNDERSTAND'],[359,'FIGURE OUT'],[497,'DESIGN'],[601,'HANDOFF'],[714,'BEYOND']],47,0,true)+
     '<p class="bm bo" style="'+at(64,111)+'font-size:'+u(11.5)+';font-weight:700;letter-spacing:.1em">The starting point</p>'+
-    '<h2 class="bh" id="b04h" style="'+at(63,150,340)+'font-size:'+u(53)+';line-height:'+u(51)+';font-weight:700;letter-spacing:-.04em;color:var(--brown)">'+HB(['I wasn\u2019t','starting from','a blank file.'])+'</h2>'+
+    '<h2 class="bh" id="b04h" style="'+at(63,150,340)+'font-size:'+u(53)+';line-height:'+u(51)+';font-weight:700;letter-spacing:-.04em;color:var(--brown)">'+HB(['3Bhuvan','already existed','when I joined.'])+'</h2>'+
     '<p style="'+at(65,336,340)+'font-size:'+u(17.5)+';line-height:'+u(26.5)+';color:var(--muted)">'+HB(['3Bhuvan already had a working product,','a few screens and a long list of features','planned for later.'])+'</p>'+
-    '<p style="'+at(65,431,340)+'font-size:'+u(17.5)+';line-height:'+u(26.5)+';color:var(--muted)">'+HB(['Nobody had worked out how it would all','fit together yet. <b style="color:var(--ink);font-weight:600">That part was mine.</b>'])+'</p>'+
+    '<p style="'+at(65,431,340)+'font-size:'+u(17.5)+';line-height:'+u(26.5)+';color:var(--muted)">'+HB(['Nobody had worked out how it all fit','together yet, so <b style="color:var(--ink);font-weight:600">that became my job.</b>'])+'</p>'+
     '<div class="bline" aria-hidden="true" style="'+at(418,111,1.5,513)+'"></div><div class="bline" aria-hidden="true" style="'+at(803,111,1.5,513)+'"></div><div class="bline" aria-hidden="true" style="'+at(1188,111,1.5,513)+'"></div>'+
     col4(441,'01','THE BRIEF',['THE PROBLEM, PLUS A','LONG FEATURE LIST'])+
     '<div class="pn-art" data-m-hide style="'+at(436,226,356)+'">'+pic(D+'b04-c1','The brief: two blurred pages of the feature list, with key lines circled in orange.')+'</div>'+
     '<div class="pn-art pn-mob" style="'+at(0,0,1,1)+'">'+pic(D+'b04-c1m','The brief: two blurred pages of the feature list, with key lines circled in orange.')+'</div>'+
-    sticky(441,491,150,85,['18 modules,','72 features.','No priority order.'],11)+sticky(591,518,174,86,['Plans unlock 6, 14','or 18 modules','\u2192 nav has to flex'])+
+    sticky(441,491,150,85,['18 modules,','72 features.','No priority order.'],11)+sticky(591,518,174,120,['Plans unlock 6, 14','or 18 modules, so','the nav had to work','for all three.'])+
     col4(826,'02','EXISTING SCREENS',['FROM THE DESIGNER','BEFORE ME'])+
     '<p class="bm btagx" style="'+at(997,457)+'">Sketch, not the actual UI</p>'+
     '<div class="pn-art" data-m-hide style="'+at(822,238,340)+'">'+pic(D+'b04-c2','Sketch of the existing screens: two disconnected windows with a question mark between them.')+'</div>'+
@@ -95,7 +95,7 @@
     sticky(1211,488,171,93,['Colours, type,','a handful of','components'],14)+sticky(1359,518,175,68,['Way smaller than','what was planned'],13)+
     '<div class="bline" aria-hidden="true" style="'+at(60,676,1499,1.5)+'"></div>'+
     '<p class="bm bo" style="'+at(64,706)+'font-size:'+u(11.5)+';font-weight:700;letter-spacing:.1em">What was missing</p>'+
-    '<h3 class="bh" style="'+at(63,733,380)+'font-size:'+u(32)+';line-height:'+u(36)+';font-weight:700;letter-spacing:-.035em">'+HB(['Nobody had mapped','how it all connected.'])+'</h3>'+
+    '<h3 class="bh" style="'+at(63,733,380)+'font-size:'+u(32)+';line-height:'+u(36)+';font-weight:700;letter-spacing:-.035em">'+HB(['The pieces were there,','but nothing connected them.'])+'</h3>'+
     '<div class="bline" aria-hidden="true" style="'+at(456,707,1.5,188)+'"></div>'+
     '<p style="'+at(482,724,560)+'font-size:'+u(17)+';line-height:'+u(27)+';color:var(--muted)">'+HB(['Before touching the UI, I had to work out where each feature','belonged and how people would reach it.'])+'</p>'+
     '<ul class="bchips2" style="'+at(0,0,1,1)+'">'+[[482,130,['Information','architecture']],[620,102,['User','flows']],[730,110,['Feature','priorities']],[848,94,['UI','design']]].map(function(c){return '<li style="'+at(c[0],797,c[1],60)+'">'+HB(c[2])+'</li>';}).join('')+'</ul>'+
@@ -105,12 +105,12 @@
     '<div class="bline" aria-hidden="true" style="'+at(334,940,1.5,106)+'"></div><div class="bline" aria-hidden="true" style="'+at(630,940,1.5,106)+'"></div>'+
     '<div class="bline" aria-hidden="true" style="'+at(957,692,1.5,377)+'"></div>'+
     '<p class="bm bo" style="'+at(1338,712)+'font-size:'+u(11.5)+';font-weight:700;letter-spacing:.1em">The trade-off</p>'+
-    '<h3 class="bh" style="'+at(1338,740,230)+'font-size:'+u(21.5)+';line-height:'+u(26)+';font-weight:700;letter-spacing:-.025em">'+HB(['Users, the roadmap and','the old system rarely','wanted the same thing.'])+'</h3>'+
-    '<p style="'+at(1339,821,260)+'font-size:'+u(16)+';line-height:'+u(22.5)+';color:var(--muted)">'+HB(['Most of my decisions were','about which one to favour, and','when.'])+'</p>'+
-    '<p style="'+at(1339,895,260)+'font-size:'+u(16)+';line-height:'+u(22.5)+';color:var(--muted)">'+HB(['The quickest fix for one module','was often the one that made','the next module harder.'])+'</p>'+
+    '<h3 class="bh" style="'+at(1338,740,230)+'font-size:'+u(21.5)+';line-height:'+u(26)+';font-weight:700;letter-spacing:-.025em">'+HB(['Every decision was','a balance.'])+'</h3>'+
+    '<p style="'+at(1339,800,260)+'font-size:'+u(16)+';line-height:'+u(22.5)+';color:var(--muted)">'+HB(['Most decisions came down to','balancing what users needed','against what the roadmap','promised and what the old','system could handle.'])+'</p>'+
+    '<p style="'+at(1339,925,260)+'font-size:'+u(16)+';line-height:'+u(22.5)+';color:var(--muted)">'+HB(['A quick fix in one module usually','caused problems in the next, so I','had to think a few steps ahead.'])+'</p>'+
     '<div class="pn-art" style="'+at(972,702,332)+'">'+pic(D+'b04-scale','A balance scale with users on one pan and the roadmap on the other, standing on the existing system.')+
       '<p class="pn-tag bm bscl" style="'+at(40,193,80)+'text-align:left">USERS</p><p class="pn-tag bm bscl" style="'+at(266,173,80)+'text-align:left">ROADMAP</p><p class="pn-tag bm bscl g" style="'+at(98,262,200)+'text-align:left">THE EXISTING SYSTEM</p></div>'+
-    '<p class="bm bnda" style="'+at(1320,1019,239,59)+'">'+HB(['\uD83D\uDD12 NDA \u00b7 Doc blurred on purpose.','Screens and system shown as','sketches.'])+'</p>'+
+    '<p class="bm bnda" style="'+at(1320,1019,239,59)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NDA \u00b7 Doc blurred on purpose.','Screens and system shown as','sketches.'])+'</p>'+
   '</section>';
 
   var CK='<svg viewBox="0 0 16 16" role="img" aria-label="Listed publicly"><path d="M3.5 8.5l3 3 6-6.5" stroke="#E8692A" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -154,7 +154,7 @@
       '<thead><tr><th scope="col" class="bm">Capability</th>'+['3Bhuvan','3ioSetu','Sopanam','ShlokERP','Templelinks','Devsthan'].map(function(n,i){return '<th scope="col"'+(i===0?' class="on"':'')+'>'+n+'</th>';}).join('')+'</tr></thead><tbody>'+
       TBL.map(function(r){return '<tr><th scope="row">'+r[0]+'</th>'+r[1].map(function(v,i){return '<td'+(i===0?' class="on"':'')+'>'+(v?CK:NO)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>'+
     '<p class="bm" style="'+at(627,662,908)+'font-size:'+u(8.8)+';color:#9A938A;letter-spacing:.08em">\u2713 Listed publicly \u00b7 \u2013 Not stated publicly, not necessarily missing \u00b7 Present-day snapshot, checked Nov 2026</p>'+
-    '<p class="bnote" style="'+at(627,691,259,58)+'background:#FEE198">'+HB(['Booking and donations are','everywhere \u2192 table stakes'])+'</p>'+
+    '<p class="bnote" style="'+at(627,691,259,58)+'background:#FEE198">'+HB(['Booking and donations are','everywhere, so they\u2019re table stakes.'])+'</p>'+
     '<p class="bnote" style="'+at(902,691,270,58)+'background:#FAB0A7">'+HB(['Only a few cover both the temple','office and the devotee\u2019s phone'])+'</p>'+
     '<div class="bline" aria-hidden="true" style="'+at(64,800,1471,1.5)+'"></div>'+
     '<p class="bh bo bsn" style="'+at(64,830)+'">03</p><h3 class="bm bst" style="'+at(112,836)+'">My research notes</h3>'+
@@ -179,7 +179,7 @@
   '<section class="pn pn-b" style="aspect-ratio:1600/1600" aria-labelledby="b06h">'+
     navX([[67,'CONTEXT'],[179,'UNDERSTAND'],[316,'FIGURE OUT'],[495,'DESIGN'],[601,'HANDOFF'],[712,'BEYOND']],47,2,true)+
     '<p class="bm bo" style="'+at(64,109)+'font-size:'+u(11.5)+';font-weight:700;letter-spacing:.1em">Structure</p>'+
-    '<h2 class="bh" id="b06h" style="'+at(63,141,760)+'font-size:'+u(53)+';line-height:'+u(51)+';font-weight:700;letter-spacing:-.04em;color:var(--brown)">'+HB(['Making room for everything,','without it feeling crowded.'])+'</h2>'+
+    '<h2 class="bh" id="b06h" style="'+at(63,141,760)+'font-size:'+u(53)+';line-height:'+u(51)+';font-weight:700;letter-spacing:-.04em;color:var(--brown)">'+HB(['Fitting 72 features','into one product.'])+'</h2>'+
     '<div class="bline" aria-hidden="true" style="'+at(960,147,1.5,58)+'"></div>'+
     '<p style="'+at(990,151,500)+'font-size:'+u(17.5)+';line-height:'+u(26.5)+';color:var(--muted)">'+HB(['Temples needed a lot from one product. The structure','had to hold all of it and still be easy to get around.'])+'</p>'+
     '<p class="bh bo bsn" style="'+at(64,294)+'">01</p><h3 class="bm bst" style="'+at(112,300)+'">A structure that grows</h3>'+
@@ -200,7 +200,7 @@
     [[928,'How much should the dashboard show at once?',981,'Everything','Today\u2019s essentials',72,'Essentials first. The rest moved one layer down.'],[1078,'How long should booking feel?',1131,'One long form','Short steps',62,'Every field kept, split into short steps.'],[1229,'How should stock problems show up?',1282,'Full tables','Alerts',50,'Alerts first, with the full tables still there.']].map(function(q){
       return '<div class="bslider" style="'+at(64,q[0],432)+'"><p class="bq">'+q[1]+'</p><div class="btrack" role="img" aria-label="'+q[3]+' to '+q[4]+', set at '+q[5]+' percent"><i style="width:'+q[5]+'%"></i><b style="left:'+q[5]+'%"></b></div><p class="bends"><span>'+q[3]+'</span><span>'+q[4]+'</span></p><p class="bcap">'+q[6]+'</p></div>';}).join('')+
     '<p class="bm bsq" style="'+at(64,1376)+'">By the numbers</p>'+
-    '<div class="bstats3" style="'+at(0,0,1,1)+'">'+[[64,'18 \u2192 7',['modules, grouped','into 7 sections']],[212,'3 \u2192 1',['surface controls,','now one page']],[363,'6-18',['modules per plan,','one navigation']]].map(function(n){return '<div style="'+at(n[0],1410,160)+'"><p class="bh bo">'+n[1]+'</p><p>'+HB(n[2])+'</p></div>';}).join('')+'</div>'+
+    '<div class="bstats3" style="'+at(0,0,1,1)+'">'+[[64,'18 \u2192 7',['modules, grouped','into 7 sections']],[212,'3 \u2192 1',['surface controls,','now one page']],[363,'6–18',['modules per plan,','one navigation']]].map(function(n){return '<div style="'+at(n[0],1410,160)+'"><p class="bh bo">'+n[1]+'</p><p>'+HB(n[2])+'</p></div>';}).join('')+'</div>'+
     '<p class="bm bsq" style="'+at(576,880)+'">Three layers</p>'+
     '<div class="pn-art" style="'+at(557,912,575)+'">'+pic(D+'b06-layers','Three stacked layers of information: up front, one layer down, and its own place.')+
       [[253, 38, 114, 22, "Daily numbers"], [380, 38, 115, 23, "Booking steps"], [219, 72, 137, 23, "Low-stock alerts"], [367, 72, 138, 23, "Who can see what"], [254, 179, 151, 21, "Secondary insights"], [416, 179, 86, 21, "Sync logs"], [220, 213, 179, 21, "Full inventory records"], [252, 318, 219, 23, "App, kiosk + web visibility"], [218, 352, 197, 23, "Accounting sync settings"]].map(function(c){return '<p class="pn-tag bchip3" style="'+at(c[0],c[1],c[2],c[3])+'">'+c[4]+'</p>';}).join('')+'</div>'+
@@ -210,7 +210,7 @@
     '<div class="bline" aria-hidden="true" style="'+at(1150,879,1.5,601)+'"></div>'+
     '<div class="pn-art" style="'+at(1160,866,385)+'">'+pic(D+'b06-right','Three visibility cards merged into one page with web, mobile and kiosk toggles; an accounting sync card split by scissors into settings, sync status and logs; and a crossed-out request dropped into a bin.')+
       [[17,8,'MERGED','bm bsqt'],[27,56,'Web visibility'],[34,88,'Mobile visibility'],[38,120,'Kiosk visibility'],[236,56,'One page','b'],[239,80,'Web'],[239,104,'Mobile'],[239,127,'Kiosk'],[17,171,'One place to control every surface.','cap'],[17,224,'SPLIT','bm bsqt'],[27,269,'Accounting sync','b'],[214,268,'Settings'],[214,304,'Sync status'],[214,342,'Logs'],[17,378,'Each part easier to read on its own.','cap'],[17,431,'CUT','bm bsqt'],[17,556,'A few requests<br>were dropped along the way.','cap']].map(function(t){return '<p class="pn-tag bcl '+(t[3]||'')+'" style="'+at(t[0],t[1],t[3]==='cap'?320:200)+'">'+t[2]+'</p>';}).join('')+'</div>'+
-    '<p class="bm bnda bnda2" style="'+at(1235,1541,300,46)+'">'+HB(['\uD83D\uDD12 NDA \u00b7 High-level view only. Internal IA','and screens not shown.'])+'</p>'+
+    '<p class="bm bnda bnda2" style="'+at(1235,1541,300,46)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NDA \u00b7 High-level view only. Internal IA','and screens not shown.'])+'</p>'+
   '</section>';
 
   function ann(x,y,w,t,cls){return '<p class="pn-tag bann '+(cls||'')+'" style="'+at(x,y,w)+'">'+t+'</p>';}
@@ -242,7 +242,7 @@
     '<div class="bwc" style="'+at(0,0,1,1)+'"><div style="'+at(64,1903,250)+'"><p class="bh bo">7</p><p>first ideas changed before any UI</p></div><div style="'+at(64,1999,250)+'"><p class="bh bo">2</p><p>'+HB(['wireframes carried straight into','the final screens (dashboard,','booking)'])+'</p></div></div>'+
     [334,635,935,1236].map(function(x){return '<div class="bline" aria-hidden="true" style="'+at(x,1902,1.5,207)+'"></div>';}).join('')+
     '<div class="bba" style="'+at(0,0,1,1)+'">'+[[360,'DASHBOARD','Every metric at equal weight',['3 levels: daily, grouped,','secondary']],[660,'BOOKING FORM','One long form',['3 short steps']],[961,'PAYMENT','Upfront, at step 1',['Last, at step 3']],[1261,'INVENTORY','Full table first',['Alerts first, table below']]].map(function(c){return '<div style="'+at(c[0],1903,270)+'"><h4 class="bm">'+c[1]+'</h4><p class="bm bbe">Before</p><p class="bbt"><s>'+c[2]+'</s></p><p class="bo barr" aria-hidden="true">\u2193</p><p class="bm bbe bo">After</p><p class="bat">'+HB(c[3])+'</p></div>';}).join('')+'</div>'+
-    '<p class="bm bnda bnda2" style="'+at(1236,2148,300,46)+'">'+HB(['\uD83D\uDD12 NOTE \u00b7 Lo-fi wireframes from the project.','Placeholder text is original.'])+'</p>'+
+    '<p class="bm bnda bnda2" style="'+at(1236,2148,300,46)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NOTE \u00b7 Lo-fi wireframes from the project.','Placeholder text is original.'])+'</p>'+
   '</section>';
 
   function bubble(y,h,kind,lines){return '<div class="bbub" style="'+at(64,y,329,h)+'"><p class="bm">'+kind+'</p><p>'+HB(lines)+'</p></div>';}
@@ -280,7 +280,7 @@
       dec:['I separated settings, sync status and logs, and put each action','beside the data it acts on: manual sync next to the status, export','on the logs.'],
       card:'<div class="bflow" style="'+at(1075,1212,460,85)+'"><span>'+HB(['Check the sync','status'])+'</span><i aria-hidden="true">\u2192</i><span>'+HB(['It needs to run','again'])+'</span><i aria-hidden="true">\u2192</i><span class="on">'+HB(['Sync now is','right there'])+'</span></div>',
       to:216,trade:'Actions are spread out instead of grouped in one toolbar.'})+
-    '<p class="bm bnda bnda2" style="'+at(1235,1434,300,46)+'">'+HB(['\uD83D\uDD12 NDA \u00b7 My hand-drawn wireframes from the','process. Not the actual screens.'])+'</p>'+
+    '<p class="bm bnda bnda2" style="'+at(1235,1434,300,46)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NDA \u00b7 My hand-drawn wireframes from the','process. Not the actual screens.'])+'</p>'+
   '</section>';
 
   function crop09(n,b,alt){return '<div class="pn-art'+((b[2]-b[0])>700?' pn-wide':'')+'" style="'+at(b[0],b[1],b[2]-b[0])+'">'+pic(D+n,alt)+'</div>';}
@@ -330,7 +330,7 @@
     B10.order.map(function(o){return '<p class="bm bscr" style="'+at(o[1],o[2])+'">'+o[0]+'</p>'+
       '<div class="pn-art pn-mob" style="'+at(0,0,1,1)+'">'+pic(D+o[3],o[4])+'</div>'+
       o[5].map(function(k){return call10(B10.calls[k]);}).join('')+o[6].map(note10).join('');}).join('')+
-    '<p class="bm bnda bnda2" style="'+at(1237,2898,298,45)+'">'+HB(['\uD83D\uDD12 NDA \u00b7 Screens blurred on purpose. Sharp','details contain sample data only.'])+'</p>'+
+    '<p class="bm bnda bnda2" style="'+at(1237,2898,298,45)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NDA \u00b7 Screens blurred on purpose. Sharp','details contain sample data only.'])+'</p>'+
   '</section>';
 
   P['images/3bhuvan/3b-11.jpg']=
@@ -350,7 +350,7 @@
     '<div class="bafter" style="'+at(1082,368,470)+'"><p class="bm bo">Dev team</p><h3 class="bh">Built the product.</h3><p>A lead developer and one or two developers.</p></div>'+
     '<div class="bafter" style="'+at(1082,555,470)+'"><p class="bm bo">Me</p><h3 class="bh">'+HB(['Stayed on as a UX advisor','during the build.'])+'</h3><p>Alongside: website, brand and social media.</p></div>'+
     '<p class="bnote10" style="'+at(615,673,303)+'transform:rotate(-1.3deg);transform-origin:0 0"><span class="hb"><b>Handed over:</b> the final screens and the</span> <span class="hb">design system they\u2019re built on.</span></p>'+
-    '<p class="bm bnda bnda2" style="'+at(1226,714,310,46)+'">'+HB(['\uD83D\uDD12 NDA \u00b7 Internal implementation details and','development discussions are not shown.'])+'</p>'+
+    '<p class="bm bnda bnda2" style="'+at(1226,714,310,46)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NDA \u00b7 Internal implementation details and','development discussions are not shown.'])+'</p>'+
   '</section>';
 
   var B12={"geo": [[984, 458, 1403, 515, -1.23], [1012, 554, 1415, 633, 1.07], [984, 656, 1407, 732, -0.81], [993, 747, 1423, 847, 1.0], [637, 1230, 900, 1351, 1.63], [593, 1438, 830, 1579, -1.09]], "notes": [["I made:", ["a mid-fidelity design of the website."]], ["The dev team:", ["built most of it, and changed the", "design throughout."]], ["Only I could:", ["translate the product\u2019s data into the", "website."]], ["Decision:", ["a product this broad gets explained in a", "conversation, so every path ends in Book a Demo or", "Request Quote."]], ["Constraint:", ["show enough", "features to explain the product,", "without giving competitors a", "blueprint."]], ["May differ from my design:", ["", "layout, section order and", "visuals. The dev team", "changed the design", "throughout."]]], "calls": [[334, 262, "l", ["20+ modules, five named areas"], "From the product"], [984, 329, "l", ["Book a Demo sits in the nav", "on every page"], ""], [605, 767, "l", ["One message, two actions"], ""], [639, 999, "l", ["Features named per plan,", "prices read \u201cCustom\u201d"], ""], [639, 1082, "l", ["Each plan builds on the last"], "Modules switch on as a temple grows"], [778, 1146, "l", ["Four things a demo covers,", "listed before the form"], ""], [84, 1280, "l", ["Every plan ends in the same action: Request Quote"], ""], [1097, 1330, "l", ["Seven fields and one button"], ""], [74, 1726, "l", ["Trust is a pillar, echoing the research finding", "that temples need financial transparency"], "From the research"], [604, 1677, "l", ["Questions sorted", "into three groups"], ""]], "groups": [["b12-m1", "The 3Bhuvan home page: Sacred Management for Sacred Spaces, with Book a Demo and Explore Features buttons over a temple photo.", [[850, 328]], [0, 1, 2], [0, 1, 2, 3], true], ["b12-m2", "The pricing page: Basic, Standard and Enterprise plans, each priced Custom, listing their modules and ending in a Request Quote button.", [[508, 879]], [3, 4, 6], [4], false], ["b12-m3", "The contact page: See 3BHUVAN In Action, four things a demo covers, and a request form with seven fields and a Book My Demo button.", [[1476, 940]], [5, 7], [], false], ["b12-m4", "The about page: The Pillars of 3BHUVAN, with authenticity, trust and guidance cards.", [[470, 1440]], [8], [5], false], ["b12-m5", "The FAQ page: general questions sorted into three category groups, with a need help box.", [[1465, 1478]], [9], [], false]]};
@@ -369,7 +369,7 @@
       g[3].map(function(k){return call12(B12.calls[k]);}).join('')+
       (g[5]?'<p class="bm bo" style="'+at(984,432)+'font-size:'+u(11)+';font-weight:700;letter-spacing:.12em">Who did what</p>':'')+
       g[4].map(note12).join('');}).join('')+
-    '<p class="bm bdisc" style="'+at(63,1867,901,96)+'"><b>\uD83D\uDD12 DISCLOSURE</b> \u00b7 These are screenshots of the live 3Bhuvan website, which belongs to AgroZone Technology Pvt. Ltd. and is run by its team. I made a mid-fidelity design for the website and handed it to the dev team, who built most of it and changed the design throughout. What is shown is their version, not my design. The text, figures and claims on the site are the company\u2019s own; I have not verified them and I am not responsible for them or for later changes to the site. Captured November 2026.</p>'+
+    '<p class="bm bdisc" style="'+at(63,1867,901,96)+'"><b><svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>DISCLOSURE</b> \u00b7 These are screenshots of the live 3Bhuvan website, which belongs to AgroZone Technology Pvt. Ltd. and is run by its team. I made a mid-fidelity design for the website and handed it to the dev team, who built most of it and changed the design throughout. What is shown is their version, not my design. The text, figures and claims on the site are the company\u2019s own; I have not verified them and I am not responsible for them or for later changes to the site. Captured November 2026.</p>'+
   '</section>';
 
   function lb13(x,y,t,cls,st){return '<p class="'+(cls||'')+'" style="'+at(x,y)+(st||'')+'">'+t+'</p>';}
@@ -397,10 +397,10 @@
       '<ol class="b13sc" aria-label="From tradition to technology">'+[[1021,557,'Temple'],[1102,603,'Diya'],[1153,557,'Serif wordmark'],[1293,603,'Brown stroke'],[1436,557,'Numeral']].map(function(t){return '<li style="'+at(t[0],t[1])+'">'+t[2]+'</li>';}).join('')+'</ol>'+
       lb13(1003,626,'Tradition','bm bk')+rt13(1515,626,140,'Technology','bm bk')+'</div>'+
     '<div class="b13c">'+lb13(86,696,'Brand notes','bm bk')+
-      [[89,'The tension',['It had to feel at home in a temple','before it could sell as software.'],['So the identity leads with what a temple','already recognises, and the modern cues sit','quietly underneath.']],
-       [456,'Who decides',['Trustees and administrators, many','of them cautious with new','technology.'],['Everything has to read as calm and dependable','before it reads as clever.']],
+      [[89,'The tension',['Temples had to trust it before','they\u2019d see it as software.'],['So the identity starts from what they','already recognise, and the modern cues','sit quietly underneath.']],
+       [456,'Who decides',['Trustees and administrators, many','of them cautious with new','technology.'],['So it had to look calm and dependable,','with nothing flashy.']],
        [825,'The promise',['Simplicity is the promise, so the','brand has to look simple too.'],['One tagline, and a feed built on four layouts','that repeat.']],
-       [1193,'The voice',['Warm enough for devotees, exact','enough for an accounts team.'],['Short lines that reassure: \u201cEvery contribution','recorded. Every devotee assured.\u201d']]].map(function(c){return '<div class="b13n" style="'+at(c[0],727,330)+'"><p class="bm bo">'+c[1]+'</p><h4>'+HB(c[2])+'</h4></div><p class="b13d b13nd" style="'+at(c[0],837,340)+'">'+HB(c[3])+'</p>';}).join('')+'</div>'+
+       [1193,'The voice',['It had to feel warm to devotees and','still be exact for the accounts team.'],['Short lines that reassure: \u201cEvery contribution','recorded. Every devotee assured.\u201d']]].map(function(c){return '<div class="b13n" style="'+at(c[0],727,330)+'"><p class="bm bo">'+c[1]+'</p><h4>'+HB(c[2])+'</h4></div><p class="b13d b13nd" style="'+at(c[0],837,340)+'">'+HB(c[3])+'</p>';}).join('')+'</div>'+
     '<div class="b13c">'+lb13(86,957,'Colour','bm bk')+
       '<ul class="b13sw">'+[[86,'Gold',['Warmth,','prosperity'],0],[166,'Orange',['Energy,','the sacred'],0],[247,'Brown',['Grounded,','dependable'],1],[326,'Pink',['One bright','accent'],1],[406,'Cream',['Calm,','quiet'],0]].map(function(p){return '<li style="'+at(p[0]+8,1106,66)+(p[3]?'color:#fff':'')+'"><b>'+p[1]+'</b><span>'+HB(p[2])+'</span></li>';}).join('')+'</ul>'+
       lb13(86,1186,'Meanings are general associations','bm bk b13tiny')+
@@ -426,7 +426,7 @@
     '<p class="bm bo" style="'+at(64,1954)+'font-size:'+u(11)+';font-weight:700;letter-spacing:.12em">The feed \u00b7 A selection from 50+ posts</p>'+
     '<div class="pn-art pn-mob pn-wide" style="'+at(0,0,1,1)+'">'+pic(D+'b13-feed','A collage of 3Bhuvan social posts: Introducing 3Bhuvan; Compliance and legal; Cashless donations, simplified; Transparent temple donations; Connect every devotee; Effortless festival management; 80G donation receipts; Pooja bookings made simple; Donation and fund management; Tradition meets technology; Connect with devotees; HR and volunteer management; Inventory and shop control; Roles and access, simplified.')+'</div>'+
     '<div class="b13ig" style="'+at(1381,2486,165)+'"><p class="bm bo">Instagram</p><h4>'+HB(['The 3Bhuvan','feed'])+'</h4><p>'+HB(['A selection from the','50+ posts I designed for','the brand\u2019s Instagram.'])+'</p><p class="bm bk">'+HB(['Social media \u00b7 Graphic','design'])+'</p></div>'+
-    '<p class="bm bnda bnda2" style="'+at(1117,2742,418,44)+'">'+HB(['\uD83D\uDD12 NOTE \u00b7 Made for 3Bhuvan\u2019s social channels. Product claims and','contact details in the posts belong to the company.'])+'</p>'+
+    '<p class="bm bnda bnda2" style="'+at(1117,2742,418,44)+'">'+HB(['<svg class="blk" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="6.2" width="9" height="6.8" rx="1.6" fill="currentColor"/><path d="M3.7 6.2V4.4a2.3 2.3 0 0 1 4.6 0v1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>NOTE \u00b7 Made for 3Bhuvan\u2019s social channels. Product claims and','contact details in the posts belong to the company.'])+'</p>'+
   '</section>';
 
   function st14(x,y,num,lbl,sub,right){return '<div class="bst14'+(right?' r':'')+'" style="'+at(right?x-360:x,y,360)+'"><p class="bh">'+num+'<sup class="bo">+</sup></p><p class="bl">'+lbl+'</p>'+(sub?'<p class="bm bk">'+sub+'</p>':'')+'</div>';}

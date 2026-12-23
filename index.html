@@ -389,7 +389,6 @@
   /* sections freeze their looping animations while offscreen (no hidden per-frame work) */
   .scene-off,.scene-off *,.scene-off *::before,.scene-off *::after{animation-play-state:paused !important;}
   /* each scene loops on one 9s clock */
-  /* -------- Unmapped: the travel layer, seen through the wearable -------- */
   
   /* ---- the PREVIEW paper peeking out of each folder ---- */
   .folder-body{position:relative;z-index:1;}
@@ -452,7 +451,7 @@
 
     #venn{height:auto;padding:56px 16px 40px;}
     .venn-sticky{position:static;height:auto;min-height:0;padding:0;}
-    .nodemap-wrap{display:none;} /* graph doesn't work on tiny screens */
+    .nodemap-wrap{display:none;} /* graph doesn’t work on tiny screens */
     .node-legend{display:none;}
     .nodemap-mobile{display:block;width:100%;}
 
@@ -476,7 +475,7 @@
     .deck{width:100%;height:auto;display:flex;flex-direction:column;gap:20px;transform:none;}
     .folder{position:static !important;transform:none !important;width:100%;}
     /* DOM order is reversed for the desktop fan's stacking; on the mobile stack put them in
-       reading order: Respectly (01), 3Bhuvan (02), Unmapped (03). */
+       reading order: Respectly (01), 3Bhuvan (02), KibitzXR (03). */
     #fold1{order:0;} #fold2{order:1;} #fold3{order:2;}
     /* touch/narrow: the hover-only descriptor + open cue stay visible (width-based so it also
        shows when the desktop window is resized down, where hover:none never fires) */
@@ -764,19 +763,41 @@
   .node .n-kind{display:none!important;}
   .sc-idle{align-self:center;}
 </style>
+
+<style id="refine-home">
+/* ============================================================
+   HOMEPAGE REFINEMENT (polish pass). Everything here is additive and easy to revert:
+   delete this block and the page goes back to how it was.
+   ============================================================ */
+/* hero button: her words in sentence case, one drawn arrow that nudges on hover */
+.hero-skip{font-family:'Instrument Sans',sans-serif !important;text-transform:none !important;letter-spacing:0 !important;font-size:15px !important;font-weight:600;}
+.hero-skip::after{content:"";flex:none;width:14px;height:14px;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 7h9.5M7.5 3l4 4-4 4'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 7h9.5M7.5 3l4 4-4 4'/%3E%3C/svg%3E") center/contain no-repeat;
+  transition:transform .35s cubic-bezier(.16,1,.3,1);}
+.hero-skip:hover::after,.hero-skip:focus-visible::after{transform:translateX(3px);}
+/* headings break into balanced lines */
+h1,h2,h3{text-wrap:balance;}
+/* numbers line up as they count */
+.ev-num,#renderPct,.rendering,.fp-metric b{font-variant-numeric:tabular-nums;}
+/* browser surfaces in the palette */
+::selection{background:rgba(242,84,13,.2);color:inherit;}
+input,textarea{caret-color:var(--red);}
+html{scrollbar-color:rgba(var(--navy-rgb),.35) transparent;}
+</style>
 </head>
 <body>
 <div class="top-blur" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<a class="skip-boot" id="skipBoot" href="#work">Skip to the work <span aria-hidden="true">&rarr;</span></a>
+<a class="skip-boot" id="skipBoot" href="#work">Skip to the work</a>
 <div class="loader" id="loader" role="status" aria-label="Loading Aashika Vinod's portfolio"><div class="loader-name" aria-hidden="true"><span>Aashika</span><span>Vinod</span></div><div class="loader-role">Product Designer &amp; Creative Technologist</div><div class="loader-row"><span class="loader-label">booting aashika.os</span><div class="loader-track"><div class="loader-fill" id="loaderFill"></div></div><span class="loader-pct" id="loaderPct">0</span></div></div>
 
 <div class="env" id="env"></div>
 <div class="blueprint-grid" id="grid"></div>
 <div class="render-bar" id="renderBar"></div>
 <header><div class="logo-nav" id="logoNav"><img src="images/logo-nav.png" alt="" width="146" height="66"><span class="nm">AASHIKA VINOD</span></div></header>
-<nav aria-label="Résumé"><nav class="top-links" aria-label="Pages"><a class="resume-nav pg-nav" id="pgNav" href="playground.html" data-cursor="OPEN">Playground</a><a class="resume-nav" id="resumeNav" href="resume.html" data-cursor="OPEN">Resume <span class="rn-arrow" aria-hidden="true">&#8594;</span></a></nav></nav>
+<nav class="top-links" aria-label="Pages"><a class="resume-nav pg-nav" id="workNav" href="#work" data-cursor="OPEN">Work</a><a class="resume-nav pg-nav" id="pgNav" href="playground.html" data-cursor="OPEN">Play</a><a class="resume-nav" id="resumeNav" href="resume.html" data-cursor="OPEN">CV</a></nav>
 <div aria-hidden="true" class="section-tag" id="sectionTag"></div>
 <div aria-hidden="true" class="hud render-status" id="hudStatus"><span class="render-dot"></span><span id="renderPct">RENDERING 000%</span></div>
 
@@ -801,7 +822,7 @@
   <div class="hint-text" id="hintText">move your cursor</div>
   <!-- ambient OS atmosphere (fades in with hero) -->
   <div class="hero-atmos" id="heroAtmos" aria-hidden="true">
-    <span class="atmos diag-l">aashika.os</span>
+    <span class="atmos diag-l">aashika.os · Bangalore, <span id="liveTime">IST</span></span>
   </div>
   <!-- hero content revealed after boot -->
   <div class="hero-inner" id="heroInner">
@@ -812,7 +833,7 @@
     </h1>
     <p class="hero-tagline" id="heroTagline">0-to-1 AI-native product builder</p>
     <p class="hero-plain" id="heroPlain">I design and ship products end to end, from research to launch.</p>
-    <a class="hero-skip" id="heroSkip" href="#work">skip straight to the work &rarr;</a>
+    <a class="hero-skip" id="heroSkip" href="#work">Skip straight to the work</a>
     <div class="scroll-hint" id="scrollHint"><span class="sh-lead">Scroll to render the system</span><span class="sh-sub">the work makes more sense from here</span><div class="scroll-chev"><span></span><span></span><span></span></div></div>
   </div>
 </section>
@@ -883,7 +904,7 @@
         </div>
       </div>
     </div>
-    <p class="stmt-caption" id="stmtCaption">Skip the adjectives. Here's what it adds up to.</p>
+    <p class="stmt-caption" id="stmtCaption">Receipts, in case you’re a numbers person.</p>
   </div>
 </section>
 
@@ -897,7 +918,7 @@
         <!-- IDLE state: what the diagram is -->
         <div class="sc-idle" id="scIdle">
           <div class="sc-eyebrow">aashika.os · design system</div>
-          <h2 class="sc-title">What I do, and <em>where you’ll see it</em>.</h2>
+          <h2 class="sc-title">What I do, and where you’ll see it.</h2>
           <div class="sc-instruction" id="scInstruction">Hover or tap a skill to see the proof.</div>
         </div>
         <!-- ACTIVE state: details of the traced node -->
@@ -914,7 +935,7 @@
       <!-- skill nodes injected by JS -->
     </div>
     <div class="nodemap-mobile" id="nodemapMobile"><!-- stacked clusters injected by JS on mobile --></div>
-    <noscript><section class="ns-skills" aria-label="Skills and where they are shown"><h2>What I do, and where you’ll see it</h2><h3>Make</h3><ul><li><b>UI Design</b>: Every screen of Respectly, a live 100-day learning app, and 62 frames for 3Bhuvan, a temple-management platform.</li><li><b>Design Systems</b>: Grew 3Bhuvan’s design system across 72 features, and built Respectly’s from scratch.</li><li><b>Visual Design</b>: The 3Bhuvan logo and social posts, and Respectly’s brand from type to colour.</li><li><b>Interaction Design</b>: Respectly’s practice scenes: swipe, tap, and switch between his view and hers in one Metro moment.</li></ul><h3>Build</h3><ul><li><b>Front-End Development</b>: Respectly’s live app, built in React and TypeScript with AI, to WCAG 2.2 AA.</li><li><b>Prototyping</b>: A working app 61 men used in a 7-day pilot, and a clickable smart-glasses prototype.</li><li><b>XR / Spatial</b>: Unmapped’s smart-glasses interface: 10 steps, from saying where you want to go to saving the memory.</li><li><b>Creative Coding</b>: Side builds like UrbanSync, a bilingual civic-services app for Bangalore.</li></ul><h3>Understand</h3><ul><li><b>UX Research</b>: 63 surveys, 15 interviews and 8 field observations behind Respectly.</li><li><b>Usability Testing</b>: 8 people tested Respectly; each problem they hit became a design fix.</li><li><b>Accessibility</b>: Respectly is built to WCAG 2.2 AA, and PlayLens is designed for children of all abilities.</li><li><b>Synthesis</b>: Turned Respectly’s research into one clear problem: everyday behaviour nobody notices.</li><li><b>Psychology</b>: Respectly is built on behaviour change, and my research paper studies how students shift identity online.</li></ul><h3>Structure</h3><ul><li><b>Info Architecture</b>: 72 features in 18 modules, sorted into 7 clear sections for 3Bhuvan.</li><li><b>User Flows</b>: Unmapped’s 10-step glasses flow, and 3Bhuvan’s booking, split from one long form into short steps.</li><li><b>Design Strategy</b>: Shifted Respectly from a safety tool for women to everyday behaviour change for men.</li><li><b>AI Systems</b>: Built Respectly’s working app with AI, while I designed every screen and made every design call.</li></ul></section></noscript>
+    <noscript><section class="ns-skills" aria-label="Skills and where they are shown"><h2>Skills, and the projects that show each one</h2><h3>Make</h3><ul><li><b>UI Design</b>: Every screen of Respectly, a live 100-day learning app, and 62 frames for 3Bhuvan, a temple-management platform.</li><li><b>Design Systems</b>: Grew 3Bhuvan’s design system across 72 features, and built Respectly’s from scratch.</li><li><b>Visual Design</b>: The 3Bhuvan logo and social posts, and Respectly’s brand from type to colour.</li><li><b>Interaction Design</b>: Respectly’s practice scenes: swipe, tap, and switch between his view and hers in one Metro moment.</li></ul><h3>Build</h3><ul><li><b>Front-End Development</b>: Respectly’s live app, built in React and TypeScript with AI, to WCAG 2.2 AA.</li><li><b>Prototyping</b>: A working app 61 men used in a 7-day pilot, and a mixed reality chess coach tested on paper before it was built.</li><li><b>XR / Spatial</b>: KibitzXR, a chess coach for the Meta Quest 3 that draws its explanations on a real chessboard.</li><li><b>Creative Coding</b>: Side builds like UrbanSync, a bilingual civic-services app for Bangalore.</li></ul><h3>Understand</h3><ul><li><b>UX Research</b>: 63 surveys, 15 interviews and 8 field observations behind Respectly.</li><li><b>Usability Testing</b>: 8 people tested Respectly; each problem they hit became a design fix.</li><li><b>Accessibility</b>: Respectly is built to WCAG 2.2 AA, and PlayLens is designed for children of all abilities.</li><li><b>Synthesis</b>: Turned Respectly’s research into one clear problem: everyday behaviour nobody notices.</li><li><b>Psychology</b>: Respectly is built on behaviour change, and my research paper studies how students shift identity online.</li></ul><h3>Structure</h3><ul><li><b>Info Architecture</b>: 72 features in 18 modules, sorted into 7 clear sections for 3Bhuvan.</li><li><b>User Flows</b>: Every KibitzXR flow has a way back in when hand tracking drops out, and 3Bhuvan’s booking became short steps.</li><li><b>Design Strategy</b>: Shifted Respectly from a safety tool for women to everyday behaviour change for men.</li><li><b>AI Systems</b>: Built Respectly’s working app with AI, while I designed every screen and made every design call.</li></ul></section></noscript>
     <div class="node-legend" id="nodeLegend">
       <span><span class="lg-dot lg-c0"></span>Make</span>
       <span><span class="lg-dot lg-c1"></span>Build</span>
@@ -927,12 +948,12 @@
 <!-- WORK -->
 <section id="work">
   <div class="work-sticky">
-    <h2 class="work-title">Enough about how I think.<br><em>Here's the work.</em></h2>
+    <h2 class="work-title">Okay, the work.</h2>
     <div class="work-instruction">Selected work across research, product design and building with AI.</div>
     <div class="deck" id="deck">
-      <div class="folder" id="fold1" data-href="respectly.html" data-i="0" data-pj="respectly"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_01 · SHIPPED</div><div class="folder-body"><div class="folder-preview a"><p class="fi-note">Research, a live 100-day app built with AI in React and TypeScript to WCAG 2.2 AA, and a 7-day pilot (61 started, 44 finished, p < 0.001). Best Student Design, IndiaHCI 2026.</p><div class="fp-metric"><b>86%</b><span>of men felt they could help, up from 27% before the pilot</span></div></div><div class="folder-info"><div class="fi-name">Respectly</div><div class="fi-meta">Product design · UX research · Front-end build<br>2025 · 2026</div><div class="fi-open">open →</div></div></div></div>
-      <div class="folder" id="fold2" data-href="3bhuvan.html" data-i="1" data-pj="3bhuvan"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_02 · SHIPPED</div><div class="folder-body"><div class="folder-preview b"><p class="fi-note">Restructured an 18-module, 72-feature temple SaaS into 7 role-based sections. 10M+ devotees on the platform, reported by 3Bhuvan.</p><div class="fp-metric"><b>10M+</b><span>devotees on the platform (company-reported)</span></div></div><div class="folder-info"><div class="fi-name">3Bhuvan</div><div class="fi-meta">Enterprise SaaS · Information architecture · Design system<br>2025 · 2026</div><div class="fi-open">open →</div></div></div></div>
-      <div class="folder" id="fold3" data-href="unmapped.html" data-i="2" data-pj="unmapped"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_03 · CONCEPT</div><div class="folder-body"><div class="folder-preview c"><p class="fi-note">Owned the XR glasses UI, its 10-state flow and the cross-device structure, in a 3-person, one-month sprint.</p><div class="fp-metric"><b>10</b><span>steps in the glasses flow, designed in one month</span></div></div><div class="folder-info"><div class="fi-name">Unmapped</div><div class="fi-meta">Spatial UX · XR interaction · 10&#8209;state prototype<br>2025</div><div class="fi-open">open →</div></div></div></div>
+      <div class="folder" id="fold1" data-href="respectly.html" data-i="0" data-pj="respectly"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_01 · SHIPPED</div><div class="folder-body"><div class="folder-preview a"><p class="fi-note">Research, a live 100-day app built with AI in React and TypeScript to WCAG 2.2 AA, and a 7-day pilot (61 started, 44 finished, p < 0.001). Best Student Design, IndiaHCI 2026.</p><div class="fp-metric"><b>86%</b><span>of men felt they could help, up from 27% before the pilot</span></div></div><div class="folder-info"><div class="fi-name">Respectly</div><div class="fi-meta">Product design · UX research · Front-end build<br>2025 · 2026</div><div class="fi-open">open</div></div></div></div>
+      <div class="folder" id="fold2" data-href="3bhuvan.html" data-i="1" data-pj="3bhuvan"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_02 · SHIPPED</div><div class="folder-body"><div class="folder-preview b"><p class="fi-note">Restructured an 18-module, 72-feature temple SaaS into 7 role-based sections. 10M+ devotees on the platform, reported by 3Bhuvan.</p><div class="fp-metric"><b>10M+</b><span>devotees on the platform (company-reported)</span></div></div><div class="folder-info"><div class="fi-name">3Bhuvan</div><div class="fi-meta">Enterprise SaaS · Information architecture · Design system<br>2025 · 2026</div><div class="fi-open">open</div></div></div></div>
+      <div class="folder" id="fold3" data-href="kibitzxr.html" data-i="2" data-pj="kibitzxr"><div class="folder-tab"><svg class="folder-ico" width="13" height="11" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M0.8 2.4A0.9 0.9 0 0 1 1.7 1.5h3l1.1 1.2h6.4a0.9 0.9 0 0 1 0.9 0.9v6.5a0.9 0.9 0 0 1-0.9 0.9H1.7a0.9 0.9 0 0 1-0.9-0.9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>PROJECT_03 · PROTOTYPE</div><div class="folder-body"><div class="folder-preview c"><p class="fi-note">Teaches chess openings on a real board, through a Meta Quest 3. Solo project, tested in the headset over three rounds.</p><div class="fp-metric"><b>35 s</b><span>for the first board setup, down from 210</span></div></div><div class="folder-info"><div class="fi-name">KibitzXR</div><div class="fi-meta">Mixed reality · Interaction design · Prototyping<br>2026</div><div class="fi-open">open</div></div></div></div>
     </div>
   </div>
 </section>
@@ -943,8 +964,7 @@
 <footer class="scene" id="footer">
   <div class="footer-inner">
     <div class="footer-explore reveal">
-      <div class="fe-eyebrow">SECTION 03 / EXPLORE THE SYSTEM</div>
-      <h2 class="fe-title">The homepage is just the surface.<br>The good stuff is underneath, <em>go poke around.</em></h2>
+      <h2 class="fe-title">Go poke around the rest of the system.</h2>
     </div>
             <nav class="footer-nav" aria-label="Explore">
       <a href="index.html"><span class="fn-id">INDEX_00</span><span class="fn-name">Home</span><span class="fn-desc">Back to the start</span></a>
@@ -954,10 +974,10 @@
       <a href="after-hours.html"><span class="fn-id">INDEX_04</span><span class="fn-name">After Hours</span><span class="fn-desc">Off the clock</span></a>
     </nav>
     <div class="footer-cta-block">
-      <h2 class="footer-cta reveal">Let's build something<br><em>worth rendering.</em></h2>
+      <h2 class="footer-cta reveal">Let’s build something<br><em>worth rendering.</em></h2>
       <a class="footer-mail" href="mailto:aashikav42@gmail.com">aashikav42@gmail.com</a>
     </div>
-    <div class="footer-social"><a href="https://www.linkedin.com/in/aashika-vinod-391161302" target="_blank" rel="noopener">LINKEDIN</a><a href="https://www.behance.net/aashikav2" target="_blank" rel="noopener">BEHANCE</a><a href="https://github.com/AashikaVinod" target="_blank" rel="noopener">GITHUB</a><a href="resume.html">RESUME &darr;</a></div>
+    <div class="footer-social"><a href="https://www.linkedin.com/in/aashika-vinod-391161302" target="_blank" rel="noopener">LINKEDIN</a><a href="https://www.behance.net/aashikav2" target="_blank" rel="noopener">BEHANCE</a><a href="https://github.com/AashikaVinod" target="_blank" rel="noopener">GITHUB</a><a href="resume.html">RESUME</a></div>
     <div class="footer-meta"><span>AASHIKA VINOD &copy; 2026</span><span>RENDER COMPLETE &middot; 100%</span></div>
   </div>
 </footer>
@@ -1005,7 +1025,7 @@
     try{loader.classList.add('done');loader.style.display='none';}catch(e){}
     try{osWindows.concat(osFrags).forEach(function(el){if(el)el.style.display='none';});}catch(e){}
     if(typeof logoReveal!=='undefined'&&logoReveal)logoReveal.style.display='none';
-    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');
+    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');var _wn=document.getElementById('workNav');if(_wn)_wn.classList.add('visible');
     hudStatus.classList.add('visible');renderBar.classList.add('visible');
     revealHero();
     mouseMoved=true;waitingForMove=false;
@@ -1023,7 +1043,7 @@
     osWindows.concat(osFrags).forEach(function(el){if(el)el.animate([{opacity:parseFloat(getComputedStyle(el).opacity)||0},{opacity:0}],{duration:450,easing:'ease',fill:'forwards'});});
     if(logoDot)logoDot.style.opacity='0';
     if(logoReveal)logoReveal.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.55)'}],{duration:520,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});
-    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');
+    logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');var _wn=document.getElementById('workNav');if(_wn)_wn.classList.add('visible');
     hudStatus.classList.add('visible');renderBar.classList.add('visible');
     mouseMoved=true;waitingForMove=false;
     setTimeout(revealHero,620);
@@ -1092,7 +1112,7 @@
         revealHero();   // hero only begins once the loading animation (dot becoming the cursor) is fully done
       };
       // 3) logo (without dot) flies to the nav once the dot is on its way
-      setTimeout(()=>{logoReveal.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.3) translate(-1400px,-560px)'}],{duration:700,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');hudStatus.classList.add('visible');renderBar.classList.add('visible');},340);
+      setTimeout(()=>{logoReveal.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.3) translate(-1400px,-560px)'}],{duration:700,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});logoNav.classList.add('visible');var _rn=document.getElementById('resumeNav');if(_rn)_rn.classList.add('visible');var _pn=document.getElementById('pgNav');if(_pn)_pn.classList.add('visible');var _wn=document.getElementById('workNav');if(_wn)_wn.classList.add('visible');hudStatus.classList.add('visible');renderBar.classList.add('visible');},340);
     };
   }
 
@@ -1239,8 +1259,8 @@
     {id:'motion',label:'Interaction Design',    kind:'skill', c:'c0', pj:['respectly']},
     // Build
     {id:'front', label:'Front-End Development', kind:'skill', c:'c1', p:1, pj:['respectly']},
-    {id:'proto', label:'Prototyping',           kind:'skill', c:'c1', pj:['respectly','unmapped']},
-    {id:'xr',    label:'XR / Spatial',          kind:'skill', c:'c1', pj:['unmapped']},
+    {id:'proto', label:'Prototyping',           kind:'skill', c:'c1', pj:['respectly','kibitzxr']},
+    {id:'xr',    label:'XR / Spatial',          kind:'skill', c:'c1', pj:['kibitzxr']},
     {id:'creative',label:'Creative Coding',     kind:'skill', c:'c1', pj:['playground']},
     // Understand
     {id:'ux',    label:'UX Research',           kind:'skill', c:'c2', p:1, pj:['respectly']},
@@ -1249,18 +1269,18 @@
     {id:'synth', label:'Synthesis',             kind:'skill', c:'c2', pj:['respectly']},
     {id:'psych', label:'Psychology',            kind:'skill', c:'c2', pj:['respectly','playground']},
     // Structure
-    {id:'ia',    label:'Info Architecture',     kind:'skill', c:'c3', pj:['3bhuvan','unmapped']},
-    {id:'flows', label:'User Flows',            kind:'skill', c:'c3', pj:['unmapped','3bhuvan']},
+    {id:'ia',    label:'Info Architecture',     kind:'skill', c:'c3', pj:['3bhuvan']},
+    {id:'flows', label:'User Flows',            kind:'skill', c:'c3', pj:['kibitzxr','3bhuvan']},
     {id:'logic', label:'Design Strategy',       kind:'skill', c:'c3', pj:['respectly']},
     {id:'ai',    label:'AI Systems',            kind:'skill', c:'c3', p:1, pj:['respectly']}
   ];
   /* the proof lines live in content/skills.js, so they are easy to edit */
   const PROOF=window.SKILL_PROOF||{};
 
-  const PROOF_LINKS={respectly:['Respectly','respectly.html'],'3bhuvan':['3Bhuvan','3bhuvan.html'],unmapped:['Unmapped','unmapped.html'],playground:['Playground','playground.html']};
-  function proofLinks(pj){ return (pj||[]).map(function(k){ var L=PROOF_LINKS[k]; return L?'<a href="'+L[1]+'">'+L[0]+' <span aria-hidden="true">\u2192</span></a>':''; }).join(''); }
+  const PROOF_LINKS={respectly:['Respectly','respectly.html'],'3bhuvan':['3Bhuvan','3bhuvan.html'],kibitzxr:['KibitzXR','kibitzxr.html'],playground:['Playground','playground.html']};
+  function proofLinks(pj){ return (pj||[]).map(function(k){ var L=PROOF_LINKS[k]; return L?'<a href="'+L[1]+'">'+L[0]+'</a>':''; }).join(''); }
 
-  const PROJECT_NAMES={respectly:'Respectly','3bhuvan':'3Bhuvan',unmapped:'Unmapped'};
+  const PROJECT_NAMES={respectly:'Respectly','3bhuvan':'3Bhuvan',kibitzxr:'KibitzXR'};
   // connections: within-mode dependencies + cross-mode bridges.
   // 3rd element 'b' marks a semantic BRIDGE (dashed) - a skill reinforcing a *different* mode.
   const EDGES=[
@@ -1669,6 +1689,8 @@
   })();
   var heroSkipEl=document.getElementById('heroSkip');
   if(heroSkipEl){heroSkipEl.addEventListener('click',function(ev){ev.preventDefault();scrollToWorkSpread();});}
+  var workNavEl=document.getElementById('workNav');
+  if(workNavEl){workNavEl.addEventListener('click',function(ev){ev.preventDefault();scrollToWorkSpread();});}
   // pause each section's looping animations while it is offscreen
   (function(){
     if(!('IntersectionObserver' in window)) return;
@@ -1907,6 +1929,13 @@
   fit(); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
   var t; window.addEventListener('resize',function(){ clearTimeout(t); t=setTimeout(fit,150); });
 })();
+</script>
+
+<script>
+/* live Bangalore time for the hero corner tag */
+(function(){var el=document.getElementById('liveTime');if(!el)return;
+ function t(){try{el.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Kolkata'}).format(new Date());}catch(e){}}
+ t();setInterval(t,30000);})();
 </script>
 </body>
 </html>
